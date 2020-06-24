@@ -57,7 +57,17 @@ In the editor the view will reload and will show... errors. And some walls have 
 
 Open the `traVRsal menu` and select `Publisher`. It has multiple packaging modes. You will typically leave it on `Intelligent `which will do all the magic for you. The label in this mode will change whenever you change something, indicating a packaging step is needed. Click it now.
 
-The first time you do so it will take a while for Unity to process all assets and shaders. Subsequent calls are much faster. And now, voila. Once finished the editor will reload and there are no more errors and warnings but green walls instead.
+The first time you do so it will take a while for Unity to process all assets and shaders. Subsequent calls are much faster. And now, voila. Once finished the editor will reload and there are no more errors and warnings but green walls instead. Change the color to red and press package. Much faster now.
+
+## Room Construction
+
+Inside the Data folder is an `Intro.tmx` file. It should automatically open Tiled when you double-click it and display a top-down view of the room. The black lines represent walls. The purple one is a transition. The Start block is where the player will walk into the room initially.
+
+In the lower right corner are two tilesets shown: `Master` and `Deko`. Master contains all the basic building blocks like walls, ground, floor, ceiling, transitions, items, buttons or lamps. Deko contains items for decoration like images, scenery or arbitrary objects. Both are shipped with traVRsal and installed automatically into your Levels folder.
+
+The top left shows the different active layers. Each group layer (yellow folder icon) is a floor inside the room. Underneath can be object or tile layers. Tile layers make it easy to paint a big area with the same tile. Object layers allow to place individual tiles and add additional properties per tile. This will be important later.
+
+To see an effect quickly, select the `Transitions` layer. Then press `S` to switch to object selection mode. Now it's possible to move the purple transition around with the mouse. Hold the `CTRL key` while moving the mouse to snap the object to the grid, which is very important. Move the transition one grid tile up. The press `CTRL+S` to save.
 
 # Next Steps
 
