@@ -34,7 +34,13 @@ To adapt to changing play areas, procedural creation can be very helpful. Suppor
 
 ## Object Spawning
 
-To simplify level creation but also to react to changing play area sizes, objects can be spawned dynamically in addition to manually placing them into rooms. Given a set of rules and boundary conditions, traVRsal will spread objects throughout the levels.
+To simplify level creation but also to react to changing play area sizes, objects can be spawned dynamically in addition to manually placing them into rooms. Given a set of rules and boundary conditions, traVRsal will spread objects throughout the levels. Companion objects can be defined to automatically be spawned in addition at the same location once the main rule is satisfied.
+
+Rules can encompass valid positions (e.g. dead ends, corners) but also named sockets. This are pre-placed points in rooms but also scenery and will be randomly selected to contain objects.
+
+## AI & Enemies
+
+There is extensive support for self-moving agents. These will move along the automatically generated nav-mesh and also cross transitions to move between rooms. Restrictions can be used to disallow them to enter specific rooms. Movement and shooting behaviors can be specified depending on player visibility. State changes can be used to switch to completely different behaviors after a specific player action (e.g. Ghosts in PacMan becoming vulnerable for five seconds after collecting a power pill).
 
 ## Logic
 
