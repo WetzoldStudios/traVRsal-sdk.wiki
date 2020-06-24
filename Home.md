@@ -28,6 +28,7 @@ This is just the very beginning, to get the initial creation and publishing flow
 This is an early alpha version to get feedback and steer the direction of future development. Many things are still rough around the edges. It will help tremendously if you report every error you encounter but also every feature you are missing to the Discord SDK channel.
 
 * levels cannot yet be tested in VR, the app will release later in July
+* only very few nodes are available right now and your feedback will help to fill the gaps
 * switching to game mode does not allow to move with cursor keys for some reason (it works in the editor)
 * incorrect JSON files will cause the editor to become stuck
 * auto-refresh sometimes does not load the newest packaged assets, restarting the editor solves this
