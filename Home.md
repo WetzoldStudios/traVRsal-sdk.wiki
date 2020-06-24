@@ -32,3 +32,4 @@ This is an early alpha version to get feedback and steer the direction of future
 * incorrect JSON files will cause the editor to become stuck
 * auto-refresh sometimes does not load the newest packaged assets, restarting the editor solves this
 * gizmos are sometimes misaligned or shine through geometry
+* the minimum tile count in a grid right now is 4 due to a limitation with maze generation
