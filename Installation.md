@@ -23,12 +23,13 @@ It's typically best to start with downloading Tiled, Unity and the PC editor app
   * A new `menu entry traVRsal` should be visible, otherwise something went wrong
   * Go to `Edit/Project Settings...`, then to `traVRsal SDK`
   * Enter the path to where you installed Tiled and close the dialog again
+  * Open `traVRsal/Setup` and press the `Setup Tags` button
 * Final Steps
   * Go back to the `traVRsal editor` and press the `Reload button`
   * Tiled should now also have a check-mark and the `Load` buttons should be visible
   * You are all set and can proceed directly to `Load Level`
 
-# Optional Parts
+# Optional Components
 
 Some packages can enhance the development experience while creating levels.
 
