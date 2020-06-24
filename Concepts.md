@@ -1,5 +1,9 @@
 # Building Blocks
 
+## Objects
+
+The basic building block in the world are objects. These can be walls, buttons, NPCs or any arbitrary visual asset. To facilitate easy object reuse also from existing Unity Assets, special properties like pivot points, heights etc can be specified in an object library.
+
 ## The Grid
 
 Every object is placed onto a grid. The grid dimensions can change for every player and are determined through the available play area and the size of each grid tile which players can specify in the settings. This way very small as well as very large play areas are supported. Larger tile sizes provide wider corridors and are typically preferred.
@@ -38,7 +42,11 @@ Game logic allows to react to actions of the player. There are two main systems 
 
 ## Voice
 
+To make the world more alive, computer generated voices can be used to talk to the player. These texts can be triggered by world events, like walking into a room, on variable changes or when objects become visible for the first time.
+
 ## Levels
+
+Multiple rooms and all the logic and meta data together will form a level. These are the entities that a player will download and interact with in the app. Levels can be unique individual experiences or be part of a bigger game.
 
 ## Level Settings
 
@@ -48,4 +56,12 @@ Meta data to describe a level ranges from static textual descriptions and cover 
 
 One meta data of levels are KPIs (key performance indicators). These specify, what will be shown to the user after he completes the level. There are accuracy KPIs (e.g. how good somebody shot targets), counters, health KPIs and also points which a player can earn.
 
+## Reuse
+
+In order to simplify level creation, objects from one level can be reused in another level. To do so, cross-references are used by prefixing object keys with the level name, e.g. /MyOtherLevel/FancyWall. The "Base" level is providing the most basic building blocks and labyrinth blueprints to get started quickly. Replacement rules can be used to exchange certain objects or materials from a reused room with custom ones without having to redesign the complete room.
+
+Through automatic documentation of levels it is easy to browse through the assets. Dependency calculation will provide transparency about used assets and warn when making breaking changes that might affect other levels.
+
 ## Games
+
+Multiple levels can be assembled into a game. One example for such a game is the initial "Out Or Dead", which will be an escape room experience featuring multiple levels. The traVRsal app is also a game in that sense, only that it displays a bigger set of levels to the user. Levels of "Out Or Dead" could also appear there if allowed by the level creator. As of now, this feature is not rolled out yet. All levels will appear inside the traVRsal app.
