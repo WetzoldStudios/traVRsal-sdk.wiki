@@ -29,7 +29,7 @@ You can store files references by the items in the folders somewhere else if wan
 
 The default level that the SDK created can already be viewed in the editor. Open the traVRsal application and load the level now. You will see the level from a top-down perspective and the editor UI. Using the `A` & `D` keys you can switch between the rooms. Using `W` & `S` you can switch between floors, should there be multiple.
 
-With the mouse the scene can be inspected. Hold the left mouse button to rotate, the middle mouse button to pan and the wheel to zoom.
+With the mouse the scene can be inspected. Hold the `left mouse button` to rotate, the `middle mouse button` to pan and the `wheel` to zoom.
 
 The top bar contains all main functions to add additional overlays, switch the play area size to check if the level scales correctly, pause/continue the game, reload with specific settings and more.
 
@@ -39,7 +39,7 @@ The bottom of the screen will show if there are any errors or warnings that you 
 
 ## Time For Change
 
-
+The editor will automatically detect changes you make to your level and reload. Let's test this and switch back to Unity.
 
 # Next Steps
 
