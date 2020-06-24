@@ -27,7 +27,9 @@ You can store files references by the items in the folders somewhere else if wan
 
 ## First Test
 
-The default level that the SDK created can already be viewed in the editor. Open the traVRsal application and load the level now. You will see the level from a top-down perspective and the editor UI. Using the `A` & `D` keys you can switch between the rooms. Using `W` & `S` you can switch between floors, should there be multiple.
+The default level that the SDK created can already be viewed in the editor. Open the `traVRsal editor`, load the level now and play around with it. 
+
+You will see the level from a top-down perspective and the editor UI. Using the `A` & `D` keys you can switch between the rooms. Using `W` & `S` you can switch between floors, should there be multiple.
 
 With the mouse the scene can be inspected. Hold the `left mouse button` to rotate, the `middle mouse button` to pan and the `wheel` to zoom.
 
@@ -35,12 +37,28 @@ The top bar contains all main functions to add additional overlays, switch the p
 
 The bar on the left-hand side shows data about the level, the current room and floor, as well as the layers (which correspond to the layers in the Tiled map files and spawn rules) and variables. Layers can be toggled on and off. Variables support the same, providing a convenient way to test logic without having to interact with objects (e.g. buttons) all the time.
 
-The bottom of the screen will show if there are any errors or warnings that you need to take care of. Errors must always be resolved. Warnings can also happen if for example spawn rules do not find a fitting target. Depending on your level, this might not be an issue. One warning will initially be shown stating that the level has not been packaged yet. Let's get to this now.
+The bottom of the screen will show if there are any errors or warnings that you need to take care of. Errors must always be resolved. Warnings can also happen if for example spawn rules do not find a fitting target. Depending on your level, this might not be an issue. 
+
+One warning will initially be shown stating that the level has not been packaged yet. Let's get to this now.
 
 ## Time For Change
 
-The editor will automatically detect changes you make to your level and reload. Let's test this and switch back to Unity.
+The editor will automatically detect changes you make to your level and reload. Let's test this. Select room 3 (one with a labyrinth) in the editor and switch back to Unity. One really nice way to work is to have the editor open on one side of the screen and Unity on the other (in case you have one of those wide screens or two screens).
+
+There are two types of changes you should be aware of as they influence the workflow: 
+* changes to descriptors and map files: reload automatically
+* changes to all other files like objects and materials: reload automatically after doing a packaging step
+
+Let's start with the first one. Open the `Level.json` file in the root of your level folder. In the first `Replacements` entry change the materials from `/Base/Bricks` to `/Base/Concrete`. The editor should now show the walls with concrete instead of bricks. Magic! Now a bit more fancy to show what else is possible. Change the same entry to `/Base/Concrete,*,/Base/Bricks`. This tells the editor to use concrete all the way up until the last tile, which should use bricks instead.
+
+Now on to second type of change. Say we don't want to reuse an existing material but create one ourselves. Inside the `Materials folder`, create a new material called "Walls". Give it some easy to recognize color like green. Now use this one in the replacements section, like so: `Walls,*,/Base/Bricks`. If you reference something from within your level, there is no need to fully qualify the path. traVRsal will do that automatically.
+
+In the editor the view will reload and will show... errors. And some walls have gone missing. Click on the `Errors` button to see what's going on. The material `/HelloWorld/Walls` is not found. Since Unity uses packaged assets als traVRsal will need to do so in this case. Let's package.
+
+Open the `traVRsal menu` and select `Publisher`. It has multiple packaging modes. You will typically leave it on `Intelligent `which will do all the magic for you. The label in this mode will change whenever you change something, indicating a packaging step is needed. Click it now.
+
+The first time you do so it will take a while for Unity to process all assets and shaders. Subsequent calls are much faster. And now, voila. Once finished the editor will reload and there are no more errors and warnings but green walls instead.
 
 # Next Steps
 
-[Recreating PacMan](Recreating PacMan)
+* [Recreating PacMan](Recreating PacMan)
