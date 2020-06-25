@@ -67,7 +67,13 @@ In the lower right corner are two tilesets shown: `Master` and `Deko`. Master co
 
 The top left shows the different active layers. Each group layer (yellow folder icon) is a floor inside the room. Underneath can be object or tile layers. Tile layers make it easy to paint a big area with the same tile. Object layers allow to place individual tiles and add additional properties per tile. This will be important later.
 
-To see an effect quickly, select the `Transitions` layer. Then press `S` to switch to object selection mode. Now it's possible to move the purple transition around with the mouse. Hold the `CTRL key` while moving the mouse to snap the object to the grid, which is very important. Move the transition one grid tile up. The press `CTRL+S` to save.
+To see an effect quickly, select the `Transitions` layer. Then press `S` to switch to object selection mode. Now it's possible to move the purple transition around with the mouse. Hold the `CTRL key` while moving the mouse to snap the object to the grid, which is very important. Move the transition one grid tile up. The press `CTRL+S` to save. The transition has now moved to the new location in the editor.
+
+## Walls, Properties and Anchors
+
+
+
+## Doors & Variables
 
 # Next Steps
 
