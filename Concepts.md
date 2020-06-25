@@ -44,7 +44,11 @@ Rules can encompass valid positions (e.g. anywhere, dead ends, corners) but also
 
 ## Items
 
+Objects that a player can pick up are called items. They can be placed like normal objects or into specific item socket types. A player can start a level empty handed or with initial items already assigned. Items can be dropped if not specified otherwise.
 
+## Inventory 
+
+Items taken by the player are put into an inventory. As of now this does not play a role yet as only one item per hand can be taken.
 
 ## AI & Enemies
 
