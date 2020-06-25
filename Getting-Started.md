@@ -77,15 +77,33 @@ While we are at it, click on any layer and then again on `Walls2`. On the left s
 
 To target a specific vertical layer for an object, the `Y` property can be used. Click the `+` icon in the bottom left corner to add a new property to the layer. Enter `Y` as the name and `int` as the type. Put in `2` for the value and save. The wall is now offset to the middle of the room. Activating `ConnectToCeiling `again will now only fill the area above height 2.
 
+Looking at the other properties, you can also see one for `Materials`. This should make it clear to you how `Replacements` work. In here there is the string `[walls]` defined and in the replacement we target this exact string to give it an actual material. You can of course also enter the materials right here and remove the replacement section. This is up to you. If specific materials should be easily tweak-able throughout the level and appear in multiple rooms it is typically faster though to use a replacement.
+
 ## Auto-Scaling and Anchors
 
 One thing you might have already noticed is that Tiled only shows a 3 by 3 grid, while the level is 4 by 4 wide. This is because of auto-scaling. As a rule of thumb you should try to design your rooms with the lowest possible grid size. Once traVRsal supports 3 by 3 rooms in the future, then all these levels will be playable. Otherwise the players will need a bigger play area to accommodate the needed tile count.
 
 While the scaling is very sophisticated, it cannot do everything automatically due to ambiguity. Custom properties help traVRsal to do the right thing. If you select the `Walls2` layer again, you will see an Anchor property. The first part is for horizontal, the second part for vertical anchoring inside the grid. `-1,0` means that the whole layer should be anchored to the left exterior wall. Let's see this in action. 
 
-In the editor, press `F2` to bring up the `Play Area Settings` and select the second one which consists of more tiles.
+In the editor, press `F2` to bring up the `Play Area Settings` and in the second one enter `7` as `horizontal tile count` and select it. You can see that the wall is still only 1 tile away from the exterior wall. Now delete the anchor property of the `Walls2` layer. The wall suddenly jumps one grid tile to the right. This is due to even spacing of the objects when adapting from a tile count of 3 to a tile count of 7. To force the wall or any other object back to its position, use anchors. 
+
+Now switch back to play area 1 and let's put a door into the wall.
 
 ## Doors & Variables
+
+Create a new `Object Layer` first and call it `Objects` (or whatever you like). Drag it onto the `Floor 0` to make sure it is on the current floor. Select the new layer and press `T` to go into tile placement mode. I often makes sense to also press the `Hide Other Layers` Button to make editing easier as it hides all other objects.
+
+Select the `Door` from the `Master tileset` and (while holding down CTRL like always) put it above the start grid tile. Once placed, click the `Rotate Right` button once to make it face the wall. This will, for reasons only Tiled knows, move the door one grid down, so move it up again (holding CTRL, just as a reminder). Save and voila, we have a door.
+
+## Custom objects
+
+Since this is a just a sample door let's create our own. 
+
+## Procedural Labyrinths
+
+## Spawning
+
+## Audio
 
 # Next Steps
 
