@@ -16,7 +16,7 @@ For level creation multiple programs are involved:
 
 * [Concepts](Concepts)
 * [Installation](Installation)
-* [Quick-Start](Quick-Start)
+* [Getting Started](Getting Started)
 * [Reference](Reference)
 
 # Roadmap
