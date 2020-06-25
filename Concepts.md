@@ -2,7 +2,11 @@
 
 ## Objects
 
-The basic building block in the world are objects. These can be walls, buttons, NPCs or any arbitrary visual asset. To facilitate easy object reuse also from existing Unity Assets, special properties like pivot points, heights etc can be specified in an object library.
+The basic building block in the world are objects. These can be walls, buttons, NPCs or any arbitrary visual asset. To facilitate easy object reuse also from existing Unity Assets, special properties can be specified in an object library.
+
+## Object Library 
+
+Some assumptions are made regarding objects and how they are set up. The most important one is about the pivot point for correct placement and rotation. Per default it is in the lower bottom front corner. To make it easier to bring in additional assets, different pivot points can be specified by creating an entry in the object library section of the level descriptor.
 
 ## The Grid
 
@@ -36,7 +40,11 @@ To adapt to changing play areas, procedural creation can be very helpful. Suppor
 
 To simplify level creation but also to react to changing play area sizes, objects can be spawned dynamically in addition to manually placing them into rooms. Given a set of rules and boundary conditions, traVRsal will spread objects throughout the levels. Companion objects can be defined to automatically be spawned in addition at the same location once the main rule is satisfied.
 
-Rules can encompass valid positions (e.g. dead ends, corners) but also named sockets. This are pre-placed points in rooms but also scenery and will be randomly selected to contain objects.
+Rules can encompass valid positions (e.g. anywhere, dead ends, corners) but also named sockets. This are pre-placed points in rooms but also scenery and will be randomly selected to contain objects.
+
+## Items
+
+
 
 ## AI & Enemies
 
