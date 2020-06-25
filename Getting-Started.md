@@ -8,7 +8,7 @@ This section assumes you have successfully installed all required components and
 
 We start of by creating an empty level in Unity. This should always be done through the `traVRsal/Setup` window as it will create the required folders and descriptors for you. Open it and enter "Test" (or anything you like) for the level name. Then press `Create New Level`.
 
-Under the `Assets folder` there is now a new folder called `Levels`. It contains the _Tiled directory which you should not touch and a folder with the name of your level showing the basic structure of any level.
+Under the `Assets folder` there is now a new folder called `Levels`. It contains the `_Tiled` directory which you should not touch and a folder with the name of your level showing the basic structure of any level.
 
 In the root, there is a `level.json` file which is the most important descriptor file. It contains references to all used map files, meta data about your level and much more. For a detailed explanation check the Reference section later.
 
@@ -69,12 +69,24 @@ The top left shows the different active layers. Each group layer (yellow folder 
 
 To see an effect quickly, select the `Transitions` layer. Then press `S` to switch to object selection mode. Now it's possible to move the purple transition around with the mouse. Hold the `CTRL key` while moving the mouse to snap the object to the grid, which is very important. Move the transition one grid tile up. The press `CTRL+S` to save. The transition has now moved to the new location in the editor.
 
-## Walls, Properties and Anchors
+## Walls, Properties
 
+Next up let's change the actual level. First, we'll make the wall run all across to the other side (later we'll also put a door in it). To do so, select the `Walls2` layer, then the single wall (third tile in Master), rotate it to the right once and place it into the grid space above start. Voila, the wall is not complete.
 
+While we are at it, click on any layer and then again on `Walls2`. On the left side in the inspector you will now see a couple of `Custom Properties`. These can be specified for many entities and traVRsal will use this as additional information when creating the level. One interesting property is `ConnectToCeiling`. Deactivate it and save. Since tiled is a top-town editor, you can only draw the tiles for the first tile layer. All the ones above can be created procedurally by traVRsal through rules. One of these rules is the `ConnectToCeiling `which will repeat the tile vertically.
+
+To target a specific vertical layer for an object, the `Y` property can be used. Click the `+` icon in the bottom left corner to add a new property to the layer. Enter `Y` as the name and `int` as the type. Put in `2` for the value and save. The wall is now offset to the middle of the room. Activating `ConnectToCeiling `again will now only fill the area above height 2.
+
+## Auto-Scaling and Anchors
+
+One thing you might have already noticed is that Tiled only shows a 3 by 3 grid, while the level is 4 by 4 wide. This is because of auto-scaling. As a rule of thumb you should try to design your rooms with the lowest possible grid size. Once traVRsal supports 3 by 3 rooms in the future, then all these levels will be playable. Otherwise the players will need a bigger play area to accommodate the needed tile count.
+
+While the scaling is very sophisticated, it cannot do everything automatically due to ambiguity. Custom properties help traVRsal to do the right thing. If you select the `Walls2` layer again, you will see an Anchor property. The first part is for horizontal, the second part for vertical anchoring inside the grid. `-1,0` means that the whole layer should be anchored to the left exterior wall. Let's see this in action. 
+
+In the editor, press `F2` to bring up the `Play Area Settings` and select the second one which consists of more tiles.
 
 ## Doors & Variables
 
 # Next Steps
 
-* [Recreating PacMan](Recreating PacMan)
+* [Recreating PacMan](Recreating-PacMan)
