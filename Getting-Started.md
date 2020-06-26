@@ -97,11 +97,21 @@ Select the `Door` from the `Master tileset` and (while holding down CTRL like al
 
 ## Custom objects
 
-Since this is a just a sample door let's create our own. 
+Since this is just a sample door let's create our own. For the sake of this example we'll only use a big box but of course you can create the door of your dreams as well.
+
+
 
 ## Procedural Labyrinths
 
+If you navigate to room 3 there is a Labyrinth. There is no corresponding tmx file in the data folder though so either this is a room which is reused from another level or a generated one. To check let's go back to tiled again and select the transitions layer and then the purple transition in the lower left corner.
+
+In the properties inspector there are a couple of interesting properties:
+
 ## Spawning
+
+We now have the basic outline of our level but other than that it is rather empty. Spawn Rules allow to do procedural placement of objects to fill the level with details quickly.
+
+In the level 
 
 ## Audio
 
