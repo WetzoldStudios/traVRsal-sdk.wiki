@@ -34,7 +34,7 @@ Rooms are confined to the play area. In order to support looking out of the wind
 
 ## Procedural Creation
 
-To adapt to changing play areas, procedural creation can be very helpful. Supported generators are labyrinths and paths.
+To adapt to changing play areas, procedural creation can be very helpful. There are multiple tools available and more will come over time. Room-scale generators are labyrinths and path-ways. Generators spanning across the whole level are spawn rules. Generators only affecting an individual tile are object and material repeaters that fill the vertical space of a room.
 
 ## Object Spawning
 
