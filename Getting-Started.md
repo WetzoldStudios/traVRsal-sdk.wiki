@@ -101,7 +101,7 @@ In the Tiled editor, select the door. An empty custom property `Variable` alread
 
 From the `Master tileset` select the `Button` and put it next to the door (rotate 90 degrees). Enter `door` as the variable in its properties. While there also add the `int` property `Y` with value `2` and `string` property `Anchor` with value `0,1` which will ensure the button is at a reasonable height and always next to the door. Voila. The players can now press the button to open the door.
 
-## Custom objects
+## Custom Objects
 
 Since this is just a sample door, let's create our own. For the sake of this example we'll only use a big box but of course you can create the door of your dreams as well.
 
@@ -127,11 +127,17 @@ If you navigate to room 3 there is a Labyrinth. There is no corresponding TMX fi
 
 In the properties inspector there are a couple of interesting properties:
 
+* `MazeRooms`: the name of a room(s) to act as labyrinth templates
+* `MazeTransitions`: the number of rooms to be generated out of the templates
+* `TargetRoom`: the name of the room to follow after the labyrinth. A special name is `[exit]` marking the end of the level.
+
+The `/Base` level already contains a couple of labyrinth blueprints that can be used. It's of course also easily possible to create these on your own. Feel free to play around with the `MazeTransitions` and see the effects on the level in the editor.
+
 ## Spawning
 
-We now have the basic outline of our level but other than that it is rather empty. Spawn Rules allow to do procedural placement of objects to fill the level with details quickly.
+We now have the basic outline of our level but other than that it is rather empty. `Spawn Rules` allow to do procedural placement of objects filling the level with details quickly.
 
-In the level 
+In the level descriptor add a new `spawnRules` section and for convenience let's reuse a fungus from the Pyramid level.
 
 ## Audio
 
