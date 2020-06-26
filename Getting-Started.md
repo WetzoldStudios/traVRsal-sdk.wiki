@@ -35,7 +35,7 @@ With the mouse the scene can be inspected. Hold the `left mouse button` to rotat
 
 The top bar contains all main functions to add additional overlays, switch the play area size to check if the level scales correctly, pause/continue the game, reload with specific settings and more.
 
-The bar on the left-hand side shows data about the level, the current room and floor, as well as the layers (which correspond to the layers in the Tiled map files and spawn rules) and variables. Layers can be toggled on and off. Variables support the same, providing a convenient way to test logic without having to interact with objects (e.g. buttons) all the time.
+The bar on the left-hand side shows data about the level, the current room and floor, as well as the layers (which correspond to the layers in the Tiled map files and spawn rules) and variables. Layers can be toggled on and off. Try it out! Variables support the same, providing a convenient way to test logic without having to interact with objects (e.g. buttons) all the time.
 
 The bottom of the screen will show if there are any errors or warnings that you need to take care of. Errors must always be resolved. Warnings can also happen if for example spawn rules do not find a fitting target. Depending on your level, this might not be an issue. 
 
@@ -95,11 +95,19 @@ Create a new `Object Layer` first and call it `Objects` (or whatever you like). 
 
 Select the `Door` from the `Master tileset` and (while holding down CTRL like always) put it above the start grid tile. Once placed, click the `Rotate Right` button once to make it face the wall. This will, for reasons only Tiled knows, move the door one grid down, so move it up again (holding CTRL, just as a reminder). Save and voila, we have a door.
 
+The next task is to open it somehow. The default door already comes with an example behavior that simply hides the door. To do so, variables are used. In the traVRsal editor, select `Variables` on the left side. Initially, the only registered variable is `lights`. You can change the variable directly by activating and removing the check mark.
+
+In the Tiled editor, select the door. An empty custom property `Variable` already exists. Enter `door` and save. traVRsal will now display a second variable which will hide the door if activated. Players don't have a variable menu though to change variables (and neither should they). They need other means of affecting it. This is where your creativity comes into play. It could be changed by moving something, pulling a lever or pressing a button or anything you can imagine. Let's use the default button in this example.
+
+From the `Master tileset` select the `Button` and put it next to the door (rotate 90 degrees). Enter `door` as the variable in its properties. While there also add the `int` property `Y` with value `2` and `string` property `Anchor` with value `0,1` which will ensure the button is at a reasonable height and always next to the door. Voila. The players can now press the button to open the door.
+
 ## Custom objects
 
-Since this is just a sample door let's create our own. For the sake of this example we'll only use a big box but of course you can create the door of your dreams as well.
+Since this is just a sample door, let's create our own. For the sake of this example we'll only use a big box but of course you can create the door of your dreams as well.
 
+A great tool to model inside Unity is ProBuilder which can be installed as a package. For now, create a new 3D Cube with the Scale (0.5, 2.5, 0.05). The pivot point will be in the center, which is not what traVRsal is expecting by default. It's very easy to adjust though. Create a new `Empty Game Object` in the scene, name it `MyDoor` and move the cube under it as a child. Set the position of the cube to `(-0.25, 1.25, -0.025)` which basically moves it exactly half of its width/height/depth. Selecting `MyDoor` will show that the pivot position is now `front bottom left`, which is exactly the default for traVRsal objects.
 
+Drag the `MyDoor` object from the scene into the `Pieces folder` to create a prefab with the same name. Exchange the `Type` stated in Tiled for the door from `/Base/Door` to `MyDoor`. After saving, the door will suddenly disappear in the editor and two warnings appear, that the prefab could not be found. This is due to the packaging which we did not do yet. From the Unity menu, open traVRsal/Publisher.
 
 ## Procedural Labyrinths
 
