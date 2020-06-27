@@ -5,3 +5,13 @@
 While there are ways to load C# code at runtime this is not something I currently consider production quality across many possible different deploy targets (PC, Quest, VR...). It is also very low-level as it leaves all the tasks to the developer. Designers are locked out using such a way.
 
 The more reasonable way is either custom pre-made logic or a visual editing tool which creates logic that is interpreted at runtime instead of compiled. traVRsal actually contains both, multiple powerful logic components and support for two node-based solutions to really create custom logic, react to events and influence objects in the scene.
+
+## How can I contribute or give feedback?
+
+As of now the Discord channel is the best way to get into the conversation.
+
+## Why is the required Unity version so high?
+
+While traVRsal tries to make things look as simple as possible, the technology under the hood is actually very sophisticated and demanding. Universal Render Pipeline, fast mobile post effects, super efficient batching, addressables, GPU lightbaking, Vulkan, modern C#, fast iteration cycles and many more simply require to be in the cutting edge of technology.
+
+Since you only need to use this specific version to create levels this should not be an issue hopefully. And maybe even a nice way to discover new Unity features.
