@@ -37,7 +37,7 @@ The top bar contains all main functions to add additional overlays, switch the p
 
 The bar on the left-hand side shows data about the level, the current room and floor, as well as the layers (which correspond to the layers in the Tiled map files and spawn rules) and variables. Layers can be toggled on and off. Try it out! Variables support the same, providing a convenient way to test logic without having to interact with objects (e.g. buttons) all the time.
 
-The bottom of the screen will show if there are any errors or warnings that you need to take care of. Errors must always be resolved. Warnings can also happen if for example spawn rules do not find a fitting target. Depending on your level, this might not be an issue. 
+The bottom of the screen will show if there are any errors or warnings that you need to take care of (traVRsal will detect more than 60 different issues). Errors must always be resolved. Warnings can also happen if for example spawn rules do not find a fitting target. Depending on your level, this might not be an issue. 
 
 One warning will initially be shown stating that the level has not been packaged yet. Let's get to this now.
 
