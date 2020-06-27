@@ -1,42 +1,69 @@
-# Room (tilemap)
-* 
+# Room (Tilemap)
+
+* `AmbientColor` (string): HTML color code
+* `InvisibleGround` (bool): indicator if player should be safe from falling
+* `IsExit` (bool): indicator if this is an outro room
+* `IsIntro` (bool): indicator if this is an intro room, will not cause timer to start yet
+* `LightIntensity` (float): value between 0 and 1
+* `LightColor` (string): HTML color code
+* `Music` (string): music file to play when entering room
+* `NoAgents` (bool): flag if agents are prohibited from entering the room
+* `NoSpawning` (bool): prohibit executing any spawn rules in this room
+* `NoSpawning-[key]` (bool): prohibit executing spawn rule [key] in this room
+
+# Floor (Layers)
+
+* `Height` (float): height of room in meters
+* `Underground` (bool): indicator if this room is under ground, multiple underground rooms are possible
 
 # Layers and Objects
 
 Objects will inherit layer properties if they don't override them.
 
-* Anchor: 
-* AtCeiling
-* AutoFill
-* CheckOccupiedNeighbor
-* ConnectToCeiling
-* FillHoles
-* GenerateMaze
-* Height
-* Images
-* MatchPosition
-* Materials
-* MazeRooms
-* MazeTransitions
-* MazeType
-* NoSpawning
-* NoSpawning-[key]
-* OneWay
-* Scale
-* SkipOccupied
-* Snap
-* ReplaceMaterial-
-* ReplaceObject-
-* SpawnRule-[key]-Amount
-* SpawnRule-[key]-AmountType
-* SpawnRule-[key]-DistributionType
-* SpawnRule-[key]-ObjectKey
-* TargetRoom
-* Underground
-* Variable
-* Variable-ImageFolder-[key]
-* Virtual
-* Y (int)
-* Y (string)
+* `Anchor` (string): position inside tile grid, e.g. "0,1" for first column, second row from the bottom
+* `AtCeiling` (bool): indicator that object should be moved to the ceiling
+* `AutoFill` (bool): indicator if when auto-scaling, objects of the same type should be placed in eventual gaps in X and Z direction
+* `AutoWidth` (bool): adjust scale of object depending on room scale compared to original design scale
+* `CheckOccupiedNeighbor` (bool): indicator if not only same but also neighboring tile should be checked for `SkipOccupied` match, since e.g. front and back walls or doors can be on neighboring tiles
+* `ConnectToCeiling` (bool): indicator if tiles should be repeated vertically until ceiling
+* `Damage` (int): override to damage an object with assigned `DamageInflictor` should cause
+* `Death` (bool): indicator if player touching the object should cause instant death
+* `DontCountAsTarget` (bool): override to not count towards targets hit for an object with assigned `Damageable`
+* `FillHoles` (bool): indicator if also diagonal gaps during auto-scaling should be filled, e.g. for ground and ceiling
+* `Health` (int): override to health an object with assigned `Damageable` should have
+* `Images` (string): either name of image to assign or `[variable]` indicating to use the assigned variable (most used for combos)
+* `MatchPosition` (string): causes placement at the exact same coordinates as another named object in a specific room has been placed, e.g. MyRoom1-Door
+* `Materials` (string): Materials to be assigned to objects
+* `NoPropagate-Virtual` (bool): indicator that `Virtual` attribute should not be set again on filler objects during auto-scaling
+* `Scale` (float): Adjustment to scale of the object, base value being 100
+* `SkipOccupied` (string): object key of the object that should block tile placement of this one
+* `Snap` (bool): indicator if object should be snapped to the nearest wall it faces (will only work on walls very close to current tile)
+* `Socket` (string):
+* `StretchToCeiling` (bool): indicator if object should be scaled all the way up
+* `Type`: explicit type override for a tile to use instead of original defined one
+* `ValidSockets` (string): optional placement restriction, list of possible socket types the object can be put in
+* `Variable` (string): name of variable to associate with the object
+* `Virtual` (bool): indicator if this is just a tile facilitating world construction without any art assets behind
+* `XOffset` (float): direct offset in meters in horizontal direction
+* `Y` (int): tile index (lowest is 0) where object should be placed 
+* `Y` (string): list of tile indices to explicitly place objects multiple times vertically but intentionally leave some spots out
+* `ZOffset` (float): direct offset in meters in forward direction
+
+# Maze
+
+* `HoleProbability` (float): value between 0-100 how likely inner maze walls for levels of tile count 5 and greater should be removed again to create bigger sub-rooms
+* `GenerateMaze` (bool): indicator that a maze should be generated, needs to be accompanied by other maze properties
+* `MazeRooms` (string): name(s) of room(s) to use as maze template, typically a room marked Virtual, multiple exist already in /Base
+* `MazeTargetPosition` (string): manual override for coordinates where transition out of maze should occur (e.g. "0,3")
+* `MazeTransitions` (int): number of labyrinth rooms to create
+* `MazeType` (string): Maze - generates a labyrinth with walls, Path - generates a single path out of tiles specified as ObjectKeys
+* `ObjectKey` (string): key of object to be used for path mazes as ground tile
+
+# Scenery
+
+* `SceneryName` (string): property on `/Base/Scenery` objects to indicate which scenery prefab to load
 
 # Transitions
+
+* `OneWay` (bool): boolean indicating if a transition can only be crossed once and then closes automatically
+* `TargetRoom` (string): name of room to enter when crossing transition, `[exit]` is a special room name marking the exit of the level
