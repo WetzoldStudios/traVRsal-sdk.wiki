@@ -10,7 +10,7 @@ Some assumptions are made regarding objects and how they are set up. The most im
 
 ## The Grid
 
-Every object is placed onto a grid. The grid dimensions can change for every player and are determined through the available play area and the size of each grid tile which players can specify in the settings. This way very small as well as very large play areas are supported. Larger tile sizes provide wider corridors and are typically preferred.
+Every object is placed onto a grid. The origin (0,0) is at the lower-left corner. The grid dimensions can change for every player and are determined through the available play area and the size of each grid tile which players can specify in the settings. This way very small as well as very large play areas are supported. Larger tile sizes provide wider corridors and are typically preferred.
 
 ## Automatic Scaling
 
