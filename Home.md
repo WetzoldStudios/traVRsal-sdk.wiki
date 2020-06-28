@@ -1,8 +1,6 @@
 # Introduction
 
-traVRsal brings natural walking to VR. It is an engine on top of Unity for creating immersive, room-scale experiences utilizing impossible spaces and non-euclidean geometry.
-
-Using the SDK, anybody can now easily create such experiences, filled with wonders and surprises.
+traVRsal brings natural walking to VR. It is an engine on top of Unity for creating immersive, room-scale experiences utilizing impossible spaces and non-euclidean geometry. Using the SDK, anybody can now easily create such experiences.
 
 This documentation is also available in PDF Format: [Download](https://www.wetzold.com/files/documentation.pdf)
 
