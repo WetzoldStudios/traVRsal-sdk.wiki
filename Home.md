@@ -2,11 +2,11 @@
 
 traVRsal brings natural walking to VR. It is an engine on top of Unity for creating immersive, room-scale experiences utilizing impossible spaces and non-euclidean geometry. Using the SDK, anybody can now easily create such experiences.
 
-This documentation is also available in PDF Format: [Download](https://www.wetzold.com/files/documentation.pdf)
+This documentation is also available in PDF format: [Download](https://www.wetzold.com/files/documentation.pdf)
 
 # Workflow
 
-For level creation multiple programs are involved: 
+traVRsal is a procedural modeler. This means one does not simply place objects into the world but rather utilizes rules and constraints to describe it. There is instant visual feedback though. For level creation multiple programs are involved: 
 * the placement of objects is done in a tilemap editor called Tiled
 * level metadata, logic, art assets and the final upload are done in the Unity editor with the traVRsal plugin
 * preview, simulation and inspection on a screen with mouse and keyboard are done with the locally installed PC version of traVRsal: running as a permanently visible companion during level creation, including auto-refresh for instant feedback
