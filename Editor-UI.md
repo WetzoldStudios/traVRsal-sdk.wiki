@@ -12,4 +12,4 @@
 * `S` or `Down`: Previous Floor
 * `F-Keys`: As shown in toolbar
 * `Alt-Left` : Hide UI
-* `Escape` : Close any open popups
+* `Escape` : Close any open pop-ups
