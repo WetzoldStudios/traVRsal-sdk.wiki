@@ -22,7 +22,7 @@ Objects are placed inside rooms, which can be either created manually or prozedu
 
 ## Transitions
 
-Rooms are connected through transitions which lead the player into a different room. By intelligently placing transitions the player will be able to continuously walk without noticing he is only moving in the very confined area of his play space.
+Rooms are connected through transitions which lead the player into a different room. By intelligently placing transitions the player will be able to continuously walk without noticing he is only moving in the very confined area of his play space. traVRsal can punch glitch-free holes into single walls, producing the perfect illusion.
 
 ## Redirected Walking
 
