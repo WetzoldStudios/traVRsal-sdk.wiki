@@ -14,12 +14,11 @@ For level creation multiple programs are involved:
 * preview, simulation and inspection on a screen with mouse and keyboard are done with the locally installed PC version of traVRsal: running as a permanently visible companion during level creation, including auto-refresh for instant feedback
 * testing of the final level inside VR (soon)
 
-# Getting Started
+# First Steps
 
 * [Concepts](Concepts)
 * [Installation](Installation)
 * [Getting Started](Getting-Started)
-* [Reference](Reference)
 
 # Roadmap
 
