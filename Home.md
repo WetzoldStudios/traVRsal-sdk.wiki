@@ -4,6 +4,8 @@ traVRsal brings natural walking to VR. It is an engine on top of Unity for creat
 
 Using the SDK, anybody can now easily create such experiences, filled with wonders and surprises.
 
+This documentation is also available in PDF Format: [Download](https://www.wetzold.com/files/documentation.pdf)
+
 # Workflow
 
 For level creation multiple programs are involved: 
