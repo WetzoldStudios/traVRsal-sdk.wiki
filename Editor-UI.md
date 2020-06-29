@@ -30,6 +30,7 @@ Variables can be toggled on or off. Combos will show their target order.
 
 When activating gizmos in the editor, the following overlays are provided:
 
+* `Play Area`: red outline on ground level
 * `Navigation`: a solidly colored area showing the detected nav-mesh inside each room
 * `Position Information`: an indicator per grid tile about the detected properties there
   * red sides: closed wall
