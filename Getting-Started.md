@@ -1,6 +1,6 @@
 # Introduction
 
-This section assumes you have successfully installed all required components and the `Load Level` button in the traVRsal editor is visible. The goal of this exercise is to make you familiar with the basic workflow, files and folders, conventions and to create a first level utilizing many of the available concepts.
+This section assumes you have successfully installed all required components and the `Load Level` button in the traVRsal editor is visible. The goal of this exercise is to make you familiar with the basic workflow, files and folders, conventions and to create a first level utilizing many of the available concepts. It is intended to be read from top to bottom.
 
 # Hello World
 
