@@ -123,7 +123,7 @@ Now the node-based approach. Delete both components again and add an `X Node Gra
 
 ## Procedural Labyrinths
 
-If you navigate to room 3 there is a Labyrinth. There is no corresponding TMX file in the data folder though, so either this is a room which is reused from another level or a generated one. To check let's go back to Tiled and select the `Transitions` layer and then the purple transition in the lower left corner.
+If you navigate to room 3 there is a labyrinth. There is no corresponding TMX file in the data folder though, so either this is a room which is reused from another level or a generated one. To check let's go back to Tiled and select the `Transitions` layer and then the purple transition in the lower left corner.
 
 In the properties inspector there are a couple of interesting properties:
 
@@ -138,6 +138,21 @@ The `/Base` level already contains a couple of labyrinth blueprints that can be 
 We now have the basic outline of our level but other than that it is rather empty. `Spawn Rules` allow to do procedural placement of objects filling the level with details quickly.
 
 In the level descriptor add a new `spawnRules` section and for convenience let's reuse a fungus from the Pyramid level.
+
+```json
+"spawnRules": [
+    {
+        "key": "Fungus",
+        "objectKeys": [
+            "/Pyramid/Fungus"
+        ]
+    }
+]
+```
+
+Reloading the level will now show a couple of fungus on the floor. There are tons of options now. The most noteworthy are the `AmountType` and `Restrictions`. The `AmountType` can either be the `TOTAL` number of items to spawn (default 10), e.g. 4 secret keys, which are then spread out over the level, or a `PERCENTAGE` depending on the room size (100% being on all tiles) or a `PROBABILITY` (between 0-100) how likely a spawn should be.
+
+Restrictions allow to limit where objects can be put. Two prominent ones are `CORNER` and `DEADEND`. Multiple restrictions are also possible.
 
 ## Audio
 
