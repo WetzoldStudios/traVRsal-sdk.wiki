@@ -10,7 +10,7 @@ Some variables are already pre-defined. These are:
 
 # Combination Variables
 
-Imagine an escape room setting where the player has to activate something in a specific order. This can easily be implemented with a special type of variable. Whenever you prefix a variable name with `combo_`, combo behavior will be activated and the variable will only be true if all parts of the combo are also true. In addition, a target sequence can be supplied or randomly generated (which has the advantage that the sequence is different with every play through) so that also the order matters.
+Imagine an escape room setting where the player has to activate something in a specific order. This can easily be implemented with a special type of variable. Whenever you prefix a variable name with `combo-`, combo behavior will be activated and the variable will only be true if all parts of the combo are also true. In addition, a target sequence can be supplied or randomly generated (which has the advantage that the sequence is different with every play through) so that also the order matters.
 
 # Initial Values 
 
