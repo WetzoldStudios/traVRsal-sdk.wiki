@@ -24,9 +24,14 @@ Objects are placed inside rooms, which can be either created manually or prozedu
 
 Rooms are connected through transitions which lead the player into a different room. By intelligently placing transitions the player will be able to continuously walk without noticing he is only moving in the very confined area of his play space. traVRsal can punch glitch-free holes into single walls, producing the perfect illusion.
 
+<img src="Images/EngineDescription.jpg" width="320" height="250">
+
 ## Redirected Walking
 
 While transitions help to naturally walk to other rooms, additional concepts can be used to increase the immersion. A player could use an elevator, a cable car, a crane or other means to be transported without him moving. As of now, only elevators are supported but redirected walking will play a very big role for the engine in the future.
+
+<img src="Images/Concepts_02_sm.jpg" width="320" height="250">
+<img src="Images/Concepts_03_sm.jpg" width="320" height="250">
 
 ## Scenery
 
