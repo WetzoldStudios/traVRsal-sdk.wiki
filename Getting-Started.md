@@ -173,6 +173,24 @@ Restrictions allow to limit where objects can be put. Two prominent ones are `co
 
 ## Audio
 
+Sound comes in three flavors, background music, sound effects and voice. Let's add all three. First, be aware that audio can be muted in the editor in the top bar so if nothing plays, that will be the main reason. Also, in pause-mode no audio will be played.
+
+Background music can be started when entering a room. When another room sets a different music file, a cross-fade will be done. Music will only change forward though, so going back to a former room will not play its music again. In Tiled, go to the room properties through the menu `Map > Map Properties...`. There add a `String` property `Music` and set `/Base/Nordic Title.wav`. Voila.
+
+Now let's add an audio effect when the door opens.
+
+There is also the option to have the computer generated voice say arbitrary things, e.g. when opening the door. To do so, add a `speech` section into the level descriptor:
+
+```json
+"speech": [
+    {
+        "event": "VARIABLE_ON",
+        "key": "Door",
+        "text": "It's dangerous to go alone! Take this."
+    }
+]
+```
+
 # Next Steps
 
-* [Recreating PacMan](Recreating-PacMan)
+* [Learn from existing levels](https://github.com/WetzoldStudios/traVRsal-levels)
