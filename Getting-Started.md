@@ -16,14 +16,14 @@ Underneath are multiple folders, each with a special purpose. The folder names a
 
 * `Audio/Effects`: sound effect files to be played adhoc
 * `Audio/Music`: music files to be played in the background
-* `Data`: map files for the rooms
+* `Data`: map files for the rooms, an optional `level.world` file listing all the map files in use
 * `Images`: images and textures used when direct image references are possible in a level
-* `Logic`: Logic graphs of XNode and Flow Canvas
+* `Logic`: Logic graphs of `XNode` and `Flow Canvas`
 * `Materials`: Shaders and materials
 * `Pieces`: Object prefabs and meshes
 * `Sceneries`: Scenery prefabs
 
-You can store files references by the items in the folders somewhere else if wanted as due to the reference they will still be pulled into the final package correctly. An example would be image files for materials, where the material file must be in the `Materials folder` but the images files can be anywhere.
+You can store files referenced by the items in folders somewhere outside the `Levels` folder if wanted. Due to the reference they will still be pulled into the final package correctly. An example would be image files for materials, where the material file must be in the `Materials` folder but the images can be anywhere.
 
 ## First Test
 
@@ -177,7 +177,7 @@ Sound comes in three flavors, background music, sound effects and voice. Let's a
 
 Background music can be started when entering a room. When another room sets a different music file, a cross-fade will be done. Music will only change forward though, so going back to a former room will not play its music again. In Tiled, go to the room properties through the menu `Map > Map Properties...`. There add a `String` property `Music` and set `/Base/Nordic Title.wav`. Voila.
 
-Now let's add an audio effect when the door opens.
+Now let's add a custom audio effect when the door opens. In Unity open the `MyDoor` prefab and add the `Audio Player` logic component. Since it is a reactor, also add the `Variable Listener` again and set the `Action` to `Call Reactors`. Now add an `Audio Source` and deactivate `Play On Awake`. If you have an audio file already, import it now, otherwise let's go to the Asset Store and download the free `44.1 General Library` audio pack. From there, use any file, e.g. the `Door_Church_Closing_Locking_01`. Save, package and activate the `door` variable. The door now makes sounds when opening and closing.
 
 There is also the option to have the computer generated voice say arbitrary things, e.g. when opening the door. To do so, add a `speech` section into the level descriptor:
 
@@ -185,7 +185,7 @@ There is also the option to have the computer generated voice say arbitrary thin
 "speech": [
     {
         "event": "VARIABLE_ON",
-        "key": "Door",
+        "key": "door",
         "text": "It's dangerous to go alone! Take this."
     }
 ]
