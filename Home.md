@@ -2,7 +2,7 @@
 
 Use the SDK to easily create natural walking VR experiences.
 
-This documentation is also available in PDF format: [Download](https://www.wetzold.com/files/documentation.pdf)
+This documentation is also available in [PDF format](https://www.wetzold.com/files/documentation.pdf).
 
 ![](Images/Editor.gif)
 
