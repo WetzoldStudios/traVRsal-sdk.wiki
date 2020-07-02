@@ -4,6 +4,8 @@ Use the SDK to easily create natural walking VR experiences.
 
 This documentation is also available in PDF format: [Download](https://www.wetzold.com/files/documentation.pdf)
 
+![](Images/Editor.gif)
+
 # Workflow
 
 traVRsal is a procedural modeler. This means one does not simply place objects into the world but rather utilizes rules and constraints to describe it. There is instant visual feedback for quick-turnaround times. For level creation multiple programs are involved: 
