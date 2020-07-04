@@ -11,7 +11,7 @@ There are many sections that can be used. Non are mandatory though.
 * `name` (string): if missing, level key will be used
 * `category` (string): default "Experience"
 * `shortDescription` (string)
-* `longDescription` (string): if missing, shortDescription will be used
+* `longDescription` (string): if missing, `shortDescription` will be used
 * `coverImage` (string): if missing, default cover image will be used
 * `credits` (array): one or more blocks of credits for people who contributed to a level
 * `availableTime` (int): seconds a player has to complete the level (default 300), -future-
