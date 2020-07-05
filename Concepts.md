@@ -63,6 +63,10 @@ There is extensive support for self-moving agents. These will move along the aut
 
 Game logic allows to react to actions of the player. There are two main systems available: components and nodes. Both systems will work with variables that can be defined or are automatically created, e.g. is a certain door open (yes/no). Components provide pre-made high-level logic to react to variable changes, like moving an object, playing an audio file etc. Nodes allow to use more low-level building blocks to create custom logic, do calculations, express conditions and much more.
 
+## Navigation 
+
+Mapping out impossible spaces requires special techniques as room are typically overlapping each other. A navmesh is automatically calculated inside each room so that navigation of agents can happen. This also allows to point into the directions towards the next or previous room. An overview map could be done with elongated corridors but is a topic for the future.
+
 ## Audio & Voice
 
 Background music can be defined per room and will transition smoothly. Sound FXs can be attached to interactions in the world. To make the world more alive, computer generated voices can be used to talk to the player. These texts can be triggered by world events, like walking into a room, on variable changes or when objects become visible for the first time. All audio is routed through a central mixer so that players can set the Music, FX and Voice volumes to match their preferences.
