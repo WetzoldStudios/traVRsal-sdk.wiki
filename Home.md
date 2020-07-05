@@ -27,5 +27,5 @@ traVRsal is a procedural modeler. This means one does not simply place objects i
 * [Variables](Variables)
 * [Level Descriptor](Level-Descriptor)
 * [Tiled Properties](Tiled-Properties)
-* [Custom Shaders](Custom-Shaders)
+* [Shaders & Materials](Shaders-&-Materials)
 * [FAQ](FAQ)
