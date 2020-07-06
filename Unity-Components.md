@@ -5,10 +5,11 @@ While C# scripts are not possible, many components can be used freely to add beh
 # Available Components
 
 * Default Unity 2019.3: no restrictions
-* Unity NavMesh Components
-* TextMesh Pro
-* ProBuilder
+  * Unity NavMesh Components
+  * TextMesh Pro
+  * ProBuilder
 * Flow Canvas
+* Living Particles
+* Michsky Dark UI, Modern UI, Shift UI
 * Odin
 * VRTK
-* Michsky Dark UI, Modern UI, Shift UI
