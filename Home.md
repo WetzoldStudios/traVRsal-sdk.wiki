@@ -22,10 +22,11 @@ traVRsal is a procedural modeler. This means one does not simply place objects i
 
 # Reference
 
-* [Unity Plugin ](Unity-Plugin)
 * [Editor UI](Editor-UI)
-* [Variables](Variables)
 * [Level Descriptor](Level-Descriptor)
-* [Tiled Properties](Tiled-Properties)
+* [Logic & Variables](Logic-&-Variables)
 * [Shaders & Materials](Shaders-&-Materials)
+* [Tiled Properties](Tiled-Properties)
+* [Unity Components](Unity-Components)
+* [Unity Plugin](Unity-Plugin)
 * [FAQ](FAQ)
