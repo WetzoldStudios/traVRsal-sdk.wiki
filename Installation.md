@@ -20,10 +20,10 @@ It's typically best to start with downloading Tiled, Unity and the PC editor app
 * SDK (only if the automatic installation through the editor did not work)
   * Go to your Unity project directory and navigate into the `Packages` folder
   * Open the `manifest.json` file in a text editor
-  * Add the following line at the beginning of the `dependencies` list: `"com.wetzold.travrsal.sdk": "https://github.com/WetzoldStudios/traVRsal-sdk",`
+  * Add the following line at the beginning of the `dependencies` list: `"com.wetzold.travrsal.sdk": "https://github.com/WetzoldStudios/traVRsal-sdk.git",`
 * Unity Project
   * Switch back to your Unity project
-  * A new `menu entry traVRsal` should be visible, otherwise something went wrong
+  * A new menu entry `traVRsal` should be visible
   * Go to `Edit/Project Settings...`, then to `traVRsal SDK`
   * Enter the path to where you installed Tiled and close the dialog again
   * Open `traVRsal/Setup` and press the `Setup Tags` button
@@ -47,4 +47,4 @@ It is strongly recommended to always use the latest version of the traVRsal edit
 
 ## SDK
 
-The traVRsal editor will inform you if there are new versions of the SDK available and provide an option to automatically update it for you. Alternatively you can delete the `Lock section` inside the `manifest.json` for traVRsal which will trigger Unity to download the latest master version.
+The traVRsal editor will inform you if there are new versions of the SDK available and provide an option to automatically update it for you.
