@@ -10,7 +10,7 @@ It's typically best to start with downloading Tiled, Unity and the PC editor app
   * Install the latest `Unity 2019.4` version from the [Unity download page](https://unity3d.com/get-unity/download/archive)
   * Create a new empty project from template `Universal Render Pipeline` to contain your levels and save it
 * Tilemap Editor
-  * Install `Tiled ` from [itch.io](https://thorbjorn.itch.io/tiled) (free, version 1.4.1 at time of writing, newer versions typically work just fine)
+  * Install `Tiled` from [itch.io](https://thorbjorn.itch.io/tiled) (free, version 1.4.1 at time of writing, newer versions typically work just fine)
 * PC Editor
   * Download the latest version from the [release page](https://github.com/WetzoldStudios/traVRsal-sdk/releases)
   * Expand the zip file into any directory
