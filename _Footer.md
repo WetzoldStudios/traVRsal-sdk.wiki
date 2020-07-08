@@ -1,3 +1,3 @@
 <p align="center">
-Let's create something truly awesome!
+Create something truly awesome
 </p>
