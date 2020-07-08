@@ -4,7 +4,8 @@ It's typically best to start with downloading Tiled, Unity and the PC editor app
 
 * Git
   * Install `Git for Windows` from [the official site](https://git-scm.com/download/win)
-  * Most likely you will need to restart your PC once to have everything register correctly in the paths
+  * No further settings are needed as the SDK repository is public
+  * It's typically best to restart the PC once to have all paths register correctly
 * Unity
   * Install the latest `Unity 2019.4` version from the [Unity download page](https://unity3d.com/get-unity/download/archive)
   * Create a new empty project from template `Universal Render Pipeline` to contain your levels and save it
