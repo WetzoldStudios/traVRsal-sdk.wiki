@@ -3,7 +3,7 @@
 Getting Started
 * [Concepts](Concepts)
 * [Installation](Installation)
-* [Getting Started](Getting-Started)* []()
+* [Getting Started](Getting-Started)
 
 Reference
 * [Editor UI](Editor-UI)
