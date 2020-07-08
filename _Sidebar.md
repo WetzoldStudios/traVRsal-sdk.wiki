@@ -1,6 +1,6 @@
 [Home](Home)
 
-Getting Started
+First Steps
 * [Concepts](Concepts)
 * [Installation](Installation)
 * [Getting Started](Getting-Started)
