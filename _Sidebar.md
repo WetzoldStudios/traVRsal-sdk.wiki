@@ -1,7 +1,6 @@
 [Home](Home)
 
 Getting Started
-
 * [Concepts](Concepts)
 * [Installation](Installation)
 * [Getting Started](Getting-Started)* []()
