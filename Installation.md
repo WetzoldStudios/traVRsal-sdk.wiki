@@ -7,7 +7,7 @@ It's typically best to start with downloading Tiled, Unity and the PC editor app
   * No further settings are needed as the SDK repository is public
   * It's typically best to restart the PC once to have all paths register correctly
 * Unity
-  * Install the latest `Unity 2019.4` version from the [Unity download page](https://unity3d.com/get-unity/download/archive)
+  * Install the latest `Unity 2020.1` version from the [Unity beta page](https://unity3d.com/beta/2020.1b)
   * Create a new empty project from template `Universal Render Pipeline` to contain your levels and save it
 * Tilemap Editor
   * Install `Tiled` from [itch.io](https://thorbjorn.itch.io/tiled) (free, version 1.4.1 at time of writing, newer versions typically work just fine)
@@ -17,20 +17,17 @@ It's typically best to start with downloading Tiled, Unity and the PC editor app
   * Start `traVRsal.exe`
   * Enter the path to your Unity project
   * Select to add the SDK automatically if not installed yet
-  * All checks except for Tiled should show check-marks now
-* SDK (only if the automatic installation through the editor did not work)
+  * All checks (potentially except for Tiled) should show check-marks now
+* SDK (**only** if the automatic installation through the editor did not work)
   * Go to your Unity project directory and navigate into the `Packages` folder
   * Open the `manifest.json` file in a text editor
   * Add the following line at the beginning of the `dependencies` list: `"com.wetzold.travrsal.sdk": "https://github.com/WetzoldStudios/traVRsal-sdk.git",`
 * Unity Project
   * Switch back to your Unity project
   * A new menu entry `traVRsal` should be visible
-  * Go to `Edit/Project Settings...`, then to `traVRsal SDK`
-  * Enter the path to where you installed Tiled and close the dialog again
-  * Open `traVRsal/Setup` and press the `Setup Tags` button
+  * If you have installed Tiled into a non-default location: Go to `Edit/Project Settings...`, then to `traVRsal SDK`, enter the path to where you installed Tiled to and close the dialog again
 * Final Steps
   * Go back to the `traVRsal editor` and press the `Reload button`
-  * Tiled should now also have a check-mark and the `Load` buttons should be visible
   * You are all set and can proceed directly to `Load Level`
 
 # Optional Components
