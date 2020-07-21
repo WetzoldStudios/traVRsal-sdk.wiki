@@ -30,5 +30,44 @@ Not everything concerns pure data but also structure. In order for traVRsal to k
 
 ## Values
 
+* OriginalValue: Will perform variable replacement inside the referenced components, like the text of a text mesh, e.g. "Hello {PlayerName}"
+* AppVersion
+* LevelCategory
+* LevelCover
+* LevelLongDescription
+* LevelName
+* LevelShortDescription
+* LevelTime
+* PlayerDistance
+* PlayerName
+* SettingDebugMode
+* SettingPadding
+* SettingTileCount
+* SettingTileSizeHint
+* StatAccuracy
+* StatDeaths
+* StatDistanceWalked
+* StatPlayerDamage
+* StatPoints
+* StatShotsFired
+* StatShotsHit
+* StatTargets
+* StatTargetsDestroyed
+* StatTargetsDestroyedRatio
+* StatTimeOnCriticalPath
+
 ## Decisions
 
+* ShowStatAccuracy
+* ShowStatDeaths
+* ShowStatDistanceWalked
+* ShowStatPoints
+* ShowStatTargets
+* ShowStatTimeOnCriticalPath
+* ShowDetailStatAccuracy
+* ShowDetailStatDeaths
+* ShowDetailStatDistanceWalked
+* ShowDetailStatPlayerDamage
+* ShowDetailStatPoints
+* ShowDetailStatTargets
+* ShowDetailStatTimeOnCriticalPath
