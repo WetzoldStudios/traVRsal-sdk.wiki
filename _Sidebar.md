@@ -14,7 +14,8 @@ Reference
 * [Unity Components](Unity-Components)
 * [Unity Plugin](Unity-Plugin)
 
-
 [FAQ](FAQ)
+
+[Troubleshooting](Troubleshooting)
 
 [Wiki as PDF](https://www.wetzold.com/files/documentation.pdf)
