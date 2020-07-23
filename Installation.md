@@ -7,13 +7,13 @@ It's typically best to start with downloading Tiled, Unity and the PC editor app
   * No further settings are needed as the SDK repository is public
   * It's typically best to restart the PC once to have all paths register correctly
 * Unity
-  * Install the latest `Unity 2020.1` version from the [Unity beta page](https://unity3d.com/beta/2020.1b)
+  * Install the latest `Unity 2020.1` version from the [Unity download archive](https://unity3d.com/de/get-unity/download/archive)
   * Create a new empty project from template `Universal Render Pipeline` to contain your levels and save it
 * Tilemap Editor
   * Install `Tiled` from [itch.io](https://thorbjorn.itch.io/tiled) (free, version 1.4.1 at time of writing, newer versions typically work just fine)
 * PC Editor
   * Download the latest version from the [release page](https://github.com/WetzoldStudios/traVRsal-sdk/releases)
-  * Expand the zip file into any directory
+  * Expand the zip file into any directory with easy write access (e.g. C:\traVRsal, but not C:\Programs\....)
   * Start `traVRsal.exe`
   * Enter the path to your Unity project
   * Select to add the SDK automatically if not installed yet
