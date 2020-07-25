@@ -8,6 +8,7 @@ It's typically best to start with downloading Tiled, Unity and the PC editor app
   * It's typically best to restart the PC once to have all paths register correctly
 * Unity
   * Install the latest `Unity 2020.1` version from the [Unity download archive](https://unity3d.com/de/get-unity/download/archive)
+  * Add the Android and the IL2CPP Windows modules
   * Create a new empty project from template `Universal Render Pipeline` to contain your levels and save it
 * Tilemap Editor
   * Install `Tiled` from [itch.io](https://thorbjorn.itch.io/tiled) (free, version 1.4.1 at time of writing, newer versions typically work just fine)
