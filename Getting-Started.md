@@ -12,6 +12,8 @@ We start of by creating an empty level in Unity. This should always be done thro
 
 Under the `Assets folder` there is now a new folder called `Levels`. It contains the `_Tiled` directory which you should not touch and a folder with the name of your level showing the basic structure of any level.
 
+How you structure your project outside the `Levels` folder is completely up to you. Use scenes to visualize your prefabs or put all in the default scene or no scene at all. traVRsal only considers what is in `Levels`.
+
 In the root, there is a `level.json` file which is the most important descriptor file. It contains references to all used map files, meta data about your level and much more. For a detailed explanation check the Reference section later.
 
 Underneath are multiple folders, each with a special purpose. The folder names are a convention and cannot be changed. You can create sub-folders in these as needed.
