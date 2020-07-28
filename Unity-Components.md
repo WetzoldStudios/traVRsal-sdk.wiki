@@ -4,7 +4,7 @@ While C# scripts are not possible, many components can be used freely to add beh
 
 # Available Components
 
-* Default Unity 2019.3: no restrictions
+* Default Unity 2020.1: no restrictions
   * Unity NavMesh Components
   * TextMesh Pro
   * ProBuilder
