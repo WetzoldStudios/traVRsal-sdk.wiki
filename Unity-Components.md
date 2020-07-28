@@ -13,4 +13,4 @@ While C# scripts are not possible, many components can be used freely to add beh
 * Michsky Dark UI, Modern UI, Shift UI
 * Odin
 * Shapes
-* VRTK (deprecated), VRIF (soon)
+* VRIF
