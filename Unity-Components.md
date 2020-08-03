@@ -8,9 +8,9 @@ While C# scripts are not possible, many components can be used freely to add beh
   * Unity NavMesh Components
   * TextMesh Pro
   * ProBuilder
-* Flow Canvas
+* [Flow Canvas](https://assetstore.unity.com/packages/tools/visual-scripting/flowcanvas-33903): creating logic with Flow Canvas will allow you to use many additional nodes and arbitrary C# functionality not available in the simplified XNode version
 * Living Particles
 * Michsky Dark UI, Modern UI, Shift UI
-* Odin
-* Shapes
-* VRIF
+* [Odin](https://assetstore.unity.com/packages/tools/utilities/odin-inspector-and-serializer-89041): the SDK contains an Odin processor file, which enhances many inspectors with additional logic. Not crucial but nice.
+* [Shapes](https://assetstore.unity.com/packages/tools/particles-effects/shapes-173167): 2D & HUD-graphics capabilities
+* [VRIF](https://assetstore.unity.com/packages/templates/systems/vr-interaction-framework-161066): design additional interactions and fine-tune grab behaviour, hand poses etc.
