@@ -19,10 +19,6 @@ It's typically best to start with downloading Tiled, Unity and the PC editor app
   * Enter the path to your Unity project
   * Select to add the SDK automatically if not installed yet
   * All checks (potentially except for Tiled) should show check-marks now
-* SDK (**only** if the automatic installation through the editor did not work)
-  * Go to your Unity project directory and navigate into the `Packages` folder
-  * Open the `manifest.json` file in a text editor
-  * Add the following line at the beginning of the `dependencies` list: `"com.wetzold.travrsal.sdk": "https://github.com/WetzoldStudios/traVRsal-sdk.git",`
 * Unity Project
   * Switch back to your Unity project
   * A new menu entry `traVRsal` should be visible
