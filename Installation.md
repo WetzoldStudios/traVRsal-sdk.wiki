@@ -29,11 +29,7 @@ It's typically best to start with downloading Tiled, Unity and the PC editor app
 
 # Optional Components
 
-Some packages can enhance the development experience while creating levels.
-
-* [Odin](https://assetstore.unity.com/packages/tools/utilities/odin-inspector-and-serializer-89041): the SDK contains an Odin processor file, which enhances many inspectors with additional logic. Not crucial but nice.
-* [Flow Canvas](https://assetstore.unity.com/packages/tools/visual-scripting/flowcanvas-33903): creating logic with Flow Canvas will allow you to use many additional nodes and arbitrary C# functionality not available in the simplified XNode version
-* [Shapes](https://assetstore.unity.com/packages/tools/particles-effects/shapes-173167): 2D & HUD-graphics capabilities
+Some packages can enhance the development experience while creating levels. Check the [Unity Components](Unity Components) page for a full list.
 
 # Updates
 
