@@ -12,6 +12,10 @@ As of now the Discord channel is the best way to get into the conversation.
 
 ## Why is the required Unity version so high?
 
-While traVRsal tries to make things look as simple as possible, the technology under the hood is actually very sophisticated and demanding. Universal Render Pipeline, fast mobile post effects, super efficient batching, addressables, GPU lightbaking, Vulkan, modern C#, fast iteration cycles and many more simply require to be in the cutting edge of technology.
+While traVRsal tries to make things look as simple as possible, the technology under the hood is actually very sophisticated and demanding. Universal Render Pipeline, fast mobile post effects, super efficient batching, addressables, GPU light-baking, Vulkan, modern C#, fast iteration cycles and many more simply require to be in the cutting edge of technology.
 
 Since you only need to use this specific version to create levels this should not be an issue hopefully. And maybe even a nice way to discover new Unity features.
+
+## How can I create bigger rooms consisting of more tiles?
+
+In Tiled open the `Map` menu and select `Resize Map...`. Be aware though that this will limit your player audience to those with bigger available space as their play area might not allow a reasonable experience with more tiles.
