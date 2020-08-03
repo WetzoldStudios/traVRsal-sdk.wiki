@@ -19,3 +19,7 @@ Since you only need to use this specific version to create levels this should no
 ## How can I create bigger rooms consisting of more tiles?
 
 In Tiled open the `Map` menu and select `Resize Map...`. Be aware though that this will limit your player audience to those with bigger available space as their play area might not allow a reasonable experience with more tiles.
+
+## Why is it not possible to install the editor under C:\Program Files...?
+
+The editor will dynamically load data files (asset bundles) from the Internet. To store these, write-access is needed. Apps will not be granted write-access in these special Windows folders and the download will fail therefore.
