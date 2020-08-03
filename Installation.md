@@ -29,7 +29,7 @@ It's typically best to start with downloading Tiled, Unity and the PC editor app
 
 # Optional Components
 
-Some packages can enhance the development experience while creating levels. Check the [Unity Components](Unity Components) page for a full list.
+Some packages can enhance the development experience while creating levels. Check the [Unity Components](Unity-Components) page for a full list.
 
 # Updates
 
