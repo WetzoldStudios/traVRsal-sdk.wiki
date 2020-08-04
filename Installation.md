@@ -9,7 +9,7 @@ It's typically best to start with downloading Tiled, Unity and the PC editor app
 * Unity
   * Install the latest `Unity 2020.1` version from the [Unity download archive](https://unity3d.com/de/get-unity/download/archive)
   * Add the Android and the IL2CPP Windows modules
-  * Create a new empty project from template `Universal Render Pipeline` to contain your levels and save it
+  * Create a new empty project from template `Universal Render Pipeline` to contain your worlds and save it
 * Tilemap Editor
   * Install `Tiled` from [itch.io](https://thorbjorn.itch.io/tiled) (free, version 1.4.1 at time of writing, newer versions typically work just fine)
 * PC Editor
@@ -25,11 +25,11 @@ It's typically best to start with downloading Tiled, Unity and the PC editor app
   * If you have installed Tiled into a non-default location: Go to `Edit/Project Settings...`, then to `traVRsal SDK`, enter the path to where you installed Tiled to and close the dialog again
 * Final Steps
   * Go back to the `traVRsal editor` and press the `Reload button`
-  * You are all set and can proceed directly to `Load Level`
+  * You are all set and can proceed directly to `Load World`
 
 # Optional Components
 
-Some packages can enhance the development experience while creating levels. Check the [Unity Components](Unity-Components) page for a full list.
+Some packages can enhance the development experience while creating worlds. Check the [Unity Components](Unity-Components) page for a full list.
 
 # Updates
 
