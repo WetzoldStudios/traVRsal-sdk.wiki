@@ -1,6 +1,6 @@
 # Introduction
 
-The `level.json` file in the root contains information about the level and also about all entities that are potentially global and not related to an individual single room. It is recommendable to use a JSON-supported editor like Visual Studio Code, that can do validation and also formatting easily.
+The `World.json` file in the root contains information about the world and also about all entities that are potentially global and not related to an individual single zone. It is recommendable to use a JSON-supported editor like Visual Studio Code, that can do validation and also formatting easily.
 
 # Sections
 
@@ -8,13 +8,13 @@ There are many sections that can be used. Non are mandatory though.
 
 ## Meta Data
 
-* `name` (string): if missing, level key will be used
+* `name` (string): if missing, world key will be used
 * `category` (string): default "Experience"
 * `shortDescription` (string)
 * `longDescription` (string): if missing, `shortDescription` will be used
 * `coverImage` (string): if missing, default cover image will be used
-* `credits` (array): one or more blocks of credits for people who contributed to a level
-* `availableTime` (int): seconds a player has to complete the level (default 300), -future-
+* `credits` (array): one or more blocks of credits for people who contributed to a world
+* `availableTime` (int): seconds a player has to complete the world (default 300), -future-
 
 ```json
 "name": "The Pyramid",
@@ -30,8 +30,8 @@ There are many sections that can be used. Non are mandatory though.
 
 ## Settings
 
-* `levelData` (array): one or more blocks of level data references where room definitions should be loaded from ("Base" is always included), default "Data/Level.world"
-  * `type` (enum): TILEMAP, TILEMAP_WORLD (default), LEVEL
+* `worldData` (array): one or more blocks of world data references where zone definitions should be loaded from ("Base" is always included), default "Data/Config.world"
+  * `type` (enum): TILEMAP, TILEMAP_WORLD (default), WORLD
   * `fileName` (string)
 * `enablePost` (bool): activates post-processing filters at the cost of performance, needed when player can loose health
 * `settings` (array): one or more blocks of settings a user can set before starting a level, can be reacted on in `spawnRules`, will be persisted for the user
@@ -52,7 +52,7 @@ There are many sections that can be used. Non are mandatory though.
 ]
 ```
 
-## Level Targets
+## World Targets
 
 * `kpis` (string): performance indicators to be shown on Game Over overview screen
 * `detailKPIs` (string): performance indicators to be shown on Game Over detail screen
@@ -91,8 +91,8 @@ There are many sections that can be used. Non are mandatory though.
 
 ## Items
 
-* `initialItemRight`: object key reference to an item that should be in the players main hand at level start
-* `initialItemLeft`: object key reference to an item that should be in the players alternative hand at level start
+* `initialItemRight`: object key reference to an item that should be in the players main hand at world start
+* `initialItemLeft`: object key reference to an item that should be in the players alternative hand at world start
 
 ```json
 "initialItemLeft": "/Base/Flashlight",
@@ -109,7 +109,7 @@ There are many sections that can be used. Non are mandatory though.
   * `amount` (int): default 10
   * `distributionType` (enum): EVEN (default), RANDOM
   * `orientation` (enum): WEST, EAST, SOUTH, NORTH, TOP, BOTTOM, RANDOM_SIDE, FREE_SIDE, NONE, PATH_AHEAD, PATH_BACK, SAME, OPPOSITE
-  * `validRooms` (string array)
+  * `validZones` (string array)
   * `validSockets` (string array)
   * `flipOrientation` (bool)
   * `atCeiling` (bool): move object to the ceiling
@@ -160,7 +160,7 @@ There are many sections that can be used. Non are mandatory though.
 ## Speech
 
 * `speech` (array): one or more blocks of speech rules
-  * `event` (enum): LOADING_DONE, VARIABLE_ON, VARIABLE_OFF, ENTER_ROOM, ENTER_TRANSITION, SEE_OBJECT, HEAR_OBJECT
+  * `event` (enum): LOADING_DONE, VARIABLE_ON, VARIABLE_OFF, ENTER_ZONE, ENTER_TRANSITION, SEE_OBJECT, HEAR_OBJECT
   * `repetition` (enum): ONCE (default), ALWAYS
   * `key` (string): object/room/variable key
   * `text` (string): text to speak
@@ -169,7 +169,7 @@ There are many sections that can be used. Non are mandatory though.
 ```json
 "speech": [
     {
-        "event": "ENTER_ROOM",
+        "event": "ENTER_ZONE",
         "key": "Intro",
         "text": "Time is ticking. Collect as many elements as you can and find your way out again."
     },
