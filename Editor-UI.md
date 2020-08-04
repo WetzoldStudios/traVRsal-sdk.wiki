@@ -18,8 +18,8 @@ Variables can be toggled on or off. Combos will show their target order.
 
 ## Keyboard Shortcuts
 
-* `A` or `Left`: Previous Room
-* `D` or `Right`: Next Room
+* `A` or `Left`: Previous Zone
+* `D` or `Right`: Next Zone
 * `W` or `Up`: Next Floor
 * `S` or `Down`: Previous Floor
 * `F-Keys`: As shown in toolbar
@@ -31,14 +31,14 @@ Variables can be toggled on or off. Combos will show their target order.
 When activating gizmos in the editor, the following overlays are provided:
 
 * `Play Area`: red outline on ground level
-* `Navigation`: a solidly colored area showing the detected nav-mesh inside each room
+* `Navigation`: a solidly colored area showing the detected nav-mesh inside each zone
 * `Position Information`: an indicator per grid tile about the detected properties there
   * red sides: closed wall
   * small red circle on top: closed ceiling
   * all sides white: no spawning on this tile
-  * green side: transition to next room
-  * yellow side: transition to previous room
+  * green side: transition to next zone
+  * yellow side: transition to previous zone
   * crossed out tile: dead-end
   * bigger red square at bottom: closed ground
-  * green arrow: direction to next room
-  * yellow arrow: direction to previous room
+  * green arrow: direction to next zone
+  * yellow arrow: direction to previous zone
