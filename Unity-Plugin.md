@@ -1,14 +1,14 @@
 # Introduction
 
-The traVRsal Unity plugin is responsible for creating and packaging levels inside Unity. The tools can be found under the `traVRsal` menu.
+The traVRsal Unity plugin is responsible for creating and packaging worlds inside Unity. The tools can be found under the `traVRsal` menu.
 
 # Setup
 
-The setup tool is used to perform initial setup and create new levels. 
+The setup tool is used to perform initial setup and create new worlds. 
 
-## New Level
+## New World
 
-The level key requires special attention: It must be unique and cannot be changed later after the level is published. Key registration will come shortly.
+The world key requires special attention: It must be unique and cannot be changed later after the world is published. Key registration will come shortly.
 
 ## Initial Setup & Update
 
@@ -16,19 +16,18 @@ It should also be used to ensure you have the latest state of the assets install
 
 # Publisher
 
-The publisher tool is responsible both for providing the test environment to the editor but also to upload the final level to the server.
+The publisher tool is responsible both for providing the test environment to the editor but also to upload the final world to the server.
 
 ## Packaging 
 
 Unity converts assets (objects, materials...) into a special format for each runtime (Windows, Android...) before it can be used. Because of this, a packaging step is necessary so that the editor can load the data in the correct format. Whenever you change an asset, the packaging needs to be repeated. There are three modes available:
 
-* Everything: will package all levels ready for the editor 
-* Intelligent: will constantly monitor the directories and detect which levels need to be repackaged (recommended)
-* Server: will package all levels ready for upload. This is usually not needed except for validation before uploading. The upload step will automatically perform a server packaging again.
+* Everything: will package all worlds ready for the editor 
+* Intelligent: will constantly monitor the directories and detect which worlds need to be repackaged (recommended)
 
 ## Documentation
 
-Using the `Create Documentation` button a level documentation will be automatically generated. It contains an overview of the available rooms, objects, materials, sounds etc. and is a great foundation for other to reuse components but also to get a convenient overview of all assets and keys to perform some cleanup before publishing.
+The world documentation will automatically be generated in the Prepare step. It contains an overview of the available zones, objects, materials, sounds etc. and is a great foundation for other to reuse components but also to get a convenient overview of all assets and keys to perform some cleanup before publishing.
 
 ## Misc
 
