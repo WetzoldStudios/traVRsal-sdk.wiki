@@ -7,7 +7,7 @@ First Steps
 
 Reference
 * [Editor UI](Editor-UI)
-* [Level Descriptor](Level-Descriptor)
+* [World Descriptor](World-Descriptor)
 * [Logic & Variables](Logic-&-Variables)
 * [Shaders & Materials](Shaders-&-Materials)
 * [Tiled Properties](Tiled-Properties)
