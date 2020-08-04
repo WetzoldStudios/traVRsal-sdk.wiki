@@ -14,7 +14,7 @@ Every object is placed onto a grid. The origin (0,0) is at the lower-left corner
 
 ## Automatic Scaling
 
-Since the grid is not fixed, levels will be scaled automatically to fit the available play area. Sometimes automatic scaling is not possible and requires additional hints during level creation, to get the correct results. The editor offers to simulate different grids to make sure everything scales as expected.
+Since the grid is not fixed, worlds will be scaled automatically to fit the available play area. Sometimes automatic scaling is not possible and requires additional hints during world creation, to get the correct results. The editor offers to simulate different grids to make sure everything scales as expected.
 
 ## Zones
 
@@ -65,7 +65,7 @@ Game logic allows to react to actions of the player. There are two main systems 
 
 ## Navigation 
 
-Mapping out impossible spaces requires special techniques as room are typically overlapping each other. A nav-mesh is automatically calculated inside each zone so that navigation of agents can happen. This also allows to point into the directions towards the next or previous zone. An overview map could be done with elongated corridors but is a topic for the future.
+Mapping out impossible spaces requires special techniques as zones are typically overlapping each other. A nav-mesh is automatically calculated inside each zone so that navigation of agents can happen. This also allows to point into the directions towards the next or previous zone. An overview map could be done with elongated corridors but is a topic for the future.
 
 ## Audio & Voice
 
@@ -91,4 +91,4 @@ Through automatic documentation of worlds it is easy to browse through the asset
 
 ## Games
 
-Multiple worlds can be assembled into a game. One example for such a game is the initial "Out Or Dead", which will be an escape room experience featuring multiple worlds. The traVRsal app is also a game in that sense, only that it displays a bigger set of worlds to the user. Worlds of "Out Or Dead" could also appear there if allowed by the world creator. As of now, this feature is not rolled out yet. All worlds will appear inside the traVRsal app.
+Multiple worlds can be assembled into a game. One example for such a game is the initial "Out Or Dead", which will be an Escape Room experience featuring multiple worlds. The traVRsal app is also a game in that sense, only that it displays a bigger set of worlds to the user. Worlds of "Out Or Dead" could also appear there if allowed by the world creator. As of now, this feature is not rolled out yet. All worlds will appear inside the traVRsal app.
