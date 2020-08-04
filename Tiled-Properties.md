@@ -2,19 +2,19 @@
 
 * `AmbientColor` (string): HTML color code
 * `InvisibleGround` (bool): indicator if player should be safe from falling
-* `IsExit` (bool): indicator if this is an outro room
-* `IsIntro` (bool): indicator if this is an intro room, will not cause timer to start yet
+* `IsExit` (bool): indicator if this is an outro zone
+* `IsIntro` (bool): indicator if this is an intro zone, will not cause timer to start yet
 * `LightIntensity` (float): value between 0 and 1
 * `LightColor` (string): HTML color code
-* `Music` (string): music file to play when entering room
-* `NoAgents` (bool): flag if agents are prohibited from entering the room
-* `NoSpawning` (bool): prohibit executing any spawn rules in this room
-* `NoSpawning-[key]` (bool): prohibit executing spawn rule [key] in this room
+* `Music` (string): music file to play when entering zone
+* `NoAgents` (bool): flag if agents are prohibited from entering the zone
+* `NoSpawning` (bool): prohibit executing any spawn rules in this zone
+* `NoSpawning-[key]` (bool): prohibit executing spawn rule [key] in this zone
 
 # Floor (Layers)
 
-* `Height` (float): height of room in meters
-* `Underground` (bool): indicator if this room is under ground, multiple underground rooms are possible
+* `Height` (float): height of zone in meters
+* `Underground` (bool): indicator if this zone is under ground, multiple underground zones are possible
 
 # Layers and Objects
 
@@ -23,7 +23,7 @@ Objects will inherit layer properties if they don't override them.
 * `Anchor` (string): position inside tile grid, e.g. "0,1" for first column, second row from the bottom
 * `AtCeiling` (bool): indicator that object should be moved to the ceiling
 * `AutoFill` (bool): indicator if when auto-scaling, objects of the same type should be placed in eventual gaps in X and Z direction
-* `AutoWidth` (bool): adjust scale of object depending on room scale compared to original design scale
+* `AutoWidth` (bool): adjust scale of object depending on zone scale compared to original design scale
 * `CheckOccupiedNeighbor` (bool): indicator if not only same but also neighboring tile should be checked for `SkipOccupied` match, since e.g. front and back walls or doors can be on neighboring tiles
 * `ConnectToCeiling` (bool): indicator if tiles should be repeated vertically until ceiling
 * `Damage` (int): override to damage an object with assigned `DamageInflictor` should cause
@@ -32,7 +32,7 @@ Objects will inherit layer properties if they don't override them.
 * `FillHoles` (bool): indicator if also diagonal gaps during auto-scaling should be filled, e.g. for ground and ceiling
 * `Health` (int): override to health an object with assigned `Damageable` should have
 * `Images` (string): either name of image to assign or `[variable]` indicating to use the assigned variable (most used for combos)
-* `MatchPosition` (string): causes placement at the exact same coordinates as another named object in a specific room has been placed, e.g. MyRoom1-Door
+* `MatchPosition` (string): causes placement at the exact same coordinates as another named object in a specific zone has been placed, e.g. MyZone1-Door
 * `Materials` (string): Materials to be assigned to objects
 * `NoPropagate-Virtual` (bool): indicator that `Virtual` attribute should not be set again on filler objects during auto-scaling
 * `Scale` (float): Adjustment to scale of the object, base value being 100
@@ -51,11 +51,11 @@ Objects will inherit layer properties if they don't override them.
 
 # Maze
 
-* `HoleProbability` (float): value between 0-100 how likely inner maze walls for levels of tile count 5 and greater should be removed again to create bigger sub-rooms
+* `HoleProbability` (float): value between 0-100 how likely inner maze walls for worlds of tile count 5 and greater should be removed again to create bigger sub-zones
 * `GenerateMaze` (bool): indicator that a maze should be generated, needs to be accompanied by other maze properties
-* `MazeRooms` (string): name(s) of room(s) to use as maze template, typically a room marked Virtual, multiple exist already in /Base
+* `MazeZones` (string): name(s) of zone(s) to use as maze template, typically a zone marked `Virtual`, multiple exist already in `/Base`
 * `MazeTargetPosition` (string): manual override for coordinates where transition out of maze should occur (e.g. "0,3")
-* `MazeTransitions` (int): number of labyrinth rooms to create
+* `MazeTransitions` (int): number of labyrinth zones to create
 * `MazeType` (string): Maze - generates a labyrinth with walls, Path - generates a single path out of tiles specified as ObjectKeys
 * `ObjectKey` (string): key of object to be used for path mazes as ground tile
 
@@ -66,4 +66,4 @@ Objects will inherit layer properties if they don't override them.
 # Transitions
 
 * `OneWay` (bool): boolean indicating if a transition can only be crossed once and then closes automatically
-* `TargetRoom` (string): name of room to enter when crossing transition, `[exit]` is a special room name marking the exit of the level
+* `TargetZone` (string): name of a zone to enter when crossing a transition, `[exit]` is a special zone name marking the exit of the world
