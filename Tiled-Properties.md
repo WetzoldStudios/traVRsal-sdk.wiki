@@ -1,4 +1,4 @@
-# Room (Tilemap)
+# Zone (Tilemap)
 
 * `AmbientColor` (string): HTML color code
 * `InvisibleGround` (bool): indicator if player should be safe from falling
