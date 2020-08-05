@@ -10,8 +10,8 @@ Not everything concerns pure data but also structure. In order for traVRsal to k
 
 * GameOverDialog
 * SettingsDialog
-* WorldDetailsDialog
 * WorldsRoot
+* WorldDetailsDialog
 * WorldSettingsRoot
 * NoWorldSettingsHint
 
