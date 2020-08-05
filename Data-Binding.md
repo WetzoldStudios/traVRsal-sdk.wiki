@@ -6,38 +6,38 @@ An alternative is data binding, where the flow is reversed. The UI only states, 
 
 # Named Elements
 
-Not everything concerns pure data but also structure. In order for traVRsal to know where to load level cards into or which element the settings dialog is, these elements can be annotated. The `Named Identifier` component contains a number of elements that can be specified:
+Not everything concerns pure data but also structure. In order for traVRsal to know where to load world cards into or which element the settings dialog is, these elements can be annotated. The `Named Identifier` component contains a number of elements that can be specified:
 
 * GameOverDialog
 * SettingsDialog
-* LevelDetailsDialog
-* LevelsRoot
-* NoLevelSettingsHint
-* LevelSettingsRoot
+* WorldDetailsDialog
+* WorldsRoot
+* WorldSettingsRoot
+* NoWorldSettingsHint
 
 # Action, Value & Decision Bindings
 
 ## Actions
 
-* DoOpenLevelDetailsDialog
-* DoCloseLevelDetailsDialog
+* DoOpenWorldDetailsDialog
+* DoCloseWorldDetailsDialog
 * DoOpenSettingsDialog
 * DoCloseSettingsDialog
 * DoPause
 * DoReturnToMain
-* DoStartLevel
+* DoStartWorld
 * DoUnpause
 
 ## Values
 
 * OriginalValue: Will perform variable replacement inside the referenced components, like the text of a text mesh, e.g. "Hello {PlayerName}"
 * AppVersion
-* LevelCategory
-* LevelCover
-* LevelLongDescription
-* LevelName
-* LevelShortDescription
-* LevelTime
+* WorldCategory
+* WorldCover
+* WorldLongDescription
+* WorldName
+* WorldShortDescription
+* WorldTime
 * PlayerDistance
 * PlayerName
 * SettingDebugMode
