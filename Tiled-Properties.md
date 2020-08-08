@@ -11,6 +11,7 @@
 * `NoAgents` (bool): flag if agents are prohibited from entering the zone
 * `NoSpawning` (bool): prohibit executing any spawn rules in this zone
 * `NoSpawning-[key]` (bool): prohibit executing spawn rule [key] in this zone
+* `Skybox` (string): material to be used
 
 # Floor (Layers)
 
