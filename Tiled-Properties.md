@@ -1,6 +1,7 @@
 # Zone (Tilemap)
 
 * `AmbientColor` (string): HTML color code
+* `BackgroundColor` (string): HTML color code
 * `InvisibleGround` (bool): indicator if player should be safe from falling
 * `IsExit` (bool): indicator if this is an outro zone
 * `IsIntro` (bool): indicator if this is an intro zone, will not cause timer to start yet
