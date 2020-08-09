@@ -12,6 +12,7 @@
 * `NoSpawning` (bool): prohibit executing any spawn rules in this zone
 * `NoSpawning-[key]` (bool): prohibit executing spawn rule [key] in this zone
 * `Skybox` (string): material to be used
+* `Virtual` (bool): indicator if this is just a template zone facilitating world construction that will not appear as a playable zone (e.g. labyrinth blueprints)
 
 # Floor (Layers)
 
@@ -67,5 +68,6 @@ Objects will inherit layer properties if they don't override them.
 
 # Transitions
 
+* `HoleProbability` (float): value between 0-100 how likely inner maze walls for worlds of tile count 5 and greater should be removed again to create bigger sub-zones
 * `OneWay` (bool): boolean indicating if a transition can only be crossed once and then closes automatically
 * `TargetZone` (string): name of a zone to enter when crossing a transition, `[exit]` is a special zone name marking the exit of the world
