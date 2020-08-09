@@ -52,17 +52,15 @@ Objects will inherit layer properties if they don't override them.
 * `Variable` (string): name of variable to associate with the object
 * `Virtual` (bool): indicator if this is just a tile facilitating world construction without any art assets behind
 * `XOffset` (float): direct offset in meters in horizontal direction
-* `Y` (int): tile index (lowest is 0) where object should be placed 
-* `Y` (string): list of tile indices to explicitly place objects multiple times vertically but intentionally leave some spots out
+* `Y` (int): vertical tile index (lowest is 0) where object should be placed 
+* `Y` (string): list of vertical tile indices to explicitly place objects multiple times vertically but intentionally leave some spots out
 * `ZOffset` (float): direct offset in meters in forward direction
 
 # Maze
 
 * `HoleProbability` (float): value between 0-100 how likely inner maze walls for worlds of tile count 5 and greater should be removed again to create bigger sub-zones
 * `GenerateMaze` (bool): indicator that a maze should be generated, needs to be accompanied by other maze properties
-* `MazeZones` (string): name(s) of zone(s) to use as maze template, typically a zone marked `Virtual`, multiple exist already in `/Base`
-* `MazeTargetPosition` (string): manual override for coordinates where transition out of maze should occur (e.g. "0,3")
-* `MazeTransitions` (int): number of labyrinth zones to create
+* `InnerMaxY` (int): restricts height of inner maze walls for worlds of tile count 5 and greater
 * `MazeType` (string): Maze - generates a labyrinth with walls, Path - generates a single path out of tiles specified as ObjectKeys
 * `ObjectKey` (string): key of object to be used for path mazes as ground tile
 
@@ -73,5 +71,9 @@ Objects will inherit layer properties if they don't override them.
 # Transitions
 
 * `HoleProbability` (float): value between 0-100 how likely inner maze walls for worlds of tile count 5 and greater should be removed again to create bigger sub-zones
+* `InnerMaxY` (int): restricts height of inner maze walls for worlds of tile count 5 and greater
+* `MazeZones` (string): name(s) of zone(s) to use as maze template, typically a zone marked `Virtual`, multiple exist already in `/Base`
+* `MazeTargetPosition` (string): manual override for coordinates where transition out of maze should occur (e.g. "0,3")
+* `MazeTransitions` (int): number of labyrinth zones to create
 * `OneWay` (bool): boolean indicating if a transition can only be crossed once and then closes automatically
 * `TargetZone` (string): name of a zone to enter when crossing a transition, `[exit]` is a special zone name marking the exit of the world
