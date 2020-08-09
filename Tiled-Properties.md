@@ -72,7 +72,7 @@ Objects will inherit layer properties if they don't override them.
 
 * `HoleProbability` (float): value between 0-100 how likely inner maze walls for worlds of tile count 5 and greater should be removed again to create bigger sub-zones
 * `InnerMaxY` (int): restricts height of inner maze walls for worlds of tile count 5 and greater
-* `MazeZones` (string): name(s) of zone(s) to use as maze template, typically a zone marked `Virtual`, multiple exist already in `/Base`
+* `MazeZones` (string): name(s) of zone(s) to use as maze template(s), typically a zone marked `Virtual`, multiple exist already in `/Base`
 * `MazeTargetPosition` (string): manual override for coordinates where transition out of maze should occur (e.g. "0,3")
 * `MazeTransitions` (int): number of labyrinth zones to create
 * `OneWay` (bool): boolean indicating if a transition can only be crossed once and then closes automatically
