@@ -1,3 +1,7 @@
+# Inheritance
+
+Properties will be inherited from layers to child objects. This allows to define a property on a layer which will then affect all children.
+
 # Zone (Tilemap)
 
 * `AmbientColor` (string): HTML color code
