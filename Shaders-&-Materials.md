@@ -1,8 +1,16 @@
+# Introduction
+
+All materials must be URP compatible. If they appear pink in the editor, run the `Edit/Render Pipeline/Universal Render Pipeline/Upgrade Project Materials` command, which typically fixes 90-100% of the issues.
+
+All shaders of non-moving objects will at runtime be switched to `URP/Simple Lit`. Moving objects will use the `MRTK/Standard Shader`. It is recommendable to use these already during object creation in your world if you see discrepancies while testing.
+
+# Custom Shaders
+
 It is possible to use custom shaders. There are two cases:
 
-# All-Purpose (Stencilized)
+## All-Purpose (Stencilized)
 
-Due to the nature of the impossible spaces with overlapping rooms, all shaders that should be visible through a portal must have stencil support with the predefined properties below:
+Due to the nature of the impossible spaces with overlapping zones, all shaders that should be visible through a portal must have stencil support with the predefined properties below:
 
 ```
 [IntRange] _StencilReference("Stencil Reference", Range(0, 255)) = 0
@@ -22,9 +30,9 @@ Stencil {
 }
 ```
 
-# Special-Purpose
+## Special-Purpose
 
-For short-term effects, shaders only visible from specific angles, e.g. standing in a deadend looking out, or in menus everything is possible and there are no restrictions. The shader only needs to be flagged as such, so that traVRsal does not replace it with its default shader.
+For short-term effects, shaders only visible from specific angles, e.g. standing in a dead-end looking out, or in menus, everything is possible and there are no restrictions. The shader only needs to be flagged as such, so that traVRsal does not replace it with its default shader.
 
 # Limitations
 
