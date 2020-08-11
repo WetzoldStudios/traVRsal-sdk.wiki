@@ -105,7 +105,7 @@ There are many sections that can be used. Non are mandatory though.
   * `key` (string)
   * `objectKeys` (string array)
   * `enableFormula` (string): settings reference to activate or deactivate the spawn-rule
-  * `amountType` (enum): TOTAL (default), PERCENTAGE, PROBABILITY
+  * `amountType` (enum): TOTAL (default), PROBABILITY
   * `amount` (int): default 10
   * `distributionType` (enum): EVEN (default), RANDOM
   * `orientation` (enum): WEST, EAST, SOUTH, NORTH, TOP, BOTTOM, RANDOM_SIDE, FREE_SIDE, NONE, PATH_AHEAD, PATH_BACK, SAME, OPPOSITE
