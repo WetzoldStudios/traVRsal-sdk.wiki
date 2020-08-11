@@ -31,7 +31,7 @@ There are many sections that can be used. Non are mandatory though.
 ## Settings
 
 * `worldData` (array): one or more blocks of world data references where zone definitions should be loaded from ("Base" is always included), default "Data/Config.world"
-  * `type` (enum): TILEMAP, TILEMAP_WORLD (default), WORLD
+  * `type` (enum): TileMap, TileMap_World (default), World
   * `fileName` (string)
 * `enablePost` (bool): activates post-processing filters at the cost of performance, needed when player can loose health
 * `settings` (array): one or more blocks of settings a user can set before starting a level, can be reacted on in `spawnRules`, will be persisted for the user
@@ -105,10 +105,10 @@ There are many sections that can be used. Non are mandatory though.
   * `key` (string)
   * `objectKeys` (string array)
   * `enableFormula` (string): settings reference to activate or deactivate the spawn-rule
-  * `amountType` (enum): TOTAL (default), PROBABILITY
+  * `amountType` (enum): Total (default), Probability
   * `amount` (int): default 10
-  * `distributionType` (enum): EVEN (default), RANDOM
-  * `orientation` (enum): WEST, EAST, SOUTH, NORTH, TOP, BOTTOM, RANDOM_SIDE, FREE_SIDE, NONE, PATH_AHEAD, PATH_BACK, SAME, OPPOSITE
+  * `distributionType` (enum): Even (default), Random
+  * `orientation` (enum): West, East, South, North, Top, Bottom, Random_Side, Free_Side, None, Path_Ahead, Path_Back, Same, Opposite
   * `validZones` (string array)
   * `validSockets` (string array)
   * `flipOrientation` (bool)
@@ -136,7 +136,7 @@ There are many sections that can be used. Non are mandatory though.
             "CornerIvy",
             "CornerIvy2"
         ],
-        "amountType": "PROBABILITY",
+        "amountType": "Probability",
         "amount": 50,
         "atCeiling": true,
         "restrictions": [
@@ -150,7 +150,7 @@ There are many sections that can be used. Non are mandatory though.
             "Fungus",
             "Fungus2"
         ],
-        "amountType": "PROBABILITY",
+        "amountType": "Probability",
         "amount": 6,
         "minDistance": 1
     }
@@ -160,8 +160,8 @@ There are many sections that can be used. Non are mandatory though.
 ## Speech
 
 * `speech` (array): one or more blocks of speech rules
-  * `event` (enum): LOADING_DONE, VARIABLE_ON, VARIABLE_OFF, ENTER_ZONE, ENTER_TRANSITION, SEE_OBJECT, HEAR_OBJECT
-  * `repetition` (enum): ONCE (default), ALWAYS
+  * `event` (enum): Loading_Done, Variable_On, Variable_Off, Enter_Zone, Enter_Transaction, See_Object, Hear_Object
+  * `repetition` (enum): Once (default), Always
   * `key` (string): object/room/variable key
   * `text` (string): text to speak
   * `proximity` (float): -future-
@@ -169,18 +169,18 @@ There are many sections that can be used. Non are mandatory though.
 ```json
 "speech": [
     {
-        "event": "ENTER_ZONE",
+        "event": "Enter_Zone",
         "key": "Intro",
         "text": "Time is ticking. Collect as many elements as you can and find your way out again."
     },
     {
-        "event": "SEE_OBJECT",
+        "event": "See_Object",
         "key": "SafetyZone",
         "text": "The sign says it's a safety zone. I wonder what happens when you step closer.",
         "proximity": 1
     },
     {
-        "event": "HEAR_OBJECT",
+        "event": "Hear_Object",
         "key": "Inky",
         "text": "Do you hear that sound? Seems like we are not alone in this labyrinth."
     }
@@ -190,7 +190,7 @@ There are many sections that can be used. Non are mandatory though.
 ## Object Configuration & Reuse
 
 * `replacements` (array): one or more blocks of replacement rules
-  * `type` (enum): OBJECT (default), MATERIAL
+  * `type` (enum): Object (default), Material
   * `key` (string): object reference or placeholder variable
   * `objectKey` (string)
   * `materials` (string)
@@ -199,18 +199,17 @@ There are many sections that can be used. Non are mandatory though.
 "replacements": [
     {
         "key": "[walls]",
-        "type": "MATERIAL",
+        "type": "Material",
         "materials": "Wall-Bottom,Wall-Middle,*,Wall-Top"
     },
     {
         "key": "/Base/Ceiling",
-        "type": "OBJECT",
         "objectKey": "/Base/Sandstone",
         "materials": ""
     },
     {
         "key": "[ceiling]",
-        "type": "MATERIAL",
+        "type": "Material",
         "materials": "Wall-Middle"
     }
 ]
@@ -218,7 +217,7 @@ There are many sections that can be used. Non are mandatory though.
 
 * `objectSpecs` (array): one or more blocks of object specifications
   * `objectKey` (string)
-  * `pivotType` (enum): BOTTOM_FRONT_LEFT, BOTTOM_FRONT_CENTER, CENTER, BOTTOM_CENTER
+  * `pivotType` (enum): Bottom_Front_Left, Bottom_Front_Center, Center, Bottom_Center
   * `position` (vector3)
   * `rotation` (vector3)
   * `scale` (vector3)
@@ -237,7 +236,7 @@ There are many sections that can be used. Non are mandatory though.
             "y": 0,
             "z": 0
         },
-        "pivotType": "CENTER"
+        "pivotType": "Center"
     }
 ]
 ```
