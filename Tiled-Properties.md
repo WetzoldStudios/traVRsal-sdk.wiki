@@ -1,7 +1,3 @@
-# Inheritance
-
-Properties will be inherited from layers to child objects. This allows to define a property on a layer which will then affect all children.
-
 # Zone (Tilemap)
 
 * `AmbientColor` (string): HTML color code
@@ -25,7 +21,7 @@ Properties will be inherited from layers to child objects. This allows to define
 
 # Layers and Objects
 
-Objects will inherit layer properties if they don't override them.
+Objects will inherit layer properties if they don't override them. This allows to define a property on a layer which will then affect all children.
 
 * `Anchor` (string): position inside tile grid, e.g. "0,1" for first column, second row from the bottom
 * `AtCeiling` (bool): indicator that object should be moved to the ceiling
@@ -41,6 +37,8 @@ Objects will inherit layer properties if they don't override them.
 * `Images` (string): either name of image to assign or `[variable]` indicating to use the assigned variable (most used for combos)
 * `MatchPosition` (string): causes placement at the exact same coordinates as another named object in a specific zone has been placed, e.g. MyZone1-Door
 * `Materials` (string): Materials to be assigned to objects
+* `MoveForward` (int): Move object half a grid forward (or backward if negative)
+* `MoveRight` (int): Move object half a grid to the right (or left if negative)
 * `NoPropagate-Virtual` (bool): indicator that `Virtual` attribute should not be set again on filler objects during auto-scaling
 * `Scale` (float): Adjustment to scale of the object, base value being 100
 * `SkipOccupied` (string): object key of the object that should block tile placement of this one
