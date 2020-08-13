@@ -79,6 +79,8 @@ Multiple zones and all the logic and meta data together will form a world. These
 
 Meta data to describe a world ranges from static textual descriptions and cover images to dynamic settings, that a player can tweak before starting it. These settings can enable or disable spawn rules to influence world generation, e.g. disable certain enemies.
 
+## World Flow
+
 ![](Images/WorldFlow.png)
 
 ## Targets & Scores
@@ -94,5 +96,7 @@ Through automatic documentation of worlds it is easy to browse through the asset
 ## Games
 
 Multiple worlds can be assembled into a game. One example for such a game is the initial "Out Or Dead", which will be an Escape Room experience featuring multiple worlds. The traVRsal app is also a game in that sense, only that it displays a bigger set of worlds to the user. Worlds of "Out Or Dead" could also appear there if allowed by the world creator. As of now, this feature is not rolled out yet. All worlds will appear inside the traVRsal app.
+
+## Entities Summary
 
 ![](Images/Entities.png)
