@@ -19,3 +19,4 @@ traVRsal allows mixing hand-crafted and procedural modelling. The procedural asp
 * [Concepts](Concepts)
 * [Installation](Installation)
 * [Getting Started](Getting-Started)
+* [Worlds Repository](https://github.com/WetzoldStudios/traVRsal-worlds)
