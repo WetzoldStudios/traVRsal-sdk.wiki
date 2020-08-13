@@ -11,6 +11,7 @@ Reference
 * [Logic & Variables](Logic-&-Variables)
 * [Shaders & Materials](Shaders-&-Materials)
 * [Tiled Properties](Tiled-Properties)
+* [Data Binding](Data-Binding)
 * [Unity Components](Unity-Components)
 * [Unity Plugin](Unity-Plugin)
 * [Technology](Technology)
