@@ -2,6 +2,6 @@
 
 ![](Images/SystemArchitecture.png)
 
-# Loading Flow
+# World Creation Flow
 
 ![](Images/LoadFlow.png)
