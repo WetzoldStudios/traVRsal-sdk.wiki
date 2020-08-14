@@ -74,4 +74,5 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `MazeTargetPosition` (string): manual override for coordinates where transition out of maze should occur (e.g. "0,3")
 * `MazeTransitions` (int): number of labyrinth zones to create
 * `OneWay` (bool): boolean indicating if a transition can only be crossed once and then closes automatically
+* `ScaleY` (float): adjustment of transition height, base value being 100
 * `TargetZone` (string): name of a zone to enter when crossing a transition, `[exit]` is a special zone name marking the exit of the world
