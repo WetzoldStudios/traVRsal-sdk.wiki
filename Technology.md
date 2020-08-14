@@ -12,4 +12,6 @@ Each world is packaged as an Addressable which is an asset bundles where content
 
 # World Instantiation Flow
 
+When a world is loaded for the player, a big number of steps are performed. The most important ones are outlined below:
+
 ![](Images/LoadFlow.png)
