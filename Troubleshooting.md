@@ -15,6 +15,12 @@ To reset the local editor settings to default values, delete the following key f
   * check firewall
   * check virus scanner
 
+# My Worlds Are Very Big in Size
+
+Currently Unity does not offer a native utility to detail files inside an Addressable. You can use a tool provided by a Unity employee which is also used to optimize the core traVRsal levels and is therefore known to work. It just needs a bit of setup first:
+
+https://github.com/faelenor/asset-bundle-analyzer
+
 # Consulting
 
 In more difficult cases it makes sense to share the world for investigation. The best way to do so right now is to create a ZIP file out of the `Assets` folder and send it (e.g. with [GoFile](https://gofile.io/uploadFiles)) via (private) message in Discord together with an explanation of expected vs. actual behavior.
