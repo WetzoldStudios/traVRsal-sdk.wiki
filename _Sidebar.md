@@ -5,6 +5,10 @@ First Steps
 * [Installation](Installation)
 * [Getting Started](Getting-Started)
 
+Locomotion
+* [Natural Walking](Natural-Walking)
+* [Redirected Walking](Redirected-Walking)
+
 Reference
 * [Editor UI](Editor-UI)
 * [World Descriptor](World-Descriptor)
