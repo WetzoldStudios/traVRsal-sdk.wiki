@@ -4,6 +4,7 @@ First Steps
 * [Concepts](Concepts)
 * [Installation](Installation)
 * [Getting Started](Getting-Started)
+* [Testing](Testing)
 
 Locomotion
 * [Natural Walking](Natural-Walking)
