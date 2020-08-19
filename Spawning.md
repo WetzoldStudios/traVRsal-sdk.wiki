@@ -2,30 +2,86 @@
 
 Contrary to manual modelling where all objects are placed by the creator at predefined spots, in procedural modelling this is done via rules. Spawn rules contain the information which objects to create in which locations. Restrictions apply to the number of objects, the possible locations and more.
 
+# Object Selection
+
+Each rule contains an `objectKeys` array. In case the list contains multiple objects, a random one is picked each time the rule is executed.
+
+# Quantity
+
+The amount of objects to be spawned is decided through the `amountType` and `amount` properties. Two types are available:
+
+* Total (default): the system will try to spawn exactly the given amount of objects throughout the zone
+* Probability: for each possible spawning location the dice will be cast if the object should be spawned there
+
+The `amount` field contains either the total number or the probability between 0-100.
+
+# Distribution
+
+Two distribution types exist when using `Total` as the `amountType`:
+
+* Even (default): objects will be evenly spread across all valid zones and inside each zone across each valid floor
+* Random: objects will be spread randomly throughout the zones
+
 # Placement Types
 
 Two different options exist:
 
 * Semantic placement (default): objects are placed onto the play area grid and grid information is taken into consideration, like walls, ceilings and floors
-* Socket placement: sockets are pre-defined locations inside a zone which can contain objects. If selected the position and rotation of the socket is used for the spawned object.
+* Socket placement: sockets are predefined locations inside a zone which can contain objects. If selected the position and rotation of the socket is used for the spawned object.
 
 ## Semantic Placement
 
+This is most useful if objects should be placed in a meaningful but random way throughout the zones. Some typical examples:
+
+* place mushrooms along the way
+* add objects into dead-ends in labyrinths
+* place something into corners
+* put lamps or pictures onto the walls
+* add random directional arrows to help with navigation
+* place enemies throughout the world
+* place collectibles along the way
+
+### Additional Properties
+
+* y: vertical placement of objects
+* orientation
+* snap: glue object to a wall
+
+### Companion Objects
+
+Once a spawn rule is triggered and the main object is created, follow up object creations can be performed automatically. These are called companion objects.
+
 ## Socket Placement
 
-# Object Selection
+Sockets are special components assigned to an objects which indicate the exact location and rotation an object should acquire. Some typical examples:
 
-# Quantity
+* place enemies at predefined locations
+* spawn objects into the scenery
+* put picture frames onto predefined spots in walls
+* show directional arrows along the shortest way out
 
-* Total (default)
-* Probability
+Sockets contain a `key` and via the `ValidSockets` property objects can target these named sockets.
+
+There are a number of automatically created sockets as well:
+
+* ShortestPath: sockets alongside the navigation path at nav-mesh elevation level, snapped to the middle of a grid tile
+* ShortestPathRaw: like `ShortestPath` but not snapped, instead exposing the raw navigation data
 
 # Restrictions
 
-## Zones
+Via restrictions the placement of objects can be refined and constrained.
+
+## General
+
+* ValidZones: names or numeric indices of zones to consider for spawning, all if not defined
 
 ## Semantic Layer
 
-## Socket Types
+* Maze
+* Corner
+* DeadEnd
+* NextToTransition
 
-# Companion Objects
+# Additional Properties
+
+* DontCountAsObstacle: will allow other objects to spawn at the same location
