@@ -13,6 +13,7 @@ Locomotion
 Reference
 * [Editor UI](Editor-UI)
 * [World Descriptor](World-Descriptor)
+* [Spawning](Spawning)
 * [Logic & Variables](Logic-&-Variables)
 * [Shaders & Materials](Shaders-&-Materials)
 * [Tiled Properties](Tiled-Properties)
