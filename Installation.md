@@ -29,7 +29,9 @@ It's typically best to start with downloading Tiled, Unity and the PC editor app
 
 # Optional Components
 
-Some packages can enhance the development experience while creating worlds. Check the [Unity Components](Unity-Components) page for a full list.
+Since final packaging will build for both Android and PC and perform build target switches, it is strongly recommended to install the [Unity Accelerator](https://docs.unity3d.com/Manual/UnityAccelerator.html), which makes this many times faster after the initial build.
+
+Some additional packages can enhance the development experience while creating worlds. Check the [Unity Components](Unity-Components) page for a full list.
 
 # Updates
 
