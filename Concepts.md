@@ -14,7 +14,7 @@ Every object is placed onto a grid. The origin (0,0) is at the lower-left corner
 
 ## Automatic Scaling
 
-Since the grid is not fixed, worlds will be scaled automatically to fit the available play area. Sometimes automatic scaling is not possible and requires additional hints during world creation, to get the correct results. The editor offers to simulate different grids to make sure everything scales as expected.
+Since the grid is not fixed, worlds will be scaled automatically to fit the available play area. Sometimes automatic scaling is not possible and requires additional hints during world creation, to get the correct results. traVRsal studio offers to simulate different grids to make sure everything scales as expected.
 
 ## Zones
 
