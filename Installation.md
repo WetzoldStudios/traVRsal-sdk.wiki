@@ -1,6 +1,6 @@
 # First Installation
 
-It's typically best to start with downloading Tiled, Unity and the PC editor app. For the package you will also need Git (version control system). The app will guide you through the rest of the process.
+It's typically best to start with downloading Tiled, Unity and the traVRsal studio application. For the package you will also need Git (version control system). The app will guide you through the rest of the process.
 
 * Git
   * Install `Git for Windows` from [the official site](https://git-scm.com/download/win)
@@ -12,7 +12,7 @@ It's typically best to start with downloading Tiled, Unity and the PC editor app
   * Create a new empty project from template `Universal Render Pipeline` to contain your worlds and save it
 * Tilemap Editor
   * Install `Tiled` from [itch.io](https://thorbjorn.itch.io/tiled) (free, version 1.4.1 at time of writing, newer versions typically work just fine)
-* PC Editor
+* traVRsal studio
   * Download the latest version from the [release page](https://github.com/WetzoldStudios/traVRsal-sdk/releases)
   * Expand the zip file into any directory with easy write access (e.g. C:\traVRsal, but not C:\Programs\....)
   * Start `traVRsal.exe`
@@ -24,7 +24,7 @@ It's typically best to start with downloading Tiled, Unity and the PC editor app
   * A new menu entry `traVRsal` should be visible
   * If you have installed Tiled into a non-default location: Go to `Edit/Project Settings...`, then to `traVRsal SDK`, enter the path to where you installed Tiled to and close the dialog again
 * Final Steps
-  * Go back to the `traVRsal editor` and press the `Reload button`
+  * Go back to the `traVRsal studio` and press the `Reload button`
   * You are all set and can proceed directly to `Load World`
 
 # Optional Components
@@ -35,10 +35,10 @@ Some additional packages can enhance the development experience while creating w
 
 # Updates
 
-## traVRsal Editor 
+## traVRsal Studio
 
-It is strongly recommended to always use the latest version of the traVRsal editor. It will inform you if a new version is available. To update, just download the new zip file and expand it. Deleting the old editor installation is recommendable to ensure there are no side-effects but should not really matter right now.
+It is strongly recommended to always use the latest version of the traVRsal studio. It will inform you if a new version is available. To update, just download the new zip file and expand it. Deleting the old installation is recommendable to ensure there are no side-effects but should not really matter right now.
 
 ## SDK
 
-The traVRsal editor will inform you if there are new versions of the SDK available and provide an option to automatically update it for you.
+The traVRsal studio will inform you if there are new versions of the SDK available and provide an option to automatically update it for you.
