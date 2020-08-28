@@ -4,7 +4,7 @@ Location: C:\Users\YOURUSER\AppData\LocalLow\Wetzold Studios\traVRsal\Player.log
 
 # Reset Settings
 
-To reset the local editor settings to default values, delete the following key from the registry: 
+To reset the local traVRsal studio settings to default values, delete the following key from the registry: 
 
 `Computer\HKEY_CURRENT_USER\Software\Wetzold Studios\traVRsal`
 
