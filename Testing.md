@@ -2,13 +2,13 @@
 
 Testing a world during development can be done in multiple ways.
 
-## traVRsal Editor
+## traVRsal Studio
 
-Using the PC version of traVRsal will allow to see the world under construction with instant updates upon any change in either Unity or Tiled. This should be the default way of working.
+Using the traVRsal studio on PC will allow to see the world under construction with instant updates upon any change in either Unity or Tiled. This should be the default way of working.
 
 ## VR Simulation
 
-Pushing `F12` can be used to toggle between editor view and VR view. This will switch into game mode and activate an attached VR headset. Supported are right now:
+Pushing `F12` can be used to toggle between studio view and VR view. This will switch into game mode and activate an attached VR headset. Supported are right now:
 
 * Oculus Rift
 * Oculus Quest connected via Link cable
