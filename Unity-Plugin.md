@@ -16,15 +16,15 @@ It should also be used to ensure you have the latest state of the assets install
 
 # Publisher
 
-The publisher tool is responsible both for providing the test environment to the editor but also to upload the final world to the server.
+The publisher tool is responsible both for providing the test environment to traVRsal studio but also to upload the final world to the server.
 
 ## Packaging 
 
-Unity converts assets (objects, materials...) into a special format for each runtime (Windows, Android...) before it can be used. Because of this, a packaging step is necessary so that the editor can load the data in the correct format. Whenever you change an asset, the packaging needs to be repeated. 
+Unity converts assets (objects, materials...) into a special format for each runtime (Windows, Android...) before it can be used. Because of this, a packaging step is necessary so that the studio can load the data in the correct format. Whenever you change an asset, the packaging needs to be repeated. 
 
 In case you are working on multiple worlds there are two modes available:
 
-* Everything: will package all worlds ready for the editor 
+* Everything: will package all worlds ready for traVRsal studio
 * Intelligent: will constantly monitor the directories and detect which worlds need to be repackaged (recommended)
 
 ## Verification
