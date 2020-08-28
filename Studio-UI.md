@@ -28,7 +28,7 @@ Variables can be toggled on or off. Combos will show their target order.
 
 # Gizmos
 
-When activating gizmos in the editor, the following overlays are provided:
+When activating gizmos, the following overlays are provided:
 
 * `Play Area`: red outline on ground level
 * `Navigation`: a solidly colored area showing the detected nav-mesh inside each zone
