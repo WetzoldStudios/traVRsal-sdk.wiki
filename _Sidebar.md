@@ -11,7 +11,7 @@ Locomotion
 * [Redirected Walking](Redirected-Walking)
 
 Reference
-* [Editor UI](Editor-UI)
+* [Studio UI](Studio-UI)
 * [World Descriptor](World-Descriptor)
 * [Spawning](Spawning)
 * [Logic & Variables](Logic-&-Variables)
