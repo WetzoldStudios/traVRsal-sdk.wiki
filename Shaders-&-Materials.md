@@ -34,7 +34,11 @@ Stencil {
 
 For short-term effects, shaders only visible from specific angles, e.g. standing in a dead-end looking out, or in menus, everything is possible and there are no restrictions. The shader only needs to be flagged as such, so that traVRsal does not replace it with its default shader.
 
+The `ZoneRestriction` behaviour can be used ensure an object is only visible if the zone it is contained in is active. This will cause potential pop-in effects but ensure the shader does not interfere otherwise with the rest of the world where it should not be seen yet.
+
 # Limitations
 
 * Materials and shaders using transparency will only partially work and will not be visible through portals but suddenly pop up once the player crosses one.
 * Moving agents will always use the MRTK standard shader, so all properties of this one can be used
+* TextMeshPro is handling stencil values itself and is therefore not compatible
+* Terrain is not yet occluded by portals
