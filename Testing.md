@@ -8,12 +8,32 @@ Using the traVRsal studio on PC will allow to see the world under construction w
 
 ## VR Simulation
 
-Pushing `F12` can be used to toggle between studio view and VR view. This will switch into game mode and activate an attached VR headset. Supported are right now:
+Pushing `F12` can be used to toggle between studio view and game view. While in game view, there are two modes:
+
+### Desktop
+
+If you do not put on a headset, keyboard & mouse controls are active. You cannot steer the hands yet but move and rotate the player.
+
+* `W`: Move forward
+* `S`: Move backward
+* `A`: Move left
+* `D`: Move right
+* `Left Alt`: Move up
+* `Left Control`: Move down
+* `E`: Left trigger
+* `X`: Left grip
+* `R`: Right trigger
+* `C`: Right grip
+* `Hold right mouse button`: Rotate with mouse
+
+### VR
+
+Putting on the headset will active VR mode. Supported headsets are right now:
 
 * Oculus Rift
 * Oculus Quest connected via Link cable
 
-During simulation an additional locomotion type is available: stick movement (forward/backward/turn). This allows to test the experience remaining seated.
+You can now move around or use the controller sticks for movement (forward/backward/turn). This allows to test the experience remaining seated.
 
 ## VR Preview
 
