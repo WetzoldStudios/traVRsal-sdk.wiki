@@ -1,16 +1,18 @@
 # Introduction
 
-Testing a world during development can be done in multiple ways.
+Testing a world during development can be done in multiple ways. Using the traVRsal studio on PC will allow to see the world under construction with instant updates upon any change in either Unity or Tiled. This should be the default way of working.
 
-## traVRsal Studio
+# Third Person
 
-Using the traVRsal studio on PC will allow to see the world under construction with instant updates upon any change in either Unity or Tiled. This should be the default way of working.
+Using `F3` in the studio will toggle between emulation and non-emulation mode. When in emulation mode, a player dummy and his hands will be shown. All agents will react to it and red lines will indicate player detection.
 
-## VR Simulation
+Movement of the agent is done through the same keys as for First Person Desktop below. Since the W and S keys are then reserved, switching between floors requires toggling out of emulator mode.
 
-Pushing `F12` can be used to toggle between studio view and game view. While in game view, there are two modes:
+# First Person
 
-### Desktop
+Pressing `F12` can be used to toggle between studio view and first person game view. While in game view, there are two modes:
+
+## Desktop
 
 If you do not put on a headset, keyboard & mouse controls are active. You cannot steer the hands yet but move and rotate the player.
 
@@ -26,16 +28,16 @@ If you do not put on a headset, keyboard & mouse controls are active. You cannot
 * `C`: Right grip
 * `Hold right mouse button`: Rotate with mouse
 
-### VR
+## Emulated VR
 
 Putting on the headset will active VR mode. Supported headsets are right now:
 
 * Oculus Rift
 * Oculus Quest connected via Link cable
 
-You can now move around or use the controller sticks for movement (forward/backward/turn). This allows to test the experience remaining seated.
+You can now move around or use the controller sticks for movement (forward/backward/turn). This allows to test the experience remaining seated. Moving through transitions is simplified and might be glitchy and will not represent the final state.
 
-## VR Preview
+## Actual VR
 
 Once uploaded, a world remains publicly hidden until released. After logging in with the user account who created the world in the Quest version of traVRsal, also the private user worlds are shown and can then be played as if they were live.
 
