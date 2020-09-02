@@ -1,18 +1,49 @@
 # Introduction 
 
+Logic is what makes the experience tick, unique and interesting.
+
+# Ready-Made Logic Scripts
+
+A variety of high-level logic components are already included:
+
+* `AnimationTrigger`
+* `AudioPlayer`
+* `BulletHellManager`
+* `Damageable`
+* `DamageInflictor`
+* `DataBinding`
+* `EnemyBehavior`
+* `ImageAssignment`
+* `ItemTooltip`
+* `MovingPlatform`
+* `PlayerDetector`
+* `ProjectileShooter`
+* `Pulser`
+* `ReturnToPosition`
+* `Rotator`
+* `StateChanger`
+* `TimeManipulator`
+* `TransformAligner`
+* `TriggerReactor`
+* `VariableListener`
+* `WorldStateReactor`
+* `ZoneRestriction`
+
+# Variables
+
 Variables represent state. They put a level of abstraction into the world to make it easier to manage. Take a door. Instead of checking if a specific game object has rotated 80 degrees to validate it is open, we can define a variable `doorOpen` which is either true or false. The door would now only listen to the variable and if it is true, rotate or move or do whatever. The logic designer does not even need to know and the design and logic is nicely separated.
 
-# Global Variables
+## Global Variables
 
 Some variables are already pre-defined. These are:
 
 * `lights` (bool): state of main light
 
-# Combination Variables
+## Combination Variables
 
 Imagine an Escape Room setting where the player has to activate something in a specific order. This can easily be implemented with a special type of variable. Whenever you prefix a variable name with `combo-`, combo behavior will be activated and the variable will only be true if all parts of the combo are also true. In addition, a target sequence can be supplied or randomly generated (which has the advantage that the sequence is different with every play through) so that also the order matters.
 
-# Initial Values 
+## Initial Values 
 
 Variables will be initialized with the following default values:
 
@@ -42,3 +73,7 @@ Example:
 ]
 ```
 This will cause the main light to be off initially, the flashlight to be on and initialize a combination riddle with the correct images and specify 4 actions must be done in the correct order.
+
+# Custom Logic
+
+A powerful node-based logic system can be used to create complex logic.
