@@ -10,12 +10,15 @@ Not everything concerns pure data but also structure. In order for traVRsal to k
 
 * GameOverDialog
 * SettingsDialog
-* WorldsRoot
+* PlayerDialog
 * WorldDetailsDialog
-* WorldSettingsRoot
+* WorldDetailsDialogPosition
+* WorldsListRoot
+* WorldPlacement
 * NoWorldSettingsHint
+* WorldSettingsRoot
 
-# Action, Value & Decision Bindings
+# Global Bindings
 
 ## Actions
 
@@ -23,10 +26,21 @@ Not everything concerns pure data but also structure. In order for traVRsal to k
 * DoCloseWorldDetailsDialog
 * DoOpenSettingsDialog
 * DoCloseSettingsDialog
+* DoOpenPlayerDialog
+* DoClosePlayerDialog
 * DoPause
 * DoReturnToMain
 * DoStartWorld
+* DoStartWorldDownload
 * DoUnpause
+* DoLogout
+* DoClearCache
+
+## Prompting a Keyboard
+
+* EnterLogin
+* EnterNickname
+* EnterPassword
 
 ## Values
 
@@ -38,8 +52,11 @@ Not everything concerns pure data but also structure. In order for traVRsal to k
 * WorldName
 * WorldShortDescription
 * WorldTime
+* WorldSize
+* WorldOwner
 * PlayerDistance
 * PlayerName
+* PlayerLogin
 * SettingDebugMode
 * SettingPadding
 * SettingTileCount
@@ -71,3 +88,21 @@ Not everything concerns pure data but also structure. In order for traVRsal to k
 * ShowDetailStatPoints
 * ShowDetailStatTargets
 * ShowDetailStatTimeOnCriticalPath
+* ShowPlayerLogin
+* ShowPlayerLoggedIn
+* ShowWorldDownload
+* ShowWorldStart
+
+# Source Bindings
+
+Some elements provide additional data that can be retrieved, e.g. image meta data.
+
+## Image Assignments
+
+* ImageName
+* ImageDescription
+* ImageDate
+* ImageAuthor
+* ImageAuthorLink
+* ImageLink
+* ImageRatingsCount
