@@ -41,6 +41,10 @@ Zones are confined to the play area. In order to support looking out of the wind
 
 To adapt to changing play areas, procedural creation can be very helpful. There are multiple tools available and more will come over time. Room-scale generators are labyrinths and path-ways. Generators spanning across the whole world are spawn rules. Generators only affecting an individual tile are object and material repeaters that fill the vertical space of a zone.
 
+## Journeys
+
+The order in which zones are walked through if defined by a journey. This can be a fixed order specified by the world author, a fully procedural approach simply handing over all zones to the engine and it will create a unique play-through each time or a combination of both.
+
 ## Object Spawning
 
 To simplify world creation but also to react to changing play area sizes, objects can be spawned dynamically in addition to manually placing them into zones. Given a set of rules and boundary conditions, traVRsal will spread objects throughout the world. Companion objects can be defined to automatically be spawned in addition at the same location once the main rule is satisfied.
