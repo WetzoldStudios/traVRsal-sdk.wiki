@@ -13,6 +13,7 @@ Locomotion
 Reference
 * [Studio UI](Studio-UI)
 * [World Descriptor](World-Descriptor)
+* [Journeys](Journeys)
 * [Spawning](Spawning)
 * [Logic & Variables](Logic-&-Variables)
 * [Shaders & Materials](Shaders-&-Materials)
