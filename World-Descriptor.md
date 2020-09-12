@@ -52,6 +52,17 @@ There are many sections that can be used. Non are mandatory though.
 ]
 ```
 
+## Journeys
+
+* `journeys` (array): one or more blocks of journey references, default is an automatically created journey using all available zones
+  * `segments` (array): one or more blocks of segment references
+    * `length` (int): number of components to be used inside the segment, -1 for automatic depending on the number of included components
+    * `components` (array): one or more blocks of segment components
+      * `type` (enum): Zone (default), Segment
+      * `key` (string): name of the zone or the segment, depending on type
+      * `min` (int): default 1
+      * `max` (int): -1 (default) means no limit
+
 ## World Targets
 
 * `kpis` (string): performance indicators to be shown on Game Over overview screen
