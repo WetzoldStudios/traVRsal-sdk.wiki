@@ -6,7 +6,7 @@ The basic building block in the world are objects. These can be walls, buttons, 
 
 ## Object Library 
 
-Some assumptions are made regarding objects and how they are set up. The most important one is about the pivot point for correct placement and rotation. Per default it is in the lower bottom front corner. To make it easier to bring in additional assets, different pivot points can be specified by creating an entry in the object library section of the world descriptor.
+Some assumptions are made regarding objects and how they are set up. The most important one is about the pivot point for correct placement and rotation. Per default it is in the lower bottom front corner. To make it easier to bring in additional assets, different pivot points can be specified and set in the `Extended Attributes` component added to an object.
 
 ## The Grid
 
