@@ -12,7 +12,7 @@ traVRsal allows mixing hand-crafted and procedural modelling. The procedural asp
 * the placement of objects is done in a tile map editor called `Tiled`
 * world metadata, logic, art assets and the final upload are done in the `Unity` editor with the `traVRsal package`
 * preview, simulation and inspection on a screen with mouse and keyboard are done with the locally installed `traVRsal Studio`: running as a permanently visible companion during world creation, including auto-refresh for instant feedback
-* testing of the final world inside VR in the traVRsal `Quest app` (soon)
+* playing inside VR in the traVRsal `Quest app` (soon)
 
 # First Steps
 
