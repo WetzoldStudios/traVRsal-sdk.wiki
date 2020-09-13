@@ -7,10 +7,11 @@
 * `IsIntro` (bool): indicator if this is an intro zone, will not cause timer to start yet
 * `LightIntensity` (float): value between 0 and 1
 * `LightColor` (string): HTML color code
-* `Music` (string): music file to play when entering zone
+* `Music` (string): music file to play when entering the zone
 * `NoAgents` (bool): flag if agents are prohibited from entering the zone
 * `NoSpawning` (bool): prohibit executing any spawn rules in this zone
 * `NoSpawning-[key]` (bool): prohibit executing spawn rule [key] in this zone
+* `RandomMusic` (string): a comma-separated list of music files where one will be picked to play when entering the zone
 * `Skybox` (string): material to be used
 * `Virtual` (bool): indicator if this is just a template zone facilitating world construction that will not appear as a playable zone (e.g. labyrinth blueprints)
 
@@ -73,6 +74,8 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `MazeZones` (string): name(s) of zone(s) to use as maze template(s), typically a zone marked `Virtual`, multiple exist already in `/Base`
 * `MazeTargetPosition` (string): manual override for coordinates where transition out of maze should occur (e.g. "0,3")
 * `MazeTransitions` (int): number of labyrinth zones to create
+* `Music` (string): music file to play when entering the transition
 * `OneWay` (bool): boolean indicating if a transition can only be crossed once and then closes automatically
+* `RandomMusic` (string): a comma-separated list of music files where one will be picked to play when entering the transition
 * `ScaleY` (float): adjustment of transition height, base value being 100
 * `TargetZone` (string): name of a zone to enter when crossing a transition, `[exit]` is a special zone name marking the exit of the world
