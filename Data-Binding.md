@@ -11,6 +11,8 @@ Not everything concerns pure data but also structure. In order for traVRsal to k
 * GameOverDialog
 * SettingsDialog
 * PlayerDialog
+* InfoDialog
+* InfoDialogText
 * WorldDetailsDialog
 * WorldDetailsDialogPosition
 * WorldsListRoot
@@ -28,6 +30,7 @@ Not everything concerns pure data but also structure. In order for traVRsal to k
 * DoCloseSettingsDialog
 * DoOpenPlayerDialog
 * DoClosePlayerDialog
+* DoCloseInfoDialog
 * DoPause
 * DoReturnToMain
 * DoStartWorld
