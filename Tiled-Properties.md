@@ -32,6 +32,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `ConnectToCeiling` (bool): indicator if tiles should be repeated vertically until ceiling
 * `Damage` (int): override to damage an object with assigned `DamageInflictor` should cause
 * `Death` (bool): indicator if player touching the object should cause instant death
+* `Direction` (enum): rotation override to mostly introduce randomness on horizontal objects: Random_Side, East, West, North, South, Same, Opposite
 * `DontCountAsTarget` (bool): override to not count towards targets hit for an object with assigned `Damageable`
 * `FillHoles` (bool): indicator if also diagonal gaps during auto-scaling should be filled, e.g. for ground and ceiling
 * `Health` (int): override to health an object with assigned `Damageable` should have
