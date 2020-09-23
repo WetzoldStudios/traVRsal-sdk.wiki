@@ -41,6 +41,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `MoveForward` (int): Move object half a grid forward (or backward if negative)
 * `MoveRight` (int): Move object half a grid to the right (or left if negative)
 * `NoPropagate-Virtual` (bool): indicator that `Virtual` attribute should not be set again on filler objects during auto-scaling
+* `NoWidthReplacement` (bool): indicator that `replacement rules` must only select objects of the same size
 * `Orientation` (enum): rotation override to mostly introduce randomness on horizontal objects: Random_Side, East, West, North, South, Same, Opposite
 * `Scale` (float): Adjustment to scale of the object, base value being 100
 * `SkipOccupied` (string): object key of the object that should block tile placement of this one
