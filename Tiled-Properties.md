@@ -32,7 +32,6 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `ConnectToCeiling` (bool): indicator if tiles should be repeated vertically until ceiling
 * `Damage` (int): override to damage an object with assigned `DamageInflictor` should cause
 * `Death` (bool): indicator if player touching the object should cause instant death
-* `Direction` (enum): rotation override to mostly introduce randomness on horizontal objects: Random_Side, East, West, North, South, Same, Opposite
 * `DontCountAsTarget` (bool): override to not count towards targets hit for an object with assigned `Damageable`
 * `FillHoles` (bool): indicator if also diagonal gaps during auto-scaling should be filled, e.g. for ground and ceiling
 * `Health` (int): override to health an object with assigned `Damageable` should have
@@ -42,6 +41,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `MoveForward` (int): Move object half a grid forward (or backward if negative)
 * `MoveRight` (int): Move object half a grid to the right (or left if negative)
 * `NoPropagate-Virtual` (bool): indicator that `Virtual` attribute should not be set again on filler objects during auto-scaling
+* `Orientation` (enum): rotation override to mostly introduce randomness on horizontal objects: Random_Side, East, West, North, South, Same, Opposite
 * `Scale` (float): Adjustment to scale of the object, base value being 100
 * `SkipOccupied` (string): object key of the object that should block tile placement of this one
 * `Snap` (bool): indicator if object should be snapped to the nearest wall it faces (will only work on walls very close to current tile)
