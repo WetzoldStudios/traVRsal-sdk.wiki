@@ -42,3 +42,4 @@ When activating gizmos, the following overlays are provided:
   * bigger red square at bottom: closed ground
   * green arrow: direction to next zone
   * yellow arrow: direction to previous zone
+  * thick line: side with explicit no spawning
