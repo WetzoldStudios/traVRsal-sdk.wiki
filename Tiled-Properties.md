@@ -43,6 +43,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `NoPropagate-Virtual` (bool): indicator that `Virtual` attribute should not be set again on filler objects during auto-scaling
 * `NoWidthReplacement` (bool): indicator that `replacement rules` must only select objects of the same size
 * `Orientation` (enum): rotation override to mostly introduce randomness on horizontal objects: Random_Side, East, West, North, South, Same, Opposite
+* `RotateY` (float): Rotation in degrees (be sure to test visibility through transitions as this might not perfectly align to the internal grid anymore and could cause pop-ins)
 * `Scale` (float): Adjustment to scale of the object, base value being 100
 * `SkipOccupied` (string): object key of the object that should block tile placement of this one
 * `Snap` (bool): indicator if object should be snapped to the nearest wall it faces (will only work on walls very close to current tile)
