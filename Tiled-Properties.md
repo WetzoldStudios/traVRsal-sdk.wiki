@@ -38,6 +38,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `Images` (string): either name of image to assign or `[variable]` indicating to use the assigned variable (most used for combos)
 * `MatchPosition` (string): causes placement at the exact same coordinates as another named object in a specific zone has been placed, e.g. MyZone1-Door
 * `Materials` (string): Materials to be assigned to objects
+* `MaxScale` (float): Limit scaling of an object with the tile size (e.g. 100cm tile size compared to the internal default size of 50cm would be an applied scale of 2)
 * `MoveForward` (int): Move object half a grid forward (or backward if negative)
 * `MoveRight` (int): Move object half a grid to the right (or left if negative)
 * `NoPropagate-Virtual` (bool): indicator that `Virtual` attribute should not be set again on filler objects during auto-scaling
