@@ -11,6 +11,7 @@
 * `NoAgents` (bool): flag if agents are prohibited from entering the zone
 * `NoSpawning` (bool): prohibit executing any spawn rules in this zone
 * `NoSpawning-[key]` (bool): prohibit executing spawn rule [key] in this zone
+* `RandomAmbience` (string): a comma-separated list of ambience tracks which will be randomly picked (continuously, shuffling) when entering the zone
 * `RandomMusic` (string): a comma-separated list of music files where one will be picked to play when entering the zone
 * `Skybox` (string): material to be used
 * `Virtual` (bool): indicator if this is just a template zone facilitating world construction that will not appear as a playable zone (e.g. labyrinth blueprints)
