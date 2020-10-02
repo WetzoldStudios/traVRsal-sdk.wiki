@@ -201,7 +201,7 @@ There are many sections that can be used. Non are mandatory though.
 ## Object Configuration & Reuse
 
 * `replacements` (array): one or more blocks of replacement rules
-  * `type` (enum): Object (default), Material
+  * `type` (enum): Object (default), Material, Property
   * `key` (string): object reference or placeholder variable
   * `objectKey` (string)
   * `materials` (string)
@@ -209,8 +209,8 @@ There are many sections that can be used. Non are mandatory though.
 ```json
 "replacements": [
     {
-        "key": "[walls]",
         "type": "Material",
+        "key": "[walls]",
         "materials": "Wall-Bottom,Wall-Middle,*,Wall-Top"
     },
     {
@@ -219,8 +219,8 @@ There are many sections that can be used. Non are mandatory though.
         "materials": ""
     },
     {
-        "key": "[ceiling]",
         "type": "Material",
+        "key": "[ceiling]",
         "materials": "Wall-Middle"
     }
 ]
