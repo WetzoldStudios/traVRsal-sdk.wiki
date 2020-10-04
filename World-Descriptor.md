@@ -40,7 +40,6 @@ There are many sections that can be used. Non are mandatory though.
   * `defaultValue` (string), default "true"
 
 ```json
-"enablePost": true,
 "settings": [
     {
         "key": "spiderbots",
