@@ -33,7 +33,6 @@ There are many sections that can be used. Non are mandatory though.
 * `worldData` (array): one or more blocks of world data references where zone definitions should be loaded from ("Base" is always included), default "Data/Config.world"
   * `type` (enum): TileMap, TileMap_World (default), World
   * `fileName` (string)
-* `enablePost` (bool): activates post-processing filters at the cost of performance, needed when player can loose health
 * `settings` (array): one or more blocks of settings a user can set before starting a level, can be reacted on in `spawnRules`, will be persisted for the user
   * `key` (string): technical key for referencing this setting later
   * `name` (string)
