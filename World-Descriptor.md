@@ -64,12 +64,10 @@ There are many sections that can be used. Non are mandatory though.
 ## World Targets
 
 * `kpis` (string): performance indicators to be shown on Game Over overview screen
-* `detailKPIs` (string): performance indicators to be shown on Game Over detail screen
 * `deathSound` (string): sound to play at death
 
 ```json
 "kpis": "0,1,2,4",
-"detailKPIs": "0,1,2,3,4"
 ```
 
 ## Variables
