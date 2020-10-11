@@ -8,6 +8,7 @@
 * `LightIntensity` (float): value between 0 and 1
 * `LightColor` (string): HTML color code
 * `Music` (string): music file to play when entering the zone
+* `MusicVolume` (float): adjustment to background music volume (relative to user settings), base value being 100
 * `NoAgents` (bool): flag if agents are prohibited from entering the zone
 * `NoSpawning` (bool): prohibit executing any spawn rules in this zone
 * `NoSpawning-[key]` (bool): prohibit executing spawn rule [key] in this zone
