@@ -64,6 +64,7 @@ There are many sections that can be used. Non are mandatory though.
 ## World Targets
 
 * `kpis` (string): performance indicators to be shown on Game Over overview screen
+* `enableChallenges` (bool): indicator if players should be able to post and play challenges by other players (default true)
 * `deathSound` (string): sound to play at death
 
 ```json
