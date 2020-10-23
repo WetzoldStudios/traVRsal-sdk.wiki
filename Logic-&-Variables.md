@@ -17,6 +17,7 @@ A variety of high-level logic components are already included:
 * `ImageAssignment`
 * `ItemTooltip`
 * `MovingPlatform`
+* `OnlyFacingPlayer`
 * `OpenBrowser`
 * `PlayerDetector`
 * `ProjectileShooter`
