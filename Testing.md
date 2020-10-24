@@ -41,6 +41,17 @@ You can now move around or use the controller sticks for movement (forward/backw
 
 Once uploaded, a world remains publicly hidden until released. After logging in with the user account who created the world in the Quest version of traVRsal, also the private user worlds are shown and can then be played as if they were live.
 
+# Target Metrics
+
+Although the Oculus Quest and especially the Quest 2 are very powerful devices, reaching a constant framerate of 70 frames per second can be challenging. Here are some rules of thumb to be on the safe side when designing. Basically follow standard Unity performance best practices, but especially:
+
+* Use as few different materials as possible, use atlas textures
+* Reduce vertex count as much as possible
+
+## Tooling
+
+To see the current FPS and other statistics the [Oculus Metrics Tool](https://developer.oculus.com/downloads/package/ovr-metrics-tool/) is a great help.
+
 # Setting Worlds Live
 
 Please contact Robert via Discord to discuss the procedure to release a new world. We will go through the new world together, check any potential issues and then decide how to proceed. In general keep the following aspects in mind (and imagine you would be a player yourself, what would you expect): 
