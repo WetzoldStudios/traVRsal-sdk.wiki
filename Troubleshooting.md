@@ -21,6 +21,10 @@ Currently Unity does not offer a native utility to detail files inside an Addres
 
 https://github.com/faelenor/asset-bundle-analyzer
 
+# Multiple Errors After Adding SDK ala "GUID... conflicts with..."
+
+There is a bug in the Unity package manager which can cause corrupted imports. This will lead to a `_World.json` folder being created in the `Library\PackageCache\com.wetzold.travrsal.com\Editor` folder. If this is the case, manually remove the line containing `com.wetzold.travrsal.com` from the `Packages\manifest.json` file, switch to Unity and let it finish the import and then re-add the line. This should solve the issue.
+
 # Consulting
 
 In more difficult cases it makes sense to share the world for investigation. The best way to do so right now is to create a ZIP file out of the `Assets` folder and send it (e.g. with [GoFile](https://gofile.io/uploadFiles)) via (private) message in Discord together with an explanation of expected vs. actual behavior.
