@@ -112,6 +112,7 @@ There are many sections that can be used. Non are mandatory though.
 * `spawnRules` (array): one or more blocks of spawn rules
   * `key` (string)
   * `objectKeys` (string array)
+  * `objectKeysIf` (string array): list of optional additional keys depending on world setting
   * `enableFormula` (string): settings reference to activate or deactivate the spawn-rule
   * `amountType` (enum): Total (default), Probability
   * `amount` (int): default 10
