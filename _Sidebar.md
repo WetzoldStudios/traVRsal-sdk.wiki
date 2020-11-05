@@ -12,7 +12,6 @@ Locomotion
 
 Reference
 * [Studio UI](Studio-UI)
-* [Git Tutorial](Git-Tutorial)
 * [World Descriptor](World-Descriptor)
 * [Journeys](Journeys)
 * [Spawning](Spawning)
@@ -23,6 +22,7 @@ Reference
 * [Unity Components](Unity-Components)
 * [Unity Plugin](Unity-Plugin)
 * [Technology](Technology)
+* [Version Control](Version-Control)
 
 [FAQ](FAQ)
 
