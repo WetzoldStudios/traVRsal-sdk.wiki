@@ -10,6 +10,10 @@ The more reasonable way is either custom pre-made logic or a visual editing tool
 
 As of now the Discord channel is the best way to get into the conversation.
 
+## Can there be multiple people working on a single world?
+
+Yes there is full support for multiple owners. There is no UI at this point of time available though so the process to add additional world authors is to contact Robert through Discord.
+
 ## Why is the required Unity version so high?
 
 While traVRsal tries to make things look as simple as possible, the technology under the hood is actually very sophisticated and demanding. Universal Render Pipeline, fast mobile post effects, super efficient batching, addressables, GPU light-baking, Vulkan, modern C#, fast iteration cycles and many more simply require to be in the cutting edge of technology.
