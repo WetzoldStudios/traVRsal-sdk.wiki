@@ -1,0 +1,41 @@
+# Introduction
+
+The vast majority of VR games today uses one or multiple of the following locomotion techniques:
+
+* teleportation: instantly jumping to a different place, like "beaming" in Star Trek
+* dash: a sub-form of teleportation where the traversal between the start and end is visible in high-speed
+* smooth locomotion: using the joysticks on the controllers to turn and move
+* arm swinging: rhythmically moving arms to initiate stepping forward
+* thread-mills: strap the player into a contraption to keep him physically in one place but allow him to imitate walking in all directions
+
+All these have one thing in common: there is no counter part in real life. They are all made up to cater to the fact that the **play area is limited but the game world is not**.
+
+The above mentioned techniques have one other thing in common: the world moves while the player remains static.
+
+# Natural Walking
+
+Natural walking describes a vastly different locomotion technique where the player actually walks around in the virtual world and if done right, does not realize he is confined to the small play area anymore by using intelligent level design and seamless portals. This method fits great to environments that are in close quarters or hallways as these provide many natural turns.
+
+Using this technique, the player moves, while the world remains static, resulting in **much higher immersion** and guaranteed **no motion sickness** as locomotion is just like in real life.
+
+traVRsal has extensive support for natural walking by utilizing invisible portals. This allows multiple zones to be overlayed onto each other and then switched when the player crosses predefined transition points.
+
+tbd
+
+# Redirected Walking
+
+In order to stimulate vast environments although confined to a small play space, redirected walking is a great choice. Contrary to portal transitions where the player moves through the world, with this method the world moves around the player. The big advantage is that the world can be created much bigger and the player can cross large distances.
+
+Typical examples are **elevators, moving platforms, cable cars** etc. The following redirected walking concepts are already supported.
+
+## Elevators
+
+Vertical movement is a very effective means of movement and also a good way to present a new scene to the player inside the same zone. Typically this means utilizing multiple floors.
+
+## Gravity 
+
+Letting the player fall small or even big distances can be interesting but also very disturbing. Use with caution. Gravity is automatically applied when there is no ground (either real or through `InvisibleGround` property)
+
+## Moving Platforms
+
+tbd
