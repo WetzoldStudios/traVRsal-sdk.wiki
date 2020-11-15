@@ -6,11 +6,8 @@ First Steps
 * [Getting Started](Getting-Started)
 * [Testing](Testing)
 
-Locomotion
-* [Natural Walking](Natural-Walking)
-* [Redirected Walking](Redirected-Walking)
-
 Reference
+* [Locomotion](Locomotion)
 * [Studio UI](Studio-UI)
 * [World Descriptor](World-Descriptor)
 * [Journeys](Journeys)
