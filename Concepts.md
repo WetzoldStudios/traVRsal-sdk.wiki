@@ -2,7 +2,7 @@
 
 ## Objects
 
-The basic building block in the world are objects. These can be walls, buttons, NPCs or any arbitrary visual asset. To facilitate easy object reuse also from existing Unity Assets, special properties can be specified in an object library.
+The basic building block in the world are objects. These can be walls, buttons, NPCs or any arbitrary visual asset. To facilitate easy object reuse also from existing Unity Assets, special properties can be specified through the Extended Attributes component.
 
 ## Object Library 
 
