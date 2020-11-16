@@ -6,19 +6,23 @@ First Steps
 * [Getting Started](Getting-Started)
 * [Testing](Testing)
 
-Reference
+Concepts
 * [Locomotion](Locomotion)
-* [Studio UI](Studio-UI)
-* [World Descriptor](World-Descriptor)
 * [Journeys](Journeys)
 * [Spawning](Spawning)
+* [Shaders & Materials](Shaders-&-Materials)
 * [Logic & Variables](Logic-&-Variables)
 * [Targets, Enemies & AI](Targets,-Enemies-&-AI)
-* [Shaders & Materials](Shaders-&-Materials)
-* [Tiled Properties](Tiled-Properties)
 * [Data Binding](Data-Binding)
+
+Reference
+* [Studio UI](Studio-UI)
+* [World Descriptor](World-Descriptor)
+* [Tiled Properties](Tiled-Properties)
 * [Unity Components](Unity-Components)
 * [Unity Plugin](Unity-Plugin)
+
+Misc
 * [Technology](Technology)
 * [Version Control](Version-Control)
 
