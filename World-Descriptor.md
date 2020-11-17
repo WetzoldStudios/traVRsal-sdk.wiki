@@ -15,6 +15,7 @@ There are many sections that can be used. Non are mandatory though.
 * `coverImage` (string): if missing, default cover image will be used
 * `credits` (array): one or more blocks of credits for people who contributed to a world
 * `availableTime` (int): seconds a player has to complete the world (default 300), -future-
+* `minVersion` (string): minimum version of the app that the world needs to run (e.g. "0.3.123")
 
 ```json
 "name": "The Pyramid",
