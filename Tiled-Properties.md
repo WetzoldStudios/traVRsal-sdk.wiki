@@ -12,6 +12,7 @@
 * `NoAgents` (bool): flag if agents are prohibited from entering the zone
 * `NoSpawning` (bool): prohibit executing any spawn rules in this zone
 * `NoSpawning-[key]` (bool): prohibit executing spawn rule [key] in this zone
+* `Offset` (string): shift of the whole zone into the specified direction (e.g. "10,3,0" to move it 10 tiles right and 3 up) for redirected walking scenarios
 * `RandomAmbience` (string): a comma-separated list of ambience tracks which will be randomly picked (continuously, shuffling) when entering the zone
 * `RandomMusic` (string): a comma-separated list of music files where one will be picked to play when entering the zone
 * `Skybox` (string): material to be used
