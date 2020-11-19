@@ -39,6 +39,7 @@ There are many sections that can be used. Non are mandatory though.
   * `name` (string)
   * `description` (string)
   * `defaultValue` (string), default "true"
+* `showHandHud` (bool): indicator if overlay information should be shown on hands or not (e.g. time elapsed, bullets left)
 
 ```json
 "settings": [
