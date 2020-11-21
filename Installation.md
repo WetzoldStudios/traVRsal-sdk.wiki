@@ -7,7 +7,8 @@ It's typically best to start with downloading Tiled, Unity and the traVRsal stud
   * No further settings are needed as the SDK repository is public
   * It's typically best to restart the PC once to have all paths register correctly
 * Unity
-  * Install the latest `Unity 2020.1` version from the [Unity download archive](https://unity3d.com/de/get-unity/download/archive)
+  * If you have not installed Unity Hub already do so from the [download page](https://unity3d.com/get-unity/download)
+  * Inside Unity Hub install the latest `Unity 2020.1` version
   * Add the Android and the IL2CPP Windows modules
   * Create a new empty project from template `Universal Render Pipeline` to contain your worlds and save it
 * Tilemap Editor
