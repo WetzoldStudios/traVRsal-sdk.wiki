@@ -10,9 +10,13 @@ The setup tool is used to perform initial setup and create new worlds. It also h
 
 The world key requires special attention: It must be unique and cannot be changed later after the world is released. In order to ensure there are no two worlds with identical keys these have to be registered on www.travrsal.com and will appear in the list afterwards.
 
-## Initial Setup & Update
+## Maintenance Functions
 
-It should also be used to ensure you have the latest state of the assets installed. To do so, click the setup buttons (Tags, Tiled Data...) after an update.
+After an SDK update it is good practice to click the `Update Tiled Data` button once to make sure the latest Master and Deco tmx files are used.
+
+# Constructor
+
+The constructor tool provides often needed actions to manipulate the world files like creating a new zone or adding variables & settings.
 
 # Publisher
 
