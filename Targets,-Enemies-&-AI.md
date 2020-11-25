@@ -6,7 +6,7 @@ There are three types of targets with increasing complexity:
 * `Static Enemies`: active, react to the player, can perform actions (e.g. shoot)
 * `Moving Enemies`: move also around in the world
 
-All of these types use the basic component `Damageable` and must have the tag `Enemy`. The placement of targets happens through `Spawn Rules`.
+All of these types use the basic component `Damageable` and must have the tag `Enemy`. The placement of targets happens manually or through `Spawn Rules`.
 
 # Damageable
 
