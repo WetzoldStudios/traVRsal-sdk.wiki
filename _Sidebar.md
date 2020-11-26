@@ -12,6 +12,7 @@ Concepts
 * [Spawning](Spawning)
 * [Shaders & Materials](Shaders-&-Materials)
 * [Logic & Variables](Logic-&-Variables)
+* [Weapons](Weapons)
 * [Targets, Enemies & AI](Targets,-Enemies-&-AI)
 * [Data Binding](Data-Binding)
 
