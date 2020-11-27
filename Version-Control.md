@@ -49,12 +49,13 @@ There are multiple free hosters available. [Azure DevOps](https://azure.microsof
 
 # Daily Routine
 
+* Right-click on the cloned folder and select `Git Commit`
+* Select `All` files, enter a short message like "Added Awesome Feature X" and press `Commit`
+
 In case there are multiple developers working on the project always perform a Pull first before pushing to integrate all remote changes and resolve any potential conflicts:
 * Right-click on the cloned folder and select `TortoiseGit->Pull...` and press `OK`
 
-Afterwards or in case you are a single-dev perform:
-* Right-click on the cloned folder and select `Git Commit`
-* Select `All` files, enter a short message like "Initial Project" and press `Commit`
+Afterwards or when working as a single-dev:
 * Right-click again on the cloned folder and select `TortoiseGit->Push...` and press `OK`
 
-You have now successfully saved your changes locally and sent them to the Azure server. Repeat the Commit and Push steps for any new changes you want to persist.
+You have now successfully saved your changes locally and sent them to the Azure server. Repeat the Commit, Pull, Push steps for any new changes you want to persist.
