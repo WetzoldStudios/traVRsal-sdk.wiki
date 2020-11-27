@@ -7,6 +7,7 @@ First Steps
 * [Testing](Testing)
 
 Concepts
+* [Creating Zones](Creating-Zones)
 * [Locomotion](Locomotion)
 * [Journeys](Journeys)
 * [Spawning](Spawning)
