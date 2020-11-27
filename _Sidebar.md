@@ -6,7 +6,7 @@ First Steps
 * [Getting Started](Getting-Started)
 * [Testing](Testing)
 
-Concepts
+How-To's
 * [Creating Zones](Creating-Zones)
 * [Locomotion](Locomotion)
 * [Journeys](Journeys)
