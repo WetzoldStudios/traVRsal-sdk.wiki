@@ -15,3 +15,6 @@ This will do two things, which can be helpful to know:
 * create a new bare-bones TMX file without any portals, just ground, walls and ceiling
 * add this TMX file to the list of TMX files in the `Data/Config.world` file to register it, otherwise it would not show up
 
+# Basic Zone Layout
+
+You are completely free on how a zone should look like. Typically there will at least be some ground to stand on and most often also some walls or structures to walk around so that transitions can be placed. A zone could also have no walls but instead consist only of moving platforms connecting it with other zones. Some zones use a surrounding scenery (that is typically located outside the players play space) to make it appear bigger or a skybox to simulate far away surroundings.
