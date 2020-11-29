@@ -28,14 +28,16 @@ In order to stimulate vast environments although confined to a small play space,
 
 Typical examples are **elevators, moving platforms, cable cars** etc. The following redirected walking concepts are already supported.
 
-## Elevators
-
-Vertical movement is a very effective means of movement and also a good way to present a new scene to the player inside the same zone. Typically this means utilizing multiple floors.
-
 ## Gravity 
 
 Letting the player fall small or even big distances can be interesting but also very disturbing. Use with caution. Gravity is automatically applied when there is no ground (either real or through `InvisibleGround` property)
 
+## Elevators
+
+Vertical movement is a very effective means of movement and also a good way to present a new scene to the player inside the same zone. Typically this means utilizing multiple floors.
+
 ## Moving Platforms
 
-tbd
+The more generalized version of elevators are moving platforms, which cannot only move vertically but in any direction. Every non-vertical movement will result in an offset of the world in relation to the play area. traVRsal will correctly keep track of all zone offsets. Zones that are offset from one zone will be assumed to be concurrently visible.
+
+Moving platforms are defined by a start and end point. The prefab representing the platform must have the `Moving Platform` component assigned. The target is a virtual marker in Tiled of type /Base/Location with an optional `LocationId` property (defaulting to the zone name). The `Target Location` in the moving platform component refers to this LocationId (and can also be set as a property in Tiled to easily reuse a single moving platform prefab).
