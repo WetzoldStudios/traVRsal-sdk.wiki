@@ -40,6 +40,7 @@ There are many sections that can be used. Non are mandatory though.
   * `description` (string)
   * `defaultValue` (string), default "true"
 * `showHandHud` (bool): indicator if overlay information should be shown on hands or not (e.g. time elapsed, bullets left)
+* `customShaders` (array): list of shader names that should not be replaced with stencil shaders
 
 ```json
 "settings": [
