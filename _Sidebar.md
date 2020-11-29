@@ -7,6 +7,7 @@ First Steps
 * [Testing](Testing)
 
 How-To's
+* [World Metadata](World-Metadata)
 * [Creating Zones](Creating-Zones)
 * [Locomotion](Locomotion)
 * [Journeys](Journeys)
