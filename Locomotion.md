@@ -2,11 +2,11 @@
 
 The vast majority of VR games today uses one or multiple of the following locomotion techniques:
 
-* teleportation: instantly jumping to a different place, like "beaming" in Star Trek
-* dash: a sub-form of teleportation where the traversal between the start and end is visible in high-speed
-* smooth locomotion: using the joysticks on the controllers to turn and move
-* arm swinging: rhythmically moving arms to initiate stepping forward
-* thread-mills: strap the player into a contraption to keep him physically in one place but allow him to imitate walking in all directions
+* `teleportation`: instantly jumping to a different place, like "beaming" in Star Trek
+* `dash`: a sub-form of teleportation where the traversal between the start and end is visible in high-speed
+* `smooth locomotion`: using the joysticks on the controllers to turn and move
+* `arm swinging`: rhythmically moving arms to initiate stepping forward
+* `thread-mills`: strap the player into a contraption to keep him physically in one place but allow him to imitate walking in all directions
 
 All these have one thing in common: there is no counter part in real life. They are all made up to cater to the fact that the **play area is limited but the game world is not**.
 
