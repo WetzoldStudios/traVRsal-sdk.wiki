@@ -8,6 +8,8 @@ Zones are designed with a specific tile count in mind. This determines the minim
 
 Typically a zone is manually crafted by the world author. Zones can also be used as templates though (virtual property set to true) and be the building blocks for mazes for example. The `Base` world contains multiple such virtual zones for reuse.
 
+For an introduction to building zones with Tiled check out my [introduction video](https://www.youtube.com/watch?v=mhyu_UKPA48).
+
 # Creating a Zone
 
 A zone corresponds to a TMX file in the `Data` folder. The easiest way to create a new TMX file is to use the Constructor UI from the traVRsal menu in Unity and enter the zone name there.
