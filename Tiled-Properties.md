@@ -37,6 +37,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `Damage` (int): override to damage an object with assigned `DamageInflictor` should cause
 * `Death` (bool): indicator if player touching the object should cause instant death
 * `DontCountAsTarget` (bool): override to not count towards targets hit for an object with assigned `Damageable`
+* `DontPropagate-Virtual` (bool): indicator that `Virtual` attribute should not be set again on filler objects during auto-scaling (e.g. when placing a virtual ground tile to act as a hole)
 * `FillHoles` (bool): indicator if also diagonal gaps during auto-scaling should be filled, e.g. for ground and ceiling
 * `Health` (int): override to health an object with assigned `Damageable` should have
 * `Images` (string): either name of image to assign or `[variable]` indicating to use the assigned variable (most used for combos)
@@ -45,7 +46,6 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `MaxScale` (float): Limit scaling of an object with the tile size (e.g. 100cm tile size compared to the internal default size of 50cm would be an applied scale of 2)
 * `MoveForward` (int): Move object half a grid forward (or backward if negative)
 * `MoveRight` (int): Move object half a grid to the right (or left if negative)
-* `NoPropagate-Virtual` (bool): indicator that `Virtual` attribute should not be set again on filler objects during auto-scaling
 * `NoWidthReplacement` (bool): indicator that `replacement rules` must only select objects of the same size
 * `Orientation` (enum): rotation override to mostly introduce randomness on horizontal objects: Random_Side, East, West, North, South, Same, Opposite
 * `RotateY` (float): Rotation in degrees (be sure to test visibility through transitions as this might not perfectly align to the internal grid anymore and could cause pop-ins)
