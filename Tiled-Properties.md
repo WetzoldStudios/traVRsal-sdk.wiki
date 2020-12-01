@@ -54,7 +54,8 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `Snap` (bool): indicator if object should be snapped to the nearest wall it faces (will only work on walls very close to current tile)
 * `Socket` (string):
 * `StretchToCeiling` (bool): indicator if object should be scaled all the way up
-* `Type`: explicit type override for a tile to use instead of original defined one
+* `Text` (string): override for the text of a TextMeshPro component inside the object
+* `Type` (string): explicit type override for a tile to use instead of original defined one
 * `ValidSockets` (string): optional placement restriction, list of possible socket types the object can be put in
 * `Variable` (string): name of variable to associate with the object
 * `Virtual` (bool): indicator if this is just a tile facilitating world construction without any art assets behind
