@@ -39,7 +39,13 @@ You can now move around or use the controller sticks for movement (forward/backw
 
 ## Actual VR
 
-Once uploaded, a world remains publicly hidden until released. After logging in with the user account who created the world in the Quest version of traVRsal, also the private user worlds are shown and can then be played as if they were live.
+Once uploaded, a world remains publicly hidden until made visible. There are three states:
+
+* `Initial`: World is only visible when logged in as one of the world creators
+* `Preview`: World is visible but marked "Lab Preview"
+* `Released`: World is done or in a good playable state (and can of course still be extended)
+
+There are two Channels available to publish to: `Beta & Live`. Each app and editor will be built for a specific channel and the appropriate app needs to be used to access the channel. Publishing to beta channel makes sense if new features only available in the beta should be tested or if an existing world should remain untouched in the live app while testing an update to it. 
 
 # Target Metrics
 
