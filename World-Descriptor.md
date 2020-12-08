@@ -121,7 +121,7 @@ There are many sections that can be used. Non are mandatory though.
   * `amount` (int): default 10
   * `distributionType` (enum): Even (default), Random
   * `orientation` (enum): West, East, South, North, Top, Bottom, Random_Side, Free_Side, None, Path_Ahead, Path_Back, Same, Opposite
-  * `validZones` (string array)
+  * `validZones` (string array): optional list of names or indices of zones where spawn rule should apply
   * `validSockets` (string array)
   * `flipOrientation` (bool)
   * `atCeiling` (bool): move object to the ceiling
@@ -206,6 +206,7 @@ There are many sections that can be used. Non are mandatory though.
   * `key` (string): object reference or placeholder variable
   * `objectKey` (string)
   * `materials` (string)
+  * `validZones` (string array): optional list of names or indices of zones where replacement rule should apply
 
 ```json
 "replacements": [
