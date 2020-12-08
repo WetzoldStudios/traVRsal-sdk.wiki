@@ -16,6 +16,7 @@
 * `OffsetRaw` (string): like `Offset` but in meters instead of tiles
 * `RandomAmbience` (string): a comma-separated list of ambience tracks which will be randomly picked (continuously, shuffling) when entering the zone
 * `RandomMusic` (string): a comma-separated list of music files where one will be picked to play when entering the zone
+* `Speak` (string): text to be spoken by TTS
 * `Skybox` (string): material to be used
 * `Virtual` (bool): indicator if this is just a template zone facilitating world construction that will not appear as a playable zone (e.g. labyrinth blueprints)
 
@@ -87,4 +88,5 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `OneWay` (bool): boolean indicating if a transition can only be crossed once and then closes automatically
 * `RandomMusic` (string): a comma-separated list of music files where one will be picked to play when entering the transition
 * `ScaleY` (float): adjustment of transition height, base value being 100
+* `Speak` (string): text to be spoken by TTS
 * `TargetZone` (string): name of a zone to enter when crossing a transition, `[exit]` is a special zone name marking the exit of the world
