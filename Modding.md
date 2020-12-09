@@ -1,0 +1,29 @@
+# Introduction
+
+While creating a world is starting from scratch, modding is altering something that already exists and where one cannot change the original. The mod is then placed next to the installed app.
+
+# Location
+
+Modding always happens inside a `modding.json` file. This can either be placed into the root or one level deeper in a sub-directory. Multiple files will be combined into one automatically.
+
+# Features
+
+The following modding capabilities exist right now (for more please request these in the Discord).
+
+## Image Data
+
+It is possible to override the following image data attributes: `name`, `description`, `author`, `authorLink`, `ratingCount`
+
+The `imageLink` attribute identifies the image to override.
+
+```
+{
+    "imageData": [
+        {
+            "imageLink": "dcim83214123.jpg",
+            "author": "taken by me",
+            "name": "My own custom very fancy description"
+        }
+    ]
+}
+```
