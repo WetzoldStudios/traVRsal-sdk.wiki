@@ -53,7 +53,7 @@ Example process for creating a simple zone (for educational purposes using a com
   * Right-click the Ground or Ceiling layer, and create a new Tile Layer "Walls" (due to a bit of Tiled strangeness this will place it as a sibling and not under it)
   * Select /Base/Wall from the Master tile set, then place the first onto the lower middle tile
   * Click Rotate Right on the toolbar and place the next onto the middle left tile, repeat for the upper top tile and again for the middle right one so that the walls are all located at the outside
-  * Not place the /Base/Corner tiles using the same place/rotate mechanism
+  * Now place the /Base/Corner tiles using the same place/rotate mechanism
 * At this step we have the exact same setup that you would get when creating a new zone from within the traVRsal Constructor UI in Unity
 * Placing an object
   * Now let's assume there is a prefab called "Plant" in the `Pieces` folder
