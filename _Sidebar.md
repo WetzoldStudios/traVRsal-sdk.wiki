@@ -17,6 +17,7 @@ How-To's
 * [Targets, Enemies & AI](Targets,-Enemies-&-AI)
 * [Weapons](Weapons)
 * [Data Binding](Data-Binding)
+* [Modding](Modding)
 
 Reference
 * [Studio UI](Studio-UI)
