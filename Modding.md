@@ -12,12 +12,16 @@ The following modding capabilities exist right now (for more please request thes
 
 ## Image Data
 
-It is possible to override the following image data attributes: `name`, `description`, `author`, `authorLink`, `ratingCount`
+The `imageLink` attribute identifies the image to override. It is possible to override the following image data attributes: `name`, `description`, `author`, `authorLink`, `ratingCount`.
 
-The `imageLink` attribute identifies the image to override.
+Additional Properties:
+* `imageFilter` (enum): None, List (will only show images contained in imageData)
+* `imageOrder` (enum): None, List (will sort images like they are listed in imageData, unlisted ones at the end)
 
 ```
 {
+    "imageFilter": "None",
+    "imageOrder": "List",
     "imageData": [
         {
             "imageLink": "dcim83214123.jpg",
