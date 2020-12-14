@@ -12,7 +12,15 @@ The following modding capabilities exist right now (for more please request thes
 
 ## Image Data
 
-The `imageLink` attribute identifies the image to override. It is possible to override the following image data attributes: `name`, `description`, `author`, `authorLink`, `ratingCount`, `audio` (path to a .wav file in the same or sub-directory), `speak` (text to be spoken by TTS).
+The `imageLink` attribute identifies the image to override. It is possible to override the following image data attributes: 
+
+* `name`
+* `description`
+* `author`
+* `authorLink`
+* `ratingCount`
+* `audio`: path to a .wav file in the same or sub-directory
+* `speak`: text to be spoken by TTS
 
 Additional Properties:
 * `imageFilter` (enum): None, List (will only show images contained in imageData)
