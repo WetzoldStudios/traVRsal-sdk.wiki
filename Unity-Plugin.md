@@ -44,4 +44,4 @@ The world documentation will automatically be generated in the Prepare step. It 
 A selection of small one-off functions can be found in the `traVRsal/Utilities` menu.
 
 * `Convert to Piece`: will save the currently selected object as a prefab inside the `Pieces` folder
-* `Create or Update Folder Image List`: will create or update a `modding.json` (See also [Modding](Modding) chapter) file with a list of images for the selected folder which can be used for customizing the virtual gallery
+* `Create or Update Folder Image List`: will create or update a `modding.json` (See also [Modding](https://github.com/WetzoldStudios/traVRsal/wiki/Modding) chapter) file with a list of images for the selected folder which can be used for customizing the virtual gallery
