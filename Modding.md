@@ -16,7 +16,7 @@ The `imageLink` attribute identifies the image to override. It is possible to ov
 
 Additional Properties:
 * `imageFilter` (enum): None, List (will only show images contained in imageData)
-* `imageOrder` (enum): Native (Default), List (will sort images like they are listed in imageData, unlisted ones at the end), Random, NameAsc, NameDesc
+* `imageOrder` (enum): Native (Default), List (will sort images like they are listed in imageData, unlisted ones at the end), Random, NameAsc, NameDesc, DateAsc, DateDesc
 
 ```
 {
