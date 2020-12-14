@@ -27,6 +27,7 @@ Not everything concerns pure data but also structure. In order for traVRsal to k
 * NoChallengesHint
 * WorldSettingsRoot
 * InterstitialDialog
+* IntroductionDialog
 * CreateWorldsDialog
 * Pivot
 
