@@ -38,3 +38,10 @@ After a successful packaging, the size of the created archives will be displayed
 ## Documentation
 
 The world documentation will automatically be generated in the Prepare step. It contains an overview of the available zones, objects, materials, sounds etc. and is a great foundation for other to reuse components but also to get a convenient overview of all assets and keys to perform some cleanup before publishing.
+
+# Utilities
+
+A selection of small one-off functions can be found in the `traVRsal/Utilities` menu.
+
+* `Convert to Piece`: will save the currently selected object as a prefab inside the `Pieces` folder
+* `Create or Update Folder Image List`: will create or update a `modding.json` (See also [Modding](Modding) chapter) file with a list of images for the selected folder which can be used for customizing the virtual gallery
