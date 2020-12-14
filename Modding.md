@@ -12,7 +12,7 @@ The following modding capabilities exist right now (for more please request thes
 
 ## Image Data
 
-The `imageLink` attribute identifies the image to override. It is possible to override the following image data attributes: `name`, `description`, `author`, `authorLink`, `ratingCount`.
+The `imageLink` attribute identifies the image to override. It is possible to override the following image data attributes: `name`, `description`, `author`, `authorLink`, `ratingCount`, `audio`, `speak`.
 
 Additional Properties:
 * `imageFilter` (enum): None, List (will only show images contained in imageData)
