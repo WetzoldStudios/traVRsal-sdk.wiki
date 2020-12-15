@@ -115,7 +115,7 @@ Drag the `MyDoor` object from the scene into the `Pieces` folder to create a pre
 
 One thing is still broken compared to the old door and can be seen when deactivating the `Objects` layer in the studio. The wall seems to occupy the same space as the door, except for the bottom-most tile. You might have even wondered earlier why there suddenly was no wall anymore after placing the door. The explanation is a custom attribute. Click on the single wall (third icon) in the `Master` tile set. In the inspector one property will stand out: `SkipOccupied: /Base/Door`. This will cause wall tiles to skip spaces where also the other named object is located, in this case the door, effectively punching a hole. Since we changed the Type of the door, the first suspicion could be we broke the SkipOccupied detection. traVRsal will actually check for both, the new AND the old type though, and effectively one tile is punched through already. 
 
-The reason is different: the engine does not know the height yet of the object and thinks it is only one tile. To change this, let's create an `objectSpecs` section in the world descriptor and set a `height` of `4`. Package and voila, all wall tiles are now correctly omitted.
+The reason is different: the engine does not know the height yet of the object and thinks it is only one tile. To change this, open the door prefab and add an `Extended Attributes` component to it. In there open the `Specs` and set a `height` of `4`. Package and voila, all wall tiles are now correctly omitted.
 
 ## Custom Logic
 
