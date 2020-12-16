@@ -97,7 +97,7 @@ Not everything concerns pure data but also structure. In order for traVRsal to k
 * PlayerNameWithAnonHint
 * PlayerLogin
 * AmmunitionRemaining
-* Score
+* Points
 * TimeElapsed
 * SlowMotionCooldownRemaining
 * SettingPadding
