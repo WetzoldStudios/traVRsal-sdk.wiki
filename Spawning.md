@@ -10,8 +10,8 @@ Each rule contains an `objectKeys` array. In case the list contains multiple obj
 
 The amount of objects to be spawned is decided through the `amountType` and `amount` properties. Two types are available:
 
-* Total (default): the system will try to spawn exactly the given amount of objects throughout the zone
-* Probability: for each possible spawning location the dice will be cast if the object should be spawned there
+* `Total` (default): the system will try to spawn exactly the given amount of objects throughout the zone
+* `Probability`: for each possible spawning location the dice will be cast if the object should be spawned there
 
 The `amount` field contains either the total number or the probability between 0-100.
 
@@ -19,8 +19,9 @@ The `amount` field contains either the total number or the probability between 0
 
 Two distribution types exist when using `Total` as the `amountType`:
 
-* Even (default): objects will be evenly spread across all valid zones and inside each zone across each valid floor
-* Random: objects will be spread randomly throughout the zones
+* `Even` (default): objects will be evenly spread across all valid zones and inside each zone across each valid floor
+* `Random`: objects will be spread randomly throughout the zones
+* `Object`: objects will be placed at the same location as other specified objects (e.g. to easily create a frame around a transition)
 
 # Placement Types
 
