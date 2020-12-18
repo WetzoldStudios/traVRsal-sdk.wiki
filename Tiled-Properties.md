@@ -8,11 +8,11 @@
 * `LightIntensity` (float): value between 0 and 1
 * `LightColor` (string): HTML color code
 * `Music` (string): music file to play when entering the zone
-* `MusicVolume` (float): adjustment to background music volume (relative to user settings), base value being 100
+* `MusicVolume` (float): adjustment to background music volume (relative to user settings), base value being 1
 * `NoAgents` (bool): flag if agents are prohibited from entering the zone
 * `NoSpawning` (bool): prohibit executing any spawn rules in this zone
 * `NoSpawning-[key]` (bool): prohibit executing spawn rule [key] in this zone
-* `Offset` (string): shift of the whole zone into the specified direction (e.g. "10,3,0" to move it 10 tiles right and 3 up) for redirected walking scenarios
+* `Offset` (string): shift of the whole zone into the specified direction (e.g. "10;3;0" to move it 10 tiles right and 3 up) for redirected walking scenarios
 * `OffsetRaw` (string): like `Offset` but in meters instead of tiles
 * `RandomAmbience` (string): a comma-separated list of ambience tracks which will be randomly picked (continuously, shuffling) when entering the zone
 * `RandomMusic` (string): a comma-separated list of music files where one will be picked to play when entering the zone
@@ -45,12 +45,12 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `MatchPosition` (string): causes placement at the exact same coordinates as another named object in a specific zone has been placed, e.g. MyZone1-Door
 * `Materials` (string): Materials to be assigned to objects
 * `MaxScale` (float): Limit scaling of an object with the tile size (e.g. 100cm tile size compared to the internal default size of 50cm would be an applied scale of 2)
-* `MoveForward` (int): Move object half a grid forward (or backward if negative)
-* `MoveRight` (int): Move object half a grid to the right (or left if negative)
+* `Move` (string): Move object (x;y;z) in multiples of grid size
 * `NoWidthReplacement` (bool): indicator that `replacement rules` must only select objects of the same size
+* `Offset` (string): Move object (x;y;z) in local space in meters
 * `Orientation` (enum): rotation override to mostly introduce randomness on horizontal objects: Random_Side, East, West, North, South, Same, Opposite
-* `RotateY` (float): Rotation in degrees (be sure to test visibility through transitions as this might not perfectly align to the internal grid anymore and could cause pop-ins)
-* `Scale` (float): Adjustment to scale of the object, base value being 100
+* `Rotate` (string): Rotation (x;y;z) in degrees (be sure to test visibility through transitions as this might not perfectly align to the internal grid anymore and could cause pop-ins)
+* `Scale` (string): Adjustment to scale (x;y;z) of the object, base value being 1 (be sure to test visibility through transitions as this might not perfectly align to the internal grid anymore and could cause pop-ins)
 * `SkipOccupied` (string): object key of the object that should block tile placement of this one
 * `Snap` (bool): indicator if object should be snapped to the nearest wall it faces (will only work on walls very close to current tile)
 * `Socket` (string):
@@ -60,10 +60,8 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `ValidSockets` (string): optional placement restriction, list of possible socket types the object can be put in
 * `Variable` (string): name of variable to associate with the object
 * `Virtual` (bool): indicator if this is just a tile facilitating world construction without any art assets behind
-* `XOffset` (float): direct offset in meters in horizontal direction
 * `Y` (int): vertical tile index (lowest is 0) where object should be placed 
 * `Y` (string): list of vertical tile indices to explicitly place objects multiple times vertically but intentionally leave some spots out
-* `ZOffset` (float): direct offset in meters in forward direction
 
 # Maze
 
@@ -87,6 +85,5 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `Music` (string): music file to play when entering the transition
 * `OneWay` (bool): boolean indicating if a transition can only be crossed once and then closes automatically
 * `RandomMusic` (string): a comma-separated list of music files where one will be picked to play when entering the transition
-* `ScaleY` (float): adjustment of transition height, base value being 100
 * `Speak` (string): text to be spoken by TTS
 * `TargetZone` (string): name of a zone to enter when crossing a transition, `[exit]` is a special zone name marking the exit of the world
