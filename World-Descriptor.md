@@ -145,7 +145,7 @@ There are many sections that can be used. Non are mandatory though.
   * `restrictions` (string array): Corner, DeadEnd, Maze, NextToTransition, OuterBorder, FacingOuterBorder; prefixing restrictions with `!` will negate the meaning
   * `damage` (int): override for damage the spawned object can deal
   * `health` (int): override of health of spawned object
-  * `scale` (float): scale adjustment, default 100
+  * `scale` (float): scale adjustment, default 1
   * `y` (int): vertical tile position
   * `yRange` (int array): multiple possible vertical tile positions to be picked from randomly
   * `minDistance` (int): minimal distance in each direction where a spawned object can appear again
