@@ -37,12 +37,24 @@ There are many sections that can be used. Non are mandatory though.
 * `settings` (array): one or more blocks of settings a user can set before starting a level, can be reacted on in `spawnRules`, will be persisted for the user
   * `key` (string): technical key for referencing this setting later
   * `name` (string)
+  * `type` (string): Boolean (default), ImageProvider
   * `description` (string)
   * `defaultValue` (string), default "true"
 * `showHandHud` (bool): indicator if overlay information should be shown on hands or not (e.g. time elapsed, bullets left)
+* `defaultHandHudMain`, `defaultHandHudMain`, `defaultHandHudSecondary` (object): what information to show on both or individual hands
 * `customShaders` (array): list of shader names that should not be replaced with stencil shaders
 
 ```json
+"defaultHandHudMain": {
+    "text": "Points",
+    "subText": "Points"
+},
+"defaultHandHudSecondary": {
+    "text": "TimeElapsed",
+    "hideTextWhenZero": true,
+    "subText": "Seconds",
+    "hideSubTextWhenZero": true
+},
 "settings": [
     {
         "key": "spiderbots",
@@ -119,10 +131,11 @@ There are many sections that can be used. Non are mandatory though.
   * `enableFormula` (string): settings reference to activate or deactivate the spawn-rule
   * `amountType` (enum): Total (default), Probability
   * `amount` (int): default 10
-  * `distributionType` (enum): Even (default), Random
+  * `distributionType` (enum): Even (default), Random, Object
   * `orientation` (enum): West, East, South, North, Top, Bottom, Random_Side, Free_Side, None, Path_Ahead, Path_Back, Same, Opposite
   * `validZones` (string array): optional list of names or indices of zones where spawn rule should apply
   * `validSockets` (string array)
+  * `validObjects` (string array): used distribution type `Object`
   * `flipOrientation` (bool)
   * `atCeiling` (bool): move object to the ceiling
   * `connectToCeiling` (bool)
