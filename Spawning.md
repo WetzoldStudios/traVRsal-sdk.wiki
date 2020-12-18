@@ -65,8 +65,8 @@ Sockets contain a `key` and via the `ValidSockets` property objects can target t
 
 There are a number of automatically created sockets as well:
 
-* ShortestPath: sockets alongside the navigation path at nav-mesh elevation level, snapped to the middle of a grid tile
-* ShortestPathRaw: like `ShortestPath` but not snapped, instead exposing the raw navigation data
+* `ShortestPath`: sockets alongside the navigation path at nav-mesh elevation level, snapped to the middle of a grid tile
+* `ShortestPathRaw`: like `ShortestPath` but not snapped, instead exposing the raw navigation data
 
 # Restrictions
 
