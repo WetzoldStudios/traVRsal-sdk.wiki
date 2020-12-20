@@ -41,7 +41,8 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `DontPropagate-Virtual` (bool): indicator that `Virtual` attribute should not be set again on filler objects during auto-scaling (e.g. when placing a virtual ground tile to act as a hole)
 * `FillHoles` (bool): indicator if also diagonal gaps during auto-scaling should be filled, e.g. for ground and ceiling
 * `Health` (int): override to health an object with assigned `Damageable` should have
-* `Images` (string): either name of image to assign or `[variable]` indicating to use the assigned variable (most used for combos)
+* `Image` (string): name (inside World/Images folder) or URL of image to assign
+* `ImagePool` (string): either name of image to assign or `[variable]` indicating to use the assigned variable (most used for combos)
 * `MatchPosition` (string): causes placement at the exact same coordinates as another named object in a specific zone has been placed, e.g. MyZone1-Door
 * `Materials` (string): Materials to be assigned to objects
 * `MaxScale` (float): Limit scaling of an object with the tile size (e.g. 100cm tile size compared to the internal default size of 50cm would be an applied scale of 2)
