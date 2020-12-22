@@ -114,12 +114,12 @@ There are many sections that can be used. Non are mandatory though.
 
 ## Items
 
-* `initialItemRight`: object key reference to an item that should be in the players main hand at world start
-* `initialItemLeft`: object key reference to an item that should be in the players alternative hand at world start
+* `initialItemMain`: object key reference to an item that should be in the players main hand at world start
+* `initialItemSecondary`: object key reference to an item that should be in the players alternative hand at world start
 
 ```json
-"initialItemLeft": "/Base/Flashlight",
-"initialItemRight": "/TrainingGround/Pistol"
+"initialItemSecondary": "/Base/Flashlight",
+"initialItemMain": "/TrainingGround/Pistol"
 ```
 
 ## Spawning
@@ -188,7 +188,8 @@ There are many sections that can be used. Non are mandatory though.
   * `event` (enum): Loading_Done (default), Variable_On, Variable_Off, Enter_Zone, Enter_Transaction, See_Object, Hear_Object
   * `repetition` (enum): Once (default), Always
   * `key` (string): object/room/variable key
-  * `text` (string): text to speak
+  * `audioEffect` (string): audio file to play from `Effects` folder
+  * `text` (string): text to speak through TTS
   * `proximity` (float): -future-
 
 ```json
@@ -241,7 +242,7 @@ There are many sections that can be used. Non are mandatory though.
 ]
 ```
 
-* `objectSpecs` (array): one or more blocks of object specifications
+* `objectSpecs` (array): one or more blocks of object specifications (CREATED AUTOMATICALLY BY SDK BASED ON EXTENDED ATTRIBUTES COMPONENTS)
   * `objectKey` (string)
   * `pivotType` (enum): Bottom_Front_Left, Bottom_Front_Center, Center, Bottom_Center
   * `position` (vector3)
