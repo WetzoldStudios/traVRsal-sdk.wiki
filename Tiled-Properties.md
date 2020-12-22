@@ -1,6 +1,7 @@
 # Zone (Tilemap)
 
 * `AmbientColor` (string): HTML color code
+* `AudioEffect` (string): audio file to play upon entering zone from `Effects` folder
 * `BackgroundColor` (string): HTML color code
 * `InvisibleGround` (bool): indicator if player should be safe from falling
 * `IsExit` (bool): indicator if this is an outro zone
@@ -76,8 +77,15 @@ Objects will inherit layer properties if they don't override them. This allows t
 
 * `SceneryName` (string): property on `/Base/Scenery` objects to indicate which scenery prefab to load
 
+# Triggers
+
+* `AudioEffect` (string): audio file to play from `Effects` folder
+* `Speak` (string): text to be spoken by TTS
+* `Variable` (string): variable(s) to affect
+
 # Transitions
 
+* `AudioEffect` (string): audio file to play upon entering transition from `Effects` folder
 * `HoleProbability` (float): value between 0-100 how likely inner maze walls for worlds of tile count 5 and greater should be removed again to create bigger sub-zones
 * `InnerMaxY` (int): restricts height of inner maze walls for worlds of tile count 5 and greater
 * `MazeZones` (string): name(s) of zone(s) to use as maze template(s), typically a zone marked `Virtual`, multiple exist already in `/Base`
