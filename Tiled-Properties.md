@@ -43,6 +43,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `FillHoles` (bool): indicator if also diagonal gaps during auto-scaling should be filled, e.g. for ground and ceiling
 * `Health` (int): override to health an object with assigned `Damageable` should have
 * `Image` (string): name (inside World/Images folder) or URL of image to assign
+* `ImageOrder-?` (int): order in which images should be assigned, requires named object identifier (for ?), sockets will inherit this property to spawned objects (e.g. ImageOrder-Front=1, all images with order=0 will be loaded first)
 * `ImagePool` (string): either name of image to assign or `[variable]` indicating to use the assigned variable (most used for combos)
 * `MatchPosition` (string): causes placement at the exact same coordinates as another named object in a specific zone has been placed, e.g. MyZone1-Door
 * `Materials` (string): Materials to be assigned to objects
