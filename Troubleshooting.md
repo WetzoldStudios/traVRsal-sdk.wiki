@@ -21,6 +21,10 @@ Currently Unity does not offer a native utility to detail files inside an Addres
 
 https://github.com/faelenor/asset-bundle-analyzer
 
+# My World Does Not Show a Start Button
+
+This most likely hints to a packaging error with the world. In Unity open `Window/Asset Management/Addressables/Groups` and delete all groups except `Built In Data`. Repackage (which will recreate the groups) and check if the error is gone.
+
 # Multiple Errors After Adding SDK ala "GUID... conflicts with..."
 
 There is a bug in the Unity package manager which can cause corrupted imports. This will lead to a `_World.json` folder being created in the `Library\PackageCache\com.wetzold.travrsal.com\Editor` folder. 
