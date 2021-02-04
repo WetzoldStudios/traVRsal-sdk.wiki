@@ -218,6 +218,7 @@ There are many sections that can be used. Non are mandatory though.
 * `replacements` (array): one or more blocks of replacement rules
   * `type` (enum): Object (default), Material, Property
   * `key` (string): object reference or placeholder variable
+  * `keys` (string array): optional array of keys if replacement should apply to multiple origin objects (same as repeating the replacement rule with different `key`s)
   * `objectKey` (string)
   * `materials` (string)
   * `validZones` (string array): optional list of names or indices of zones where replacement rule should apply
