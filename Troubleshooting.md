@@ -21,6 +21,12 @@ Currently Unity does not offer a native utility to detail files inside an Addres
 
 https://github.com/faelenor/asset-bundle-analyzer
 
+Example Call: 
+
+`python analyzer.py "C:\Program Files\Unity\Hub\Editor\2020.1.17f1\Editor\Data\Tools" "C:\Unity\SpacePirate\ServerData\Worlds\SpacePirate\Android"`
+
+Inside DB Browser, start most likely with the `texture_view` table and sort by size descending.
+
 # My World Does Not Show a Start Button
 
 This most likely hints to a packaging error with the world. In Unity open `Window/Asset Management/Addressables/Groups` and delete all groups except `Built In Data`. Repackage (which will recreate the groups) and check if the error is gone.
