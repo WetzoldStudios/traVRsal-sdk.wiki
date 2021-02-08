@@ -52,7 +52,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `MoveRandomly` (string): Move object randomly in the range (x;y;z) in multiples of grid size (e.g. (0.2;0.4;0) to add random movement of -0.1 to 0.1 to x, -0.2 to 0.2 to y and 0 to z)
 * `NoWidthReplacement` (bool): indicator that `replacement rules` must only select objects of the same size
 * `Offset` (string): Move object (x;y;z) in local space in meters
-* `Orientation` (enum): rotation override to mostly introduce randomness on horizontal objects: Random_Side, East, West, North, South, Same, Opposite
+* `Orientation` (enum): rotation override to mostly introduce randomness on horizontal objects or place buttons and similar upside-down: Random_Side, East, West, North, South, Top, Bottom, Same, Opposite
 * `Rotate` (string): Rotation (x;y;z) in degrees (be sure to test visibility through transitions as this might not perfectly align to the internal grid anymore and could cause pop-ins)
 * `Scale` (string): Adjustment to scale (x;y;z) of the object, base value being 1 (be sure to test visibility through transitions as this might not perfectly align to the internal grid anymore and could cause pop-ins)
 * `SkipOccupied` (string): object key of the object that should block tile placement of this one
