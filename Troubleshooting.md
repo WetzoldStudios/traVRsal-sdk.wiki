@@ -25,7 +25,7 @@ Example Call:
 
 `python analyzer.py "C:\Program Files\Unity\Hub\Editor\2020.1.17f1\Editor\Data\Tools" "C:\Unity\SpacePirate\ServerData\Worlds\SpacePirate\Android"`
 
-Inside DB Browser, start most likely with the `texture_view` table and sort by size descending.
+Inside DB Browser, start most likely with the `texture_view` table and sort by size descending. This will most likely highlight textures that are too big, either because they are in `4K` or using `High Quality` compression which could be switched to `2K` and `Normal Compression` in many cases.
 
 # My World Does Not Show a Start Button
 
