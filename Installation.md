@@ -10,7 +10,6 @@ It's typically best to start with downloading Tiled, Unity and the traVRsal stud
   * If you have not installed Unity Hub already do so from the [download page](https://unity3d.com/get-unity/download)
   * Inside Unity Hub install the latest `Unity 2020.1` version
   * Add the Android and the IL2CPP Windows modules
-  * Add the Linux (IL2CPP and Mono) modules
   * Create a new empty project from template `Universal Render Pipeline` to contain your worlds and save it
 * Tilemap Editor
   * Install `Tiled` from [itch.io](https://thorbjorn.itch.io/tiled) (free, version 1.4.1 at time of writing, newer versions typically work just fine)
@@ -38,6 +37,8 @@ Since final packaging will build for both Android and PC and perform build targe
 * In the Unity Cache Server preferences enter the IP and port, e.g. 192.168.178.17:10443 and check that the connection works
 
 Some additional packages can enhance the development experience while creating worlds. Check the [Unity Components](Unity-Components) page for a full list.
+
+If you are on Linux or want to build for Linux because you have a co-owner who wants to test on Linux, install also the Linux (IL2CPP and Mono) modules through the Unity hub.
 
 # Updates
 
