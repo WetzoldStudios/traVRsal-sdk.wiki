@@ -16,6 +16,7 @@ A variety of high-level logic components are already included:
 * `EnemyBehavior`
 * `ImageAssignment`
 * `ItemTooltip`
+* `Mover`
 * `MovingPlatform`
 * `OnlyFacingPlayer`
 * `OpenBrowser`
