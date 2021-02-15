@@ -9,6 +9,7 @@ There are many sections that can be used. Non are mandatory though.
 ## Meta Data
 
 * `name` (string): if missing, world key will be used
+* `version` (string): automatically created field (starting with 0.0.1), third digit will be increased automatically with each packaging. Version can be set manually to create new baseline for automatic increase.
 * `category` (string): default "Experience"
 * `shortDescription` (string)
 * `longDescription` (string): if missing, `shortDescription` will be used
