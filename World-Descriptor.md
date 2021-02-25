@@ -142,6 +142,8 @@ There are many sections that can be used. Non are mandatory though.
   * `validObjects` (string array): used distribution type `Object`
   * `flipOrientation` (bool)
   * `atCeiling` (bool): move object to the ceiling
+  * `moveRandomly` (string)
+  * `rotateRandomly` (string)
   * `connectToCeiling` (bool)
   * `stretchToCeiling` (bool)
   * `dontCountAsTarget` (bool)
