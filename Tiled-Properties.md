@@ -99,3 +99,4 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `RandomMusic` (string): a comma-separated list of music files where one will be picked to play when entering the transition
 * `Speak` (string): text to be spoken by TTS
 * `TargetZone` (string): name of a zone to enter when crossing a transition, `[exit]` is a special zone name marking the exit of the world
+* `Variable` (string): name of variable that determines if portal should be accessible or not
