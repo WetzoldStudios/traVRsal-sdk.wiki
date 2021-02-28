@@ -25,6 +25,7 @@ A variety of high-level logic components are already included:
 * `Pulser`
 * `ReturnToPosition`
 * `Rotator`
+* `Scaler'
 * `StateChanger`
 * `TimeManipulator`
 * `TransformAligner`
