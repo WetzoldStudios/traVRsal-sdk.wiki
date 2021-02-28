@@ -43,6 +43,10 @@ Some variables are already pre-defined. These are:
 
 * `lights` (bool): state of main light
 
+## Naming
+
+* Including [zone] in the variable name will substitute [zone] with the index of the zone the variable is used in. This allows to create system that are confined to a single zone and can easily be repeated in other zones.
+
 ## Combination Variables
 
 Imagine an Escape Room setting where the player has to activate something in a specific order. This can easily be implemented with a special type of variable. Whenever you prefix a variable name with `combo-`, combo behavior will be activated and the variable will only be true if all parts of the combo are also true. In addition, a target sequence can be supplied or randomly generated (which has the advantage that the sequence is different with every play through) so that also the order matters.
