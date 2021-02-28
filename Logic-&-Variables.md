@@ -20,6 +20,7 @@ A variety of high-level logic components are already included:
 * `MovingPlatform`
 * `OnlyFacingPlayer`
 * `OpenBrowser`
+* `PeriodicAnimator`
 * `PlayerDetector`
 * `ProjectileShooter`
 * `Pulser`
@@ -30,6 +31,7 @@ A variety of high-level logic components are already included:
 * `TimeManipulator`
 * `TransformAligner`
 * `TriggerReactor`
+* `VariableAction`
 * `VariableListener`
 * `WorldStateReactor`
 * `ZoneRestriction`
