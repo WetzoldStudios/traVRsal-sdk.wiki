@@ -79,6 +79,7 @@ There are many sections that can be used. Non are mandatory though.
       * `key` (string): name of the zone or the segment, depending on type
       * `min` (int): default 1
       * `max` (int): -1 (default) means no limit
+* `disableJourneys` (bool): indicator if defined journeys should be ignored (e.g. while still preparing and testing journeys on a live world that doesn't use journeys yet)
 
 ## World Targets
 
@@ -118,12 +119,14 @@ There are many sections that can be used. Non are mandatory though.
 
 ## Items
 
-* `initialItemMain`: object key reference to an item that should be in the players main hand at world start
-* `initialItemSecondary`: object key reference to an item that should be in the players alternative hand at world start
+* `initialItemMain` (string): object key reference to an item that should be in the players main hand at world start
+* `initialItemSecondary` (string): object key reference to an item that should be in the players alternative hand at world start
+* `headItems` (array): object key references to an item that should be in the players main hand at world start
 
 ```json
 "initialItemSecondary": "/Base/Flashlight",
-"initialItemMain": "/TrainingGround/Pistol"
+"initialItemMain": "/TrainingGround/Pistol",
+"headItems": ["/Base/HeadLight"],
 ```
 
 ## Spawning
