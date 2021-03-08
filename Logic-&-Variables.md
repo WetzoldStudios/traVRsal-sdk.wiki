@@ -6,7 +6,6 @@ Logic is what makes the experience tick, unique and interesting.
 
 A variety of high-level logic components are already included:
 
-* `AnimationTrigger`
 * `AnimatorTrigger`
 * `AudioPlayer`
 * `BulletHellManager`
