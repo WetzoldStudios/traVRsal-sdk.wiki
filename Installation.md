@@ -24,6 +24,7 @@ It's typically best to start with downloading Tiled, Unity and the traVRsal stud
   * Switch back to your Unity project
   * A new menu entry `traVRsal` should be visible
   * If you have installed Tiled into a non-default location: Go to `Edit/Project Settings...`, then to `traVRsal SDK`, enter the path to where you installed Tiled to and close the dialog again
+  * Go to `Edit/Project Settings/Player/Other Settings` and set `Active Input Handling` to `Both`
 * Final Steps
   * Go back to the `traVRsal studio` and press the `Reload button`
   * You are all set and can proceed directly to `Load World`
