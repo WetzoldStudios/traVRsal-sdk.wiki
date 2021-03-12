@@ -14,6 +14,7 @@ How-To's
 * [Spawning](Spawning)
 * [Shaders & Materials](Shaders-&-Materials)
 * [Logic & Variables](Logic-&-Variables)
+* [Interactions](Interactions)
 * [Targets, Enemies & AI](Targets,-Enemies-&-AI)
 * [Weapons](Weapons)
 * [Data Binding](Data-Binding)
