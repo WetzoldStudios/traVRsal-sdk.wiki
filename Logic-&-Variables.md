@@ -19,6 +19,7 @@ A variety of high-level logic components are already included:
 * `MovingPlatform`
 * `OnlyFacingPlayer`
 * `OpenBrowser`
+* `PeriodicAction`
 * `PeriodicAnimator`
 * `PlayerDetector`
 * `ProjectileShooter`
