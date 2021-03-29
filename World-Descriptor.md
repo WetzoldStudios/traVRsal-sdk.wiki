@@ -83,12 +83,15 @@ There are many sections that can be used. Non are mandatory though.
 
 ## World Targets
 
-* `kpis` (string): performance indicators to be shown on Game Over overview screen
+* `measures` (array): measures (default Time & Distance) to be shown on Game Over overview screen (possible: Time, Distance, Deaths, Points, Targets, Accuracy)
 * `enableChallenges` (bool): indicator if players should be able to post and play challenges by other players (default true)
 * `deathSound` (string): sound to play at death
 
 ```json
-"kpis": "0,1,2,4",
+"measures": [
+    "Time",
+    "Distance"
+],
 ```
 
 ## Variables
