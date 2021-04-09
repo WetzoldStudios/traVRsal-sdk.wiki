@@ -8,6 +8,7 @@ While C# scripts are not possible, many components can be used freely to add beh
   * Unity NavMesh Components
   * TextMesh Pro
   * ProBuilder
+  * XR Toolkit
 * [Flow Canvas](https://assetstore.unity.com/packages/tools/visual-scripting/flowcanvas-33903): creating logic with Flow Canvas will allow you to use many additional nodes and arbitrary C# functionality not available in the simplified XNode version
 * Living Particles
 * Michsky Dark UI, Modern UI, Shift UI
