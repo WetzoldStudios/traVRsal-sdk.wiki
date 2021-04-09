@@ -2,7 +2,7 @@
 
 While C# scripts are not possible, many components can be used freely to add behavior. The engine also includes a vast number of additional assets already that can be optionally tapped into in addition. This requires owning these optional assets by the level creator.
 
-# Available Components
+# Supported Components
 
 * Default Unity 2020.1: no restrictions
   * Unity NavMesh Components
