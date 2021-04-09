@@ -17,6 +17,7 @@
 * `OffsetRaw` (string): like `Offset` but in meters instead of tiles
 * `RandomAmbience` (string): a comma-separated list of ambience tracks which will be randomly picked (continuously, shuffling) when entering the zone
 * `RandomMusic` (string): a comma-separated list of music files where one will be picked to play when entering the zone
+* `ReactivateTransitions` (bool): set all previously deactivated one-way transitions that are flagged as `reactivatable` to active again
 * `Speak` (string): text to be spoken by TTS
 * `Skybox` (string): material to be used, there are many reusable skyboxes available, see the [list here](https://wetzoldstudios.github.io/traVRsal-worlds/Skybox/)
 * `Virtual` (bool): indicator if this is just a template zone facilitating world construction that will not appear as a playable zone (e.g. labyrinth blueprints)
@@ -97,6 +98,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `Music` (string): music file to play when entering the transition
 * `OneWay` (bool): boolean indicating if a transition can only be crossed once and then closes automatically
 * `RandomMusic` (string): a comma-separated list of music files where one will be picked to play when entering the transition
+* `Reactivatable` (bool): indicator of transition can be reactivated by entering a specific zone that has `ReactivateTransitions` set
 * `Speak` (string): text to be spoken by TTS
 * `TargetZone` (string): name of a zone to enter when crossing a transition, `[exit]` is a special zone name marking the exit of the world
 * `Variable` (string): name of variable that determines if portal should be accessible or not
