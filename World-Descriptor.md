@@ -143,7 +143,7 @@ There are many sections that can be used. Non are mandatory though.
   * `enableFormula` (string): settings reference to activate or deactivate the spawn-rule
   * `amountType` (enum): Total (default), Probability
   * `amount` (int): default 10
-  * `distributionType` (enum): Even (default), Random, Object
+  * `distributionType` (enum): Even (default), TowardsEnd (less objects initially, more later), Random, Object (on top of other objects)
   * `orientation` (enum): West, East, South, North, Top, Bottom, Random_Side, Free_Side, None, Path_Ahead, Path_Back, Same, Opposite
   * `validZones` (string array): optional list of names or indices of zones where spawn rule should apply
   * `validSockets` (string array)
