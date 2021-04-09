@@ -1,6 +1,6 @@
 # Introduction 
 
-Logic is what makes the experience tick, unique and interesting.
+Logic is what makes the experience tick, unique and interesting. Everything that is default in Unity and a [couple of extra components](Unity-Components) can be used freely. Additional logic components are provided by the SDK.
 
 # Ready-Made Logic Scripts
 
