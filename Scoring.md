@@ -17,10 +17,19 @@ Any data available through [data binding](Data-Binding) can be shown on the HUD.
 
 The most interesting HUDs are:
 
-* AllTargets
-* RemainingTargets
-* FirstRemainingTarget
-* Points
-* AmmunitionRemaining
+* `AllTargets`: shows a list of all available targets in the world
+* `RemainingTargets`: like AllTargets except that targets that are fully collected are removed
+* `FirstRemainingTarget`: only shows the first remaining target
+* `Points`: collected points
+* `AmmunitionRemaining`: amunition as reported by a gun
 
 Example for adding a custom HUD:
+
+```json
+"customHandHuds": [
+    {
+        "text": "RemainingTargets",
+        "subText": "Detected Scrap"
+    }
+]
+```
