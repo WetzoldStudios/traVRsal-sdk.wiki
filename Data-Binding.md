@@ -13,23 +13,32 @@ Not everything concerns pure data but also structure. In order for traVRsal to k
 * PlayerDialog
 * InfoDialog
 * InfoDialogText
+* InfoDialogMainAction
+* InfoDialogAlternativeAction
 * WorldDetailsDialog
 * WorldDetailsDialogPosition
 * WorldsListRoot
+* FeaturedWorldsRoot
 * FeaturedWorldsListRoot
 * WorldPlacement
 * WorldBrowserDialog
 * WorldBrowserDialogPosition
 * ChallengesDialog
 * ChallengesListRoot
-* HighscoreListRoot
+* GlobalLeaderListRoot
+* WorldOverallLeaderListRoot
+* WorldSpeedLeaderListRoot
+* WorldAccuracyLeaderListRoot
 * NoWorldSettingsHint
 * NoChallengesHint
 * WorldSettingsRoot
 * InterstitialDialog
 * IntroductionDialog
 * CreateWorldsDialog
+* FailedEntitlementCheckDialog
+* MainMenuRoot
 * Pivot
+* Object
 
 # Global Bindings
 
@@ -42,11 +51,16 @@ Not everything concerns pure data but also structure. In order for traVRsal to k
 * DoOpenPlayerDialog
 * DoClosePlayerDialog
 * DoCloseInfoDialog
+* DoAlternativeInfoDialogAction
 * DoOpenChallengesDialog
 * DoCloseChallengesDialog
 * DoOpenCreateWorldsDialog
 * DoCloseCreateWorldsDialog
 * DoCloseWorldBrowserDialog
+* DoOpenMultiplayerDialog
+* DoCloseMultiplayerDialog
+* DoCreateRandomRoom
+* DoQuit
 * DoPause
 * DoUnpause
 * DoReturnToMain
@@ -55,17 +69,22 @@ Not everything concerns pure data but also structure. In order for traVRsal to k
 * DoStartWorld
 * DoStartWorldDownload
 * DoStartRandomChallenge
+* DoReplayWorld
 * DoSetDebugMode
 * DoSetMetricSystem
+* DoSetHaptics
 * DoLogout
 * DoClearCache
 * DoResetSettings
+* DoResetHints
 * DoChallengeFilterMine
 * DoChallengeFilterOthers
 * DoChallengeFilterPlayspace
 * DoChallengeFilterNotBeaten
 * DoChallengeFilterBeaten
 * DoChallengeFilterBest
+* DoOpenSDKWebsite
+* DoLeaveParty
 
 ## Prompting a Keyboard
 
@@ -96,8 +115,19 @@ Not everything concerns pure data but also structure. In order for traVRsal to k
 * PlayerName
 * PlayerNameWithAnonHint
 * PlayerLogin
+* PlayerImage
+* MPPlayerCount
+* MPPlayerNames
+* MPPlayerNamesWithDetails
+* MPRoomName
+* MPHostName
+* MPWorldName
+* MPMaxPlayArea 
 * AmmunitionRemaining
 * Points
+* AllTargets
+* RemainingTargets
+* FirstRemainingTarget
 * TimeElapsed
 * SlowMotionCooldownRemaining
 * SettingPadding
@@ -109,6 +139,7 @@ Not everything concerns pure data but also structure. In order for traVRsal to k
 * StatDistanceWalkedNoUnit
 * StatPlayerDamage
 * StatPoints
+* StatRuns
 * StatShotsFired
 * StatShotsHit
 * StatTargets
@@ -151,12 +182,18 @@ Not everything concerns pure data but also structure. In order for traVRsal to k
 * ShowIfChallengeWon
 * ShowIfBeta
 * ShowIfOffline
+* ShowIfMPPossible
+* ShowIfMPHost
+* ShowIfInMPSession
 * ShowPlayerLogin
 * ShowPlayerLoggedIn
+* ShowCustomPlayerImage
+* ShowIfPlatformPlayer
 * ShowWorldDownload
 * ShowWorldStart
 * ShowWorldChallenges
 * ShowWorldStatistics
+* ShowWorldLeaderboards
 
 # Source Bindings
 
@@ -165,10 +202,15 @@ Some elements provide additional data that can be retrieved, e.g. image meta dat
 ## Image Assignments
 
 * ImageOrigin
+* ImageOriginLogo
 * ImageName
 * ImageDescription
+* ImageDescriptionOrName
 * ImageDate
 * ImageAuthor
 * ImageAuthorLink
 * ImageLink
+* ImageAudio
+* ImageSpeech
+* ImageSpeechOrDescription
 * ImageRatingsCount
