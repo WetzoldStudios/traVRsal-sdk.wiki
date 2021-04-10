@@ -63,9 +63,10 @@ To see the current FPS and other statistics the [Oculus Metrics Tool](https://de
 Please contact Robert via Discord to discuss the procedure to release a new world. We will go through the new world together, check any potential issues and then decide how to proceed. In general keep the following aspects in mind (and imagine you would be a player yourself, what would you expect): 
 
 * Meta data (name, description, cover...)
-* World & Asset keys
-* Download size
-* Game breaking bugs
-* Overall quality
-* Scalability to different play sizes
-* Settings & Achievements
+* World version (does not start with a 0 anymore)
+* World & Asset keys (should be named nicely for easier reuse)
+* Download size (should be below 100Mb, must be below 200Mb)
+* Game breaking bugs (players should not get stuck)
+* Overall quality (no clipping, no overdraw, performance acceptable, nice visuals, good audio)
+* Scalability to different play sizes (test with various play-areas or set a fixed tile count)
+* Settings & Achievements (define hand huds & measures)
