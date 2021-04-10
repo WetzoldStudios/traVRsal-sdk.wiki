@@ -1,15 +1,32 @@
 # Introduction
 
-There are multiple measures that can be activated for a world:
-
-* Time (always active)
-* Targets (always active, if there are items marked as targets)
-* Accuracy (when shooting is involved)
-* Points (if enemies or collectibles reward points)
-
-Depending on which measures are active, one or multiple leader-boards are generated (Best Overall, Best Shooter, Fastest). All leader-boards factor in a combination of time and targets to reward players who complete the objectives.
+There are multiple measures that can be activated for a world. Depending on which measures are active, one or multiple leader-boards are generated (Best Overall, Best Shooter, Fastest). All leader-boards factor in a combination of time and targets to reward players who complete the objectives.
 
 While playing, data can be shown on the HUD (hand-up display). The `World.json` specifies which HUDs are available.
+
+# Measures
+
+Specifying supported measures influences what leader-boards are shown and what data the game-over screen will present. Available measures are:
+
+* Time (how long the player took to complete the critical path of the world)
+* Distance (how far a player walked)
+* Targets (if there are items marked as targets)
+* Accuracy (when shooting is involved)
+* Points (if enemies or collectibles reward points)
+* Deaths (how often the player died)
+
+```json
+"measures": [
+    "Time",
+    "Distance",
+    "Targets",
+    "Deaths"
+]
+```
+
+## Challenges
+
+When posting a challenge, others can try to beat the achieved measures for that run and have to equal and better in at least one of them. Challenges can be disabled for a world by setting `enableChallenges` to `false` in the `World.json`.
 
 # Configuring HUDs
 
