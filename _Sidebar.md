@@ -17,6 +17,7 @@ How-To's
 * [Interactions](Interactions)
 * [Targets, Enemies & AI](Targets,-Enemies-&-AI)
 * [Weapons](Weapons)
+* [Scoring](Scoring)
 * [Data Binding](Data-Binding)
 
 Reference
