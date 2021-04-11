@@ -6,7 +6,7 @@ To make a world discoverable, metadata needs to be added in the `World.json` fil
 
 * `name`: short concise name for the world, should not be longer than 20 characters
 * `shortDescription`: description shown on top of the cover image under the name, should not be longer than 45 characters.
-* `coverImage`: name of an image file inside the `Images` folder (e.g. Cover.png), 600 by 920 pixels or compatible aspect ratio.
+* `coverImage`: name of an image file inside the `Images` folder (e.g. Cover.png), 600 by 920 pixels or compatible aspect ratio, no text as that would cause unreadable overlays
  
 ## Optional
 
