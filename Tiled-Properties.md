@@ -74,8 +74,8 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `HoleProbability` (float): value between 0-100 how likely inner maze walls for worlds of tile count 5 and greater should be removed again to create bigger sub-zones
 * `GenerateMaze` (bool): indicator that a maze should be generated, needs to be accompanied by other maze properties
 * `InnerMaxY` (int): restricts height of inner maze walls for worlds of tile count 5 and greater
-* `MazeType` (string): Maze - generates a labyrinth with walls, Path - generates a single path out of tiles specified as ObjectKeys
-* `ObjectKey` (string): key of object to be used for path mazes as ground tile
+* `MazeType` (string): Maze - generates a labyrinth with walls, Path - generates a single path out of tiles specified as object keys
+* `ObjectKeys` (string): keys of object to be used for path mazes as ground tile. In case the list contains multiple objects, a random one is picked for each path segment.
 
 # Scenery
 
