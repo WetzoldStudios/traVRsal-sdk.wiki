@@ -34,6 +34,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `Anchor` (string): position inside tile grid, e.g. "0,1" for first column, second row from the bottom, `border` is a special indicator for tiles at the edge of the play area to remain there (e.g. "1, border" for a tile on the upper side that should remain there also after scaling, automatically set if no anchor is defined)
 * `AtCeiling` (bool): indicator that object should be moved to the ceiling
 * `AutoFill` (bool): indicator if when auto-scaling, objects of the same type should be placed in eventual gaps in X and Z direction
+* `AutoFillIgnoreDirection` (bool): ignores the direction of tiles when auto-filling which is useful if tiles were rotated randomly
 * `AutoWidth` (bool): adjust scale of object depending on zone scale compared to original design scale
 * `CheckOccupiedNeighbor` (bool): indicator if not only same but also neighboring tile should be checked for `SkipOccupied` match, since e.g. front and back walls or doors can be on neighboring tiles
 * `ConnectToCeiling` (bool): indicator if tiles should be repeated vertically until ceiling
