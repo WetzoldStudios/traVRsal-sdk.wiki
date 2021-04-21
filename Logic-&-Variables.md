@@ -89,3 +89,7 @@ This will cause the main light to be off initially, the flashlight to be on and 
 # Custom Logic
 
 A powerful node-based logic system can be used to create complex logic.
+
+# Restrictions
+
+* You cannot manage the visibility of a game object that contains a renderer. The system will override it again as a by-product of performance optimization. In order to make an object permanently invisible add an empty game object into the hierarchy above and set this one inactive.
