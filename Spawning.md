@@ -79,6 +79,7 @@ Via restrictions the placement of objects can be refined and constrained.
 ## Semantic Layer
 
 * Maze
+* Corridor
 * Corner
 * DeadEnd
 * NextToTransition
