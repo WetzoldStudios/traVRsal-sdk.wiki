@@ -157,7 +157,7 @@ There are many sections that can be used. Non are mandatory though.
   * `stretchToCeiling` (bool)
   * `dontCountAsTarget` (bool)
   * `dontCountAsObstacle` (bool)
-  * `restrictions` (string array): Corner, DeadEnd, Maze, NextToTransition, OuterBorder, FacingOuterBorder; prefixing restrictions with `!` will negate the meaning
+  * `restrictions` (string array): Corner, Hallway, DeadEnd, Maze, NextToTransition, OuterBorder, FacingOuterBorder; prefixing restrictions with `!` will negate the meaning
   * `damage` (int): override for damage the spawned object can deal
   * `health` (int): override of health of spawned object
   * `scale` (float): scale adjustment, default 1
