@@ -146,6 +146,8 @@ There are many sections that can be used. Non are mandatory though.
   * `amount` (int): default 10
   * `distributionType` (enum): Even (default), TowardsEnd (less objects initially, more later), Random, Object (on top of other objects)
   * `orientation` (enum): West, East, South, North, Top, Bottom, Random_Side, Free_Side, None, Path_Ahead, Path_Back, Same, Opposite
+  * `progressionStart` (float): optional percentage when spawning should start depending on progress of player through the different zones (e.g. 0.2 to start only after 20% of the zones are walked through)
+  * `progressionEnd` (float): optional percentage when spawning should end depending on progress of player through the different zones
   * `validZones` (string array): optional list of names or indices of zones where spawn rule should apply
   * `validSockets` (string array)
   * `validObjects` (string array): used distribution type `Object`
