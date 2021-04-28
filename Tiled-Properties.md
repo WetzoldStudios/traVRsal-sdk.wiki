@@ -2,6 +2,7 @@
 
 * `AmbientColor` (string): HTML color code
 * `AudioEffect` (string): audio file to play upon entering zone from `Effects` folder
+* `AvailableTime` (int): time in seconds to complete a zone (no effect at 0 right now, but timer can be used in data binding)
 * `BackgroundColor` (string): HTML color code
 * `InvisibleGround` (bool): indicator if player should be safe from falling
 * `IsExit` (bool): indicator if this is an outro zone
