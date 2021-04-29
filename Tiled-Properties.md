@@ -41,6 +41,8 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `ConnectToCeiling` (bool): indicator if tiles should be repeated vertically until ceiling
 * `Damage` (int): override to damage an object with assigned `DamageInflictor` should cause
 * `Deadly` (bool): indicator if player touching the object should cause instant death
+* `Damage` (int): override to damage an object with assigned `DamageInflictor` should cause
+* `DataBinding` (enum): reference to a [data binding](Data-Binding) to be set for the object
 * `DontCountAsTarget` (bool): override to not count towards targets hit for an object with assigned `Damageable`
 * `DontPropagate-Virtual` (bool): indicator that `Virtual` attribute should not be set again on filler objects during auto-scaling (e.g. when placing a virtual ground tile to act as a hole)
 * `FillHoles` (bool): indicator if also diagonal gaps during auto-scaling should be filled, e.g. for ground and ceiling
