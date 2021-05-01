@@ -123,11 +123,12 @@ There are many sections that can be used. Non are mandatory though.
 
 ## Items
 
+* `inventoryItems` (string array): object key references to items that should be in the permanent inventory of the player at world start. Initial items (main & secondary) are automatically added to the inventory.
 * `initialItemMain` (string): object key reference to an item that should be in the players main hand at world start
 * `initialItemSecondary` (string): object key reference to an item that should be in the players alternative hand at world start
 * `handBackItemMain` (string): object key reference to an item that should be put onto the backside of the players main hand at world start
 * `handBackItemSecondary` (string): object key reference to an item that should be put onto the backside of the players alternative hand at world start
-* `headItems` (array): object key references to an item that should be in the players main hand at world start
+* `headItems` (string array): object key references to items that should be mounted on the head of the player at world start
 
 ```json
 "initialItemSecondary": "/Base/Flashlight",
