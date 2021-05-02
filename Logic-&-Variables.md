@@ -53,7 +53,7 @@ Some variables are already pre-defined. These are:
 
 ## Combination Variables
 
-## Same-Same
+### Same-Same
 
 When stating multiple variables in Tiled for the `Variable` property (e.g. "mydoor,newlight"), all of them will be changed at once.
 
