@@ -38,7 +38,7 @@ A variety of high-level logic components are already included:
 
 # Variables
 
-Variables represent state. They put a level of abstraction into the world to make it easier to manage. Take a door. Instead of checking if a specific game object has rotated 80 degrees to validate it is open, we can define a variable `doorOpen` which is either true or false. The door would now only listen to the variable and if it is true, rotate or move or do whatever. The logic designer does not even need to know and the design and logic is nicely separated.
+Variables represent state. They put a level of abstraction into the world to make it easier to manage. Take a door. Instead of checking if a specific game object has rotated 80 degrees to validate it is open, define a variable `doorOpen` which is either true or false. The door would now only listen to the variable and if it is true, rotate or move or do whatever. The logic designer does not even need to know and the design and logic is nicely separated.
 
 ## Global Variables
 
@@ -53,7 +53,17 @@ Some variables are already pre-defined. These are:
 
 ## Combination Variables
 
+## Same-Same
+
+When stating multiple variables in Tiled for the `Variable` property (e.g. "mydoor,newlight"), all of them will be changed at once.
+
+### Combo
+
 Imagine an Escape Room setting where the player has to activate something in a specific order. This can easily be implemented with a special type of variable. Whenever you prefix a variable name with `combo-`, combo behavior will be activated and the variable will only be true if all parts of the combo are also true. In addition, a target sequence can be supplied or randomly generated (which has the advantage that the sequence is different with every play through) so that also the order matters.
+
+### Inverter
+
+tbd
 
 ## Initial Values 
 
