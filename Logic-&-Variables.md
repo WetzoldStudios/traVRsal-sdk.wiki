@@ -81,11 +81,11 @@ Example:
 "initialVariables": [
     {
         "key": "lights",
-        "value": "0"
+        "value": false
     },
     {
         "key": "flashlight",
-        "value": "1"
+        "value": true
     },
     {
         "key": "combo-door",
