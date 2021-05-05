@@ -48,7 +48,7 @@ There are many sections that can be used. Non are mandatory though.
 * `customHandHuds` (array): what information to show on both or individual hands, if targeting default huds only the title will be changed
 * `customShaders` (array): list of shader names that should not be replaced with stencil shaders
 * `outroMusic` (string): name of music file inside `Audio/Music`, if set to empty string "" no music will be played
-* `defaultRandomSkybox` (string array): material to be assigned as the DefaultSkybox, which can in turn be again a comma-separated list of skyboxes to define a specific theme
+* `defaultRandomSkybox` (string array): material to be assigned as the `DefaultSkybox`, which can in turn be again a comma-separated list of skyboxes to define a specific theme
 * `defaultSkybox` (string): material to applied as skybox if none is specified, can be a list of items where one will be picked at random for each zone
 
 ```json
