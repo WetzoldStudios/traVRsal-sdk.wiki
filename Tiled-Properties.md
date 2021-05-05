@@ -20,6 +20,7 @@
 * `RandomMusic` (string): a comma-separated list of music files where one will be picked to play when entering the zone
 * `ReactivateTransitions` (bool): set all previously deactivated one-way transitions that are flagged as `reactivatable` to active again
 * `Speak` (string): text to be spoken by TTS
+* `RandomSkybox` (string): random material to be used from a comma-separated list
 * `Skybox` (string): material to be used, there are many reusable skyboxes available, see the [list here](https://wetzoldstudios.github.io/traVRsal-worlds/Skybox/)
 * `Virtual` (bool): indicator if this is just a template zone facilitating world construction that will not appear as a playable zone (e.g. labyrinth blueprints)
 
