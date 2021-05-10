@@ -1,6 +1,6 @@
 # Introduction
 
-This section assumes you have successfully installed all required components and the `Load World` button in the traVRsal studio is visible. The goal of this exercise is to make you familiar with the basic workflow, files and folders, conventions and to create a first world, utilizing many of the available concepts. It is intended to be read from top to bottom.
+This section assumes you have a basic understanding of the major [concepts](Concepts), have successfully [installed](Installation) all required components and the `Load World` button in the traVRsal studio is visible. The goal of this exercise is to make you familiar with the basic workflow, files and folders, conventions and to create a first world, utilizing many of the available concepts. It is intended to be read from top to bottom.
 
 There is also a [video play-through](https://www.youtube.com/watch?v=Nxhwb2gT_xk) available to make following along easy (some terms have been renamed in the meantime).
 
