@@ -45,7 +45,13 @@ Once uploaded, a world remains publicly hidden until made visible. There are thr
 * `Preview`: World is visible but marked "Lab Preview"
 * `Released`: World is done or in a good playable state (and can of course still be extended)
 
-There are two Channels available to publish to: `Beta & Live`. Each app and editor will be built for a specific channel and the appropriate app needs to be used to access the channel. Publishing to beta channel makes sense if new features only available in the beta should be tested or if an existing world should remain untouched in the live app while testing an update to it. 
+There are three channels available to publish to: 
+
+* `Live`: default channel for publishing, should be used for new unpublished worlds as they are invisible by default
+* `Beta`: to be used for released worlds, to test new features or adapt to new capabilities only available in the beta app
+* `Alpha`: to be used in cases where beta does not contain required features or where short-term restrictions don't allow to use beta (e.g. beta channel in use by a publisher to evaluate traVRsal)
+
+Each app and editor will be built for a specific channel and the appropriate app needs to be used to access the channel. 
 
 # Target Metrics
 
