@@ -40,7 +40,7 @@ There are many sections that can be used. Non are mandatory though.
 * `settings` (array): one or more blocks of settings a user can set before starting a level, can be reacted on in `spawnRules`, will be persisted for the user
   * `key` (string): technical key for referencing this setting later
   * `name` (string)
-  * `type` (string): Boolean (default), ImageProvider
+  * `type` (string): Boolean (default), ImageProvider, Link (key=URL)
   * `description` (string)
   * `defaultValue` (string), default "true"
 * `showHandHud` (bool): indicator if overlay information should be shown on hands or not (e.g. time elapsed, bullets left)
