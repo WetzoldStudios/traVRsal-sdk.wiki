@@ -8,7 +8,7 @@ It's typically best to start with downloading Tiled, Unity and the traVRsal stud
   * It's typically best to restart the PC once to have all paths register correctly
 * Unity
   * If you have not installed Unity Hub already do so from the [download page](https://unity3d.com/get-unity/download)
-  * Inside Unity Hub install the latest `Unity 2020.1` version
+  * Inside Unity Hub install the latest `Unity 2021.1` version
   * Add the Android and the IL2CPP Windows modules
   * Create a new empty project from template `Universal Render Pipeline` to contain your worlds and save it
 * Tilemap Editor
@@ -34,7 +34,7 @@ It's typically best to start with downloading Tiled, Unity and the traVRsal stud
 Since final packaging will build for both Android and PC and perform build target switches, it is strongly recommended to install the [Unity Accelerator](https://docs.unity3d.com/Manual/UnityAccelerator.html), which makes this many times faster after the initial build.
 
 * Download Windows version
-* Choose any hostname and either self-signed or insecure when prompted
+* Choose any host name and either self-signed or insecure when prompted
 * In the Unity Cache Server preferences enter the IP and port, e.g. 192.168.178.17:10443 and check that the connection works
 
 Some additional packages can enhance the development experience while creating worlds. Check the [Unity Components](Unity-Components) page for a full list.
