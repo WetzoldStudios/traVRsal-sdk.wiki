@@ -14,6 +14,7 @@ There are many sections that can be used. Non are mandatory though.
 * `shortDescription` (string)
 * `longDescription` (string): if missing, `shortDescription` will be used
 * `coverImage` (string): if missing, default cover image will be used
+* `chapters` (array): one or more chapters that the world is separated into
 * `credits` (array): one or more blocks of credits for people who contributed to a world
 * `availableTime` (int): seconds a player has to complete the world (default 300), no effect at 0 right now, but timer can be used in data binding
 * `minVersion` (string): minimum version of the app that the world needs to run (e.g. "0.3.123")
@@ -88,6 +89,7 @@ There are many sections that can be used. Non are mandatory though.
 
 * `measures` (array): measures (default Time & Distance) to be shown on Game Over overview screen (possible: Time, Distance, Deaths, Points, Targets, Accuracy)
 * `enableChallenges` (bool): indicator if players should be able to post and play challenges by other players (default true)
+* `autoCheckpoints` (bool): will place checkpoints at the beginning of each zone, resulting in a zone reset upon death (default false)
 * `deathSound` (string): sound to play at death
 
 ```json
