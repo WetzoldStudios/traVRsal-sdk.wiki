@@ -4,6 +4,7 @@
 * `AudioEffect` (string): audio file to play upon entering zone from `Effects` folder
 * `AvailableTime` (int): time in seconds to complete a zone (no effect at 0 right now, but timer can be used in data binding)
 * `BackgroundColor` (string): HTML color code
+* `Chapter` (string): chapter to which the zone belongs
 * `InvisibleGround` (bool): indicator if player should be safe from falling
 * `IsExit` (bool): indicator if this is an outro zone
 * `IsIntro` (bool): indicator if this is an intro zone, will not cause timer to start yet
