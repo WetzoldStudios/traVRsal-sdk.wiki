@@ -4,9 +4,7 @@
 
 The basic building block in the world are objects. These can be walls, buttons, NPCs or any arbitrary visual asset. To facilitate easy object reuse also from existing Unity Assets, special properties can be specified through the Extended Attributes component.
 
-## Object Library 
-
-Some assumptions are made regarding objects and how they are set up. The most important one is about the pivot point for correct placement and rotation. Per default it is in the lower bottom front corner. To make it easier to bring in additional assets, different pivot points can be specified and set in the `Extended Attributes` component added to an object.
+Some assumptions are made regarding objects and how they are set up. The most important one is about the pivot point for correct placement and rotation. Per default it is in the lower bottom front corner. To make it easier to bring in additional assets, different pivot points can be specified and set in the `Extended Attributes` component added to any object.
 
 ## The Grid
 
@@ -45,6 +43,10 @@ To adapt to changing play areas, procedural creation can be very helpful. There 
 
 The order in which zones are walked through if defined by a journey. This can be a fixed order specified by the world author, a fully procedural approach simply handing over all zones to the engine and it will create a unique play-through each time or a combination of both.
 
+## Chapters
+
+Longer worlds can be divided into chapters. These can be selected when starting the world to begin directly at a certain place. They can be freely accessible or require unlocking first.
+
 ## Object Spawning
 
 To simplify world creation but also to react to changing play area sizes, objects can be spawned dynamically in addition to manually placing them into zones. Given a set of rules and boundary conditions, traVRsal will spread objects throughout the world. Companion objects can be defined to automatically be spawned in addition at the same location once the main rule is satisfied.
@@ -57,11 +59,11 @@ Objects that a player can pick up are called items. They can be placed like norm
 
 ## Inventory 
 
-Items taken by the player are put into an inventory. As of now this does not play a role yet as only one item per hand can be taken.
+Items taken by the player are put into an inventory. There are two types of inventory available: permanent vs. ephemeral. Items in the permanent inventory are "hero" items like guns that a player must not accidentally drop as progression is otherwise at risk. These items can be swapped freely on any hand during play. Ephemeral items are things that a player can pick up while wandering through the world, like consumables or keys to doors. These need to be grabbed and held and can also be dropped again.
 
 ## AI & Enemies
 
-There is extensive support for self-moving agents. These will move along the automatically generated nav-mesh and also cross transitions to move between zones. Restrictions can be used to disallow them to enter specific zones. Movement and shooting behaviors can be specified depending on player visibility. State changes can be used to switch to completely different behaviors after a specific player action (e.g. Ghosts in Pac-Man becoming vulnerable for five seconds after collecting a power pill).
+There is extensive support for enemies and self-moving agents. These will move along the automatically generated nav-mesh and also cross transitions to move between zones. Restrictions can be used to disallow them to enter specific zones. Movement and shooting behaviors can be specified depending on player visibility. State changes can be used to switch to completely different behaviors after a specific player action (e.g. drones in Space-Man becoming vulnerable for five seconds after triggering an EMP).
 
 ## Logic
 
@@ -77,7 +79,7 @@ Background music can be defined per zone and will transition smoothly. Sound FXs
 
 ## Worlds
 
-Multiple zones and all the logic and meta data together will form a world. These are the entities that a player will download and interact with in the app. Worlds can be unique individual experiences or be part of a bigger game.
+Multiple zones and all the logic and meta data together will form a world. These are the entities that a player will download and interact with in the app. Worlds can be unique individual experiences or be part of a bigger game. World can also be marked as virtual to signal that they contain only reusable elements, like [skyboxes](https://wetzoldstudios.github.io/traVRsal-worlds/Skybox/).
 
 ## World Settings
 
@@ -87,19 +89,19 @@ Meta data to describe a world ranges from static textual descriptions and cover 
 
 ![](Images/WorldFlow.png)
 
-## Targets & Scores
+## Measures & Scores
 
-One meta data of worlds are KPIs (key performance indicators). These specify, what will be shown to the user after he completes the world. There are accuracy KPIs (e.g. how good somebody shot targets), counters, health KPIs and also points which a player can earn.
+One meta data of worlds are measures. These specify, what will be shown to the user after he completes the world. There are accuracy measures (e.g. how good somebody shot targets), counters, health measures and also points which a player can earn. Depending on which measures are active, different leader-boards are automatically shown.
 
 ## Reuse
 
-In order to simplify world creation, objects from one world can be reused in another world. To do so, cross-references are used by prefixing object keys with the world key, e.g. /MyOtherWorld/FancyWall. The "Base" world is providing the most basic building blocks and labyrinth blueprints to get started quickly. Replacement rules can be used to exchange certain objects or materials from a reused zone with custom ones without having to redesign the complete zone.
+In order to simplify world creation, objects from one world can be reused in another world. To do so, cross-references are used by prefixing object keys with the world key, e.g. `/MyOtherWorld/FancyWall`. The `Base` world is providing the most basic building blocks and labyrinth blueprints to get started quickly. Replacement rules can be used to exchange certain objects or materials from a reused zone with custom ones without having to redesign the complete zone.
 
 Through automatic documentation of worlds it is easy to browse through the assets. Dependency calculation will provide transparency about used assets and warn when making breaking changes that might affect other worlds.
 
 ## Games
 
-Multiple worlds can be assembled into a game. One example for such a game is the initial "Out Or Dead", which will be an Escape Room experience featuring multiple worlds. The traVRsal app is also a game in that sense, only that it displays a bigger set of worlds to the user. Worlds of "Out Or Dead" could also appear there if allowed by the world creator. As of now, this feature is not rolled out yet. All worlds will appear inside the traVRsal app.
+Multiple worlds can be assembled into a game. One example for such a game is the initially released "Out Or Dead", which was planned to be an Escape Room experience featuring multiple worlds. The traVRsal app is also a game in that sense, only that it displays a bigger set of worlds to the user. Worlds of "Out Or Dead" could also appear there if allowed by the world creator. A game could also consist of a single world, making it a dedicated single game experience without the traVRsal hub around it. As of now, this feature is not rolled out yet. All worlds will appear inside the traVRsal app.
 
 ## Entities Summary
 
