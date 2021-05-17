@@ -17,6 +17,10 @@ There are many sections that can be used. Non are mandatory though.
 * `loadAllChapters` (boolean): indicator if all zones should still be loaded even if starting in a later chapter, e.g. to be able to navigate backwards (default false)
 * `defaultChapter` (string): chapter to be set for all zones that don't explicitly define a chapter
 * `chapters` (array): one or more chapters that the world is separated into
+  * `key` (string): chapter identifier
+  * `name` (string): chapter name
+  * `description` (string): chapter description
+  * `unlockRule` (enum): None, EnterZone (default)
 * `credits` (array): one or more blocks of credits for people who contributed to a world
 * `availableTime` (int): seconds a player has to complete the world (default 300), no effect at 0 right now, but timer can be used in data binding
 * `minVersion` (string): minimum version of the app that the world needs to run (e.g. "0.3.123")
