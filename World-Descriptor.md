@@ -14,6 +14,8 @@ There are many sections that can be used. Non are mandatory though.
 * `shortDescription` (string)
 * `longDescription` (string): if missing, `shortDescription` will be used
 * `coverImage` (string): if missing, default cover image will be used
+* `loadAllChapters` (boolean): indicator if all zones should still be loaded even if starting in a later chapter, e.g. to be able to navigate backwards (default false)
+* `defaultChapter` (string): chapter to be set for all zones that don't explicitly define a chapter
 * `chapters` (array): one or more chapters that the world is separated into
 * `credits` (array): one or more blocks of credits for people who contributed to a world
 * `availableTime` (int): seconds a player has to complete the world (default 300), no effect at 0 right now, but timer can be used in data binding
