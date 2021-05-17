@@ -83,6 +83,7 @@ There are many sections that can be used. Non are mandatory though.
 
 * `journeys` (array): one or more blocks of journey references, default is an automatically created journey using all available zones
   * `segments` (array): one or more blocks of segment references
+    * `chapter` (string): chapter key to set for all zones in this segment
     * `length` (int): number of components to be used inside the segment, -1 for automatic depending on the number of included components
     * `components` (array): one or more blocks of segment components
       * `type` (enum): Zone (default), Segment
