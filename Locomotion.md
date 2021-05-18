@@ -40,4 +40,10 @@ Vertical movement is a very effective means of movement and also a good way to p
 
 The more generalized version of elevators are moving platforms, which cannot only move vertically but in any direction. Every non-vertical movement will result in an offset of the world in relation to the play area. traVRsal will correctly keep track of all zone offsets. Zones that are offset from one zone will be assumed to be concurrently visible.
 
-Moving platforms are defined by a start and end point. The prefab representing the platform must have the `Moving Platform` component assigned. The target is a virtual marker in Tiled of type /Base/Location with an optional `LocationId` property (defaulting to the zone name). The `Target Location` in the moving platform component refers to this LocationId (and can also be set as a property in Tiled to easily reuse a single moving platform prefab).
+Moving platforms are defined by a start and end point. The prefab representing the platform must have the `Moving Platform` component assigned. The target is a virtual marker in Tiled of type `/Base/Location` with an optional `LocationId` property (defaulting to the zone name). The `Target Location` in the moving platform component refers to this `LocationId` (and can also be set as a property in Tiled to easily reuse a single moving platform prefab).
+
+## Climbing
+
+It is also possible to use one's hands to grab latches and move that way. Technically this means that the player is moving the world around him, as he will stand still at the same location physically, just like on a moving platform. To initiate climbing the only thing that needs to be done is to place prefabs onto walls that a player should hold on and add a `Climbable` component to each of them.
+
+Climbing inside the same zone requires that the start and end position of the climb should be the same horizontally. Examples are a ladder or a zig-zag course upwards or a full-circle around the zone.
