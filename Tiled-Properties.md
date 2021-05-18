@@ -40,6 +40,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `AutoFillIgnoreDirection` (bool): ignores the direction of tiles when auto-filling which is useful if tiles were rotated randomly
 * `AutoWidth` (bool): adjust scale of object depending on zone scale compared to original design scale
 * `CheckOccupiedNeighbor` (bool): indicator if not only same but also neighboring tile should be checked for `SkipOccupied` match, since e.g. front and back walls or doors can be on neighboring tiles
+* `Climbable` (bool): indicator if object can be grabbed by player to start climbing, will automatically add a collider on the first mesh if non is present
 * `ConnectToCeiling` (bool): indicator if tiles should be repeated vertically until ceiling
 * `Damage` (int): override to damage an object with assigned `DamageInflictor` should cause
 * `Deadly` (bool): indicator if player touching the object should cause instant death
