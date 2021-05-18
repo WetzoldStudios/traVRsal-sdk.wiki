@@ -62,8 +62,9 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `Orientation` (string enum): rotation override to mostly introduce randomness on horizontal objects or place buttons and similar upside-down: Random_Side, East, West, North, South, Top, Bottom, Same, Opposite
 * `RandomType` (string): explicit type override for a tile to use instead of original defined one. In case the list contains multiple entries, a random one is picked.
 * `Rotate` (string): Rotation (x;y;z) in degrees (be sure to test visibility through transitions as this might not perfectly align to the internal grid anymore and could cause pop-ins)
-* `RotateRandomly` (string): Rotate object randomly in the range (x;y;z) in multiples of grid size (e.g. (0;5;0) to add a random rotation of -2.5 to 2.5 around y)
+* `RotateRandomly` (string): Rotate object randomly in the range (x;y;z) in degrees (e.g. (0;5;0) to add a random rotation of -2.5 to 2.5 around y)
 * `Scale` (string): Adjustment to scale (x;y;z) of the object, base value being 1 (be sure to test visibility through transitions as this might not perfectly align to the internal grid anymore and could cause pop-ins)
+* `ScaleRandomly` (string): Scale object randomly in the range (x;y;z) (e.g. (20;0;20) to add a random scale of -10 to 10 to x and z)
 * `SkipOccupied` (string): object key of the object that should block tile placement of this one
 * `Snap` (bool): indicator if object should be snapped to the nearest wall it faces (will only work on walls very close to current tile)
 * `Socket` (string):
