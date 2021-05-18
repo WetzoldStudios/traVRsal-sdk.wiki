@@ -20,8 +20,6 @@ Using this technique, the player moves, while the world remains static, resultin
 
 traVRsal has extensive support for natural walking by utilizing invisible portals. This allows multiple zones to be overlayed onto each other and then switched when the player crosses predefined transition points.
 
-tbd
-
 # Redirected Walking
 
 In order to stimulate vast environments although confined to a small play space, redirected walking is a great choice. Contrary to portal transitions where the player moves through the world, with this method the world moves around the player. The big advantage is that the world can be created much bigger and the player can cross large distances.
