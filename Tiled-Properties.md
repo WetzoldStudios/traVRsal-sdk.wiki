@@ -76,7 +76,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `Variable` (string): name of variable to associate with the object
 * `Virtual` (bool): indicator if this is just a tile facilitating world construction without any art assets behind
 * `Y` (int): vertical tile index (lowest is 0) where object should be placed 
-* `Y` (string): list of vertical tile indices to explicitly place objects multiple times vertically but intentionally leave some spots out
+* `Y` (string): list of vertical tile indices to explicitly place objects multiple times vertically but intentionally leave some spots out, or `*` to spread over all tiles
 
 # Maze
 
