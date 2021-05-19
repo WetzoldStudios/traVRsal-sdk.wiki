@@ -1,6 +1,6 @@
 # Log Files
 
-Location: C:\Users\YOURUSER\AppData\LocalLow\Wetzold Studios\traVRsal\Player.log
+Location: `C:\Users\YOURUSER\AppData\LocalLow\Wetzold Studios\traVRsal\Player.log`
 
 # Reset Settings
 
