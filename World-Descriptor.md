@@ -14,6 +14,13 @@ There are many sections that can be used. Non are mandatory though.
 * `shortDescription` (string)
 * `longDescription` (string): if missing, `shortDescription` will be used
 * `coverImage` (string): if missing, default cover image will be used
+* `unlockMethod` (enum): None (default), ButtonCombination
+* `unlockCombination` (string): buttons to press for unlocking (e.g. "x,x,leftgrip,righttrigger")
+* `lockedName` (string): world name to use if locked
+* `lockedShortDescription` (string): short description to use if locked
+* `lockedLongDescription` (string): text to show in the dialog that comes up when selecting the world if locked
+* `unlockLink` (string): optional link to open from dialog
+* `unlockLinkTitle` (string): title for optional button inside locked world info dialog
 * `loadAllChapters` (boolean): indicator if all zones should still be loaded even if starting in a later chapter, e.g. to be able to navigate backwards (default false)
 * `defaultChapter` (string): chapter to be set for all zones that don't explicitly define a chapter
 * `chapters` (array): one or more chapters that the world is separated into
