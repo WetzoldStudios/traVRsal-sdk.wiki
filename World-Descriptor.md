@@ -6,7 +6,7 @@ The `World.json` file in the root contains information about the world and also 
 
 There are many sections that can be used. Non are mandatory though.
 
-## Meta Data
+## Basic Information
 
 * `name` (string): if missing, world key will be used
 * `version` (string): automatically created field (starting with 0.0.1), third digit will be increased automatically with each packaging. Version can be set manually to create new baseline for automatic increase.
@@ -14,6 +14,9 @@ There are many sections that can be used. Non are mandatory though.
 * `shortDescription` (string)
 * `longDescription` (string): if missing, `shortDescription` will be used
 * `coverImage` (string): if missing, default cover image will be used
+
+## Unlocking
+
 * `unlockMethod` (enum): None (default), ButtonCombination
 * `unlockCombination` (string): buttons to press for unlocking (e.g. "x,x,leftgrip,righttrigger")
 * `lockedName` (string): world name to use if locked
@@ -21,6 +24,9 @@ There are many sections that can be used. Non are mandatory though.
 * `lockedLongDescription` (string): text to show in the dialog that comes up when selecting the world if locked
 * `unlockLink` (string): optional link to open from dialog
 * `unlockLinkTitle` (string): title for optional button inside locked world info dialog
+
+## Chapters
+
 * `loadAllChapters` (boolean): indicator if all zones should still be loaded even if starting in a later chapter, e.g. to be able to navigate backwards (default false)
 * `defaultChapter` (string): chapter to be set for all zones that don't explicitly define a chapter
 * `chapters` (array): one or more chapters that the world is separated into
@@ -28,6 +34,9 @@ There are many sections that can be used. Non are mandatory though.
   * `name` (string): chapter name
   * `description` (string): chapter description
   * `unlockRule` (enum): None, EnterZone (default)
+
+## Misc
+
 * `credits` (array): one or more blocks of credits for people who contributed to a world
 * `availableTime` (int): seconds a player has to complete the world (default 300), no effect at 0 right now, but timer can be used in data binding
 * `minVersion` (string): minimum version of the app that the world needs to run (e.g. "0.3.123")
@@ -99,7 +108,7 @@ There are many sections that can be used. Non are mandatory though.
       * `max` (int): -1 (default) means no limit
 * `disableJourneys` (bool): indicator if defined journeys should be ignored (e.g. while still preparing and testing journeys on a live world that doesn't use journeys yet)
 
-## World Targets
+## Scoring
 
 * `measures` (array): measures (default Time & Distance) to be shown on Game Over overview screen (possible: Time, Distance, Deaths, Points, Targets, Accuracy)
 * `enableChallenges` (bool): indicator if players should be able to post and play challenges by other players (default true)
