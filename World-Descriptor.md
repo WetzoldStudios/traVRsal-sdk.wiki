@@ -33,6 +33,7 @@ There are many sections that can be used. Non are mandatory though.
   * `key` (string): chapter identifier
   * `name` (string): chapter name
   * `description` (string): chapter description
+  * `coverImage` (string): if missing, default cover image will be used
   * `unlockRule` (enum): None, EnterZone (default)
 
 ## Misc
