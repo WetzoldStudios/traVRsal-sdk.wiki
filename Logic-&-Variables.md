@@ -46,6 +46,8 @@ Some variables are already pre-defined. These are:
 
 * `lights` (bool): state of main light
 
+If chapters are used, the unlock state of each chapter will be exposed as a boolean `Chapter_KEY`.
+
 ## Naming
 
 * Including `[zone]` in the variable name will substitute `[zone]` with the index of the zone the variable is used in. This allows to create system that are confined to a single zone and can easily be repeated in other zones.
