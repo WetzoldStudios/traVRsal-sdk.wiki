@@ -71,6 +71,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `Socket` (string):
 * `StretchToCeiling` (bool): indicator if object should be scaled all the way up
 * `Text` (string): override for the text of a TextMeshPro component inside the object
+* `TriggerTheater` (bool): indicator if upon interaction (button) a switch to 360° movie theater mode should be done
 * `Type` (string): explicit type override for a tile to use instead of original defined one
 * `ValidSockets` (string): optional placement restriction, list of possible socket types the object can be put in
 * `Variable` (string): name of variable to associate with the object
