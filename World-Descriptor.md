@@ -2,6 +2,12 @@
 
 The `World.json` file in the root contains information about the world and also about all entities that are potentially global and not related to an individual single zone. It is recommendable to use a JSON-supported editor like Visual Studio Code, that can do validation and also formatting easily.
 
+Examples from existing worlds:
+* [The Pyramid](https://github.com/WetzoldStudios/traVRsal-worlds/blob/master/Pyramid/World.json)
+* [The Gallery](https://github.com/WetzoldStudios/traVRsal-worlds/blob/master/Gallery/World.json)
+* [A.I. Take-Over](https://github.com/WetzoldStudios/traVRsal-worlds/blob/master/TrainingGround/World.json)
+* [and more...](https://github.com/WetzoldStudios/traVRsal-worlds)
+
 # Sections
 
 There are many sections that can be used. Non are mandatory though.
@@ -114,6 +120,7 @@ There are many sections that can be used. Non are mandatory though.
 * `measures` (array): measures (default Time & Distance) to be shown on Game Over overview screen (possible: Time, Distance, Deaths, Points, Targets, Accuracy)
 * `enableChallenges` (bool): indicator if players should be able to post and play challenges by other players (default true)
 * `autoCheckpoints` (bool): will place checkpoints at the beginning of each zone, resulting in a zone reset upon death (default false)
+* `createIntro` (bool): will cause the player to start in a menu-like zone to position him correctly before entering the world (default true)
 * `deathSound` (string): sound to play at death
 
 ```json
