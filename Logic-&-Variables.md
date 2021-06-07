@@ -45,8 +45,8 @@ Variables represent state. They put a level of abstraction into the world to mak
 Some variables are already pre-defined. These are:
 
 * `lights` (bool): state of main light
-
-If chapters are used, the unlock state of each chapter will be exposed as a boolean `Chapter_KEY`.
+* `Chapter_KEY` (bool): indication of unlock state of each chapter in case chapters are used
+* `ZoneTimer_[zone]` (float): continuously counting from 0 to 1 in case a zone defines `AvailableTime`
 
 ## Naming
 
