@@ -57,7 +57,7 @@ Some variables are already pre-defined. These are:
 
 ### Same-Same
 
-When stating multiple variables in Tiled for the `Variable` property (e.g. "mydoor,newlight"), all of them will be changed at once. Also, they will only evaluate to true if all are true, allowing simple combination scenarios like pressing two levers to open a door.
+When stating multiple variables in Tiled for the `Variable` property (e.g. "mydoor,newlight"), all of them will be changed at once. Also, they will only evaluate to true if all are true, allowing simple combination scenarios like pressing two levers to make another object visible (e.g. with `VariableListener`).
 
 ### Combo
 
