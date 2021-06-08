@@ -138,6 +138,7 @@ There are many sections that can be used. Non are mandatory though.
   * `value` (string)
   * `targetCount` (int)
   * `imageFolder` (string)
+  * `resetOnCheckpoint` (bool): indicator if to reset this value to the previous state valid at the checkpoint (default true)
 
 ```json
 "initialVariables": [
