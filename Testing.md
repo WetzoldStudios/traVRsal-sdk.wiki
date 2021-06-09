@@ -53,6 +53,10 @@ There are three channels available to publish to:
 
 Each app and editor will be built for a specific channel and the appropriate app needs to be used to access the channel. 
 
+# Chapters
+
+To test chapters more easily if they are locked they can be unlocked right in the app, if in the Alpha or Beta channel. To do so, hold down `Left Trigger` and `Left Grab` while selecting the locked chapter.
+
 # Target Metrics
 
 Although the Oculus Quest and especially the Quest 2 are very powerful devices, reaching a constant framerate of 70 frames per second can be challenging. Here are some rules of thumb to be on the safe side when designing. Basically follow standard Unity performance best practices, but especially:
