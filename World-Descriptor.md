@@ -82,6 +82,8 @@ There are many sections that can be used. Non are mandatory though.
 * `outroMusic` (string): name of music file inside `Audio/Music`, if set to empty string "" no music will be played
 * `defaultRandomSkybox` (string array): material to be assigned as the `DefaultSkybox`, which can in turn be again a comma-separated list of skyboxes to define a specific theme
 * `defaultSkybox` (string): material to applied as skybox if none is specified, can be a list of items where one will be picked at random for each zone
+* `firstSkyboxInIntro` (bool): indicator if intro should use menu skybox or already first game skybox (default false)
+* `lastSkyboxInOutro` (bool): indicator if outro should use menu skybox or skybox of the last zone (default false)
 
 ```json
 "defaultHandHudMain": {
