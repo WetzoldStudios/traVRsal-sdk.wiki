@@ -23,7 +23,7 @@
 * `Speak` (string): text to be spoken by TTS
 * `RandomSkybox` (string): random material to be used from a comma-separated list
 * `Skybox` (string): material to be used, there are many reusable skyboxes available, see the [list here](https://wetzoldstudios.github.io/traVRsal-worlds/Skybox/)
-* `TimeResetMode` (enum): behaviour when the remaining time for zones with `AvailableTime` should be reset: OnDeath (default), Never
+* `TimeResetMode` (enum): behaviour when the remaining time for zones with `AvailableTime` should be reset: OnZoneEntryAndDeath (default), OnZoneEntry
 * `Virtual` (bool): indicator if this is just a template zone facilitating world construction that will not appear as a playable zone (e.g. labyrinth blueprints)
 
 # Floor (Group Layer)
