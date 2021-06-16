@@ -25,10 +25,15 @@
 * `Skybox` (string): material to be used, there are many reusable skyboxes available, see the [list here](https://wetzoldstudios.github.io/traVRsal-worlds/Skybox/)
 * `Virtual` (bool): indicator if this is just a template zone facilitating world construction that will not appear as a playable zone (e.g. labyrinth blueprints)
 
-# Floor (Layers)
+# Floor (Group Layer)
 
 * `Height` (float): height of zone in meters
 * `Underground` (bool): indicator if this zone is under ground, multiple underground zones are possible
+
+# Groups (Object Layer)
+
+* `LayerMin` (int): minimum number of elements to randomly keep in this layer
+* `LayerMax` (int): maximum number of elements to randomly keep in this layer
 
 # Layers and Objects
 
