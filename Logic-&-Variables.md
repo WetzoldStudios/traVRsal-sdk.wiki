@@ -4,11 +4,12 @@ Logic is what makes the experience tick, unique and interesting. Everything that
 
 # Ready-Made Logic Scripts
 
-A variety of high-level logic components are already included:
+A variety of high-level logic components are already included. Components marked with VL require a `Variable Listener` component on same or higher level):
 
-* `AnimatorTrigger`
-* `AudioPlayer`
+* `AnimatorTrigger` (VL): Will set parameters of an animator upon variable changes.
+* `AudioPlayer` (VL): Will play audio files on variable changes.
 * `BulletHellManager`
+* `Climbable`: Will transform the game object it is assigned to something a player can grab and pull himself up on.
 * `Damageable`
 * `DamageInflictor`
 * `DataBinding`
@@ -28,13 +29,13 @@ A variety of high-level logic components are already included:
 * `Rotator`
 * `Scaler`
 * `StateChanger`
-* `TimeManipulator`
+* `TimeManipulator`: Slows down game time for a specified period of time. Usually triggered through a Variable Action component.
 * `TransformAligner`
-* `TriggerReactor`
-* `VariableAction`
-* `VariableListener`
-* `WorldStateReactor`
-* `ZoneRestriction`
+* `TriggerReactor`: Play an audio or TTS when the player enters a physics trigger.
+* `VariableAction`: Play a sound on variable changes and route user actions to the component, e.g. to turn something on/off.
+* `VariableListener`: Allows reacting to variable changes in multiple ways. Assignments_Only: Enable/Disable Game Objects, Components and/or colliders. Call_Reactors: Trigger all variable reactor components in child hierarchy. Activate_Object: Activate/Deactivate target/self. Activate_Component: Enable/Disable target component. 
+* `WorldStateReactor`: Enable specified components after the world has been loaded (useful for navigation agents or other components sensitive to incomplete world state)
+* `ZoneRestriction`: Enable specified game objects and/or components only if the player is in the same zone (useful for Text Mesh Pro due to transparency issues or other objects with custom shaders).
 
 # Variables
 
