@@ -96,6 +96,11 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `MazeType` (string): Maze - generates a labyrinth with walls, Path - generates a single path out of tiles specified as object keys
 * `ObjectKeys` (string): keys of object to be used for path mazes as ground tile. In case the list contains multiple objects, a random one is picked for each path segment.
 
+# Moving Platforms
+
+* `AutoMovement` (enum): None, PingPong, AutoReturn, ReturnToPlayer (default)
+* `Duration` (float): seconds it takes for the moving platform to get to the destination
+
 # Scenery
 
 * `SceneryName` (string): property on `/Base/Scenery` objects to indicate which scenery prefab to load
