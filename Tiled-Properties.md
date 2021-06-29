@@ -100,6 +100,8 @@ Objects will inherit layer properties if they don't override them. This allows t
 
 * `AutoMovement` (enum): None, PingPong, AutoReturn, ReturnToPlayer (default)
 * `Duration` (float): seconds it takes for the moving platform to get to the destination
+* `TargetFloor` (int): floor this platform should move to, range starting from 0 for ground floor and negative values for underground floors
+* `TargetLocation` (string): name of the zone this platform should move to
 
 # Scenery
 
