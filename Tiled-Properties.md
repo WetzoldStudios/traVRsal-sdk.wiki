@@ -82,7 +82,8 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `TriggerVariable` (string): name of variable to trigger on a damageable
 * `Type` (string): explicit type override for a tile to use instead of original defined one
 * `ValidSockets` (string): optional placement restriction, list of possible socket types the object can be put in
-* `Variable` (string): name of variable to associate with the object
+* `Variable` (string): name of variable to associate with the object (short-hand notation for channel 0)
+* `Variable-[channel]` (string): name of variable of the appropriate channel (starting at 0) to associate with the object
 * `Video` (string): name (inside World/Images folder) or URL of video to assign
 * `Virtual` (bool): indicator if this is just a tile facilitating world construction without any art assets behind
 * `Y` (int): vertical tile index (lowest is 0) where object should be placed 
