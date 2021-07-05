@@ -41,6 +41,8 @@ A variety of high-level logic components are already included. Components marked
 
 Variables represent state. They put a level of abstraction into the world to make it easier to manage. Take a door. Instead of checking if a specific game object has rotated 80 degrees to validate it is open, define a variable `doorOpen` which is either true or false. The door would now only listen to the variable and if it is true, rotate or move or do whatever. The logic designer does not even need to know and the design and logic is nicely separated.
 
+More complex objects can expose multiple reactions. Example elevator: one variable manages the state of the doors (open/closed), the other triggers the movement. Attaching multiple variables to a single piece is possible through variable channels.
+
 ## Global Variables
 
 Some variables are already pre-defined. These are:
@@ -52,6 +54,7 @@ Some variables are already pre-defined. These are:
 ## Naming
 
 * Including `[zone]` in the variable name will substitute `[zone]` with the index of the zone the variable is used in. This allows to create system that are confined to a single zone and can easily be repeated in other zones.
+* Adding -[channel] will designate a variable for a specific input channel, e.g. `Variable-1`
 * `?` can be used inside a three part variable (separated by -, e.g. combo-door-?) which will lead to `?` being replaced by automatically incrementing numbers and a new two-part variable being created (e.g. combo-door)
 
 ## Combination Variables
