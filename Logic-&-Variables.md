@@ -7,30 +7,31 @@ Logic is what makes the experience tick, unique and interesting. Everything that
 A variety of high-level logic components are already included. Components marked with VL require a `Variable Listener` component on same or higher level):
 
 * `AnimatorTrigger` (VL): Will set parameters of an animator upon variable changes.
-* `AudioPlayer` (VL): Will play audio files on variable changes.
-* `BulletHellManager`
+* `AudioPlayer` (VL): Will play audio files upon variable changes.
+* `BlendShapeTrigger` (VL): Will animate a blendshape upon variable changes.
+* `BulletHellManager`: Models potentially complex patterns for rotation and spawning (e.g. shooting).
 * `Climbable`: Will transform the game object it is assigned to something a player can grab and pull himself up on.
-* `Damageable`
-* `DamageInflictor`
-* `DataBinding`
-* `EnemyBehavior`
-* `ImageAssignment`
-* `ItemTooltip`
-* `Mover`
-* `MovingPlatform`
-* `OnlyFacingPlayer`
-* `OpenBrowser`
-* `PeriodicAction`
-* `PeriodicAnimator`
-* `PlayerDetector`
-* `ProjectileShooter`
-* `Pulser`
-* `ReturnToPosition`
-* `Rotator`
-* `Scaler`
-* `StateChanger`
+* `Damageable`: Marks an object as capable of receiving damage and potentially destructible.
+* `DamageInflictor`: Specifies that the object can damage something else and how much damage it will deal.
+* `DataBinding`: Assigns data dyamically to UI elements.
+* `EnemyBehavior`: Defines complex state based (scan, investigate, engage) behavior for enemies. Will use different attached `BulletHellManager` components per state and supports dealing proximity damage. Can track a player (e.g. a turret). Also used to define the movement behavior of mobile enemies.
+* `ImageAssignment`: Loads an image at runtime from the world or a URL.
+* `ItemTooltip`: Shows a tooltip explaining an item upon first grab.
+* `Mover`: Moves an object, either automatically or upon variable changes.
+* `MovingPlatform`: Provides a platform the player can step and navigate on, e.g. vertically like an elevator or in any direction to a different zone.
+* `OnlyFacingPlayer`: Will activate the attached Renderer only if the player is facing it and make it invisible when viewed from behind.
+* `OpenBrowser`: Opens a URL in the system's browser.
+* `PeriodicAction`: Activates and deactivates objects, components and colliders periodically.
+* `PeriodicAnimator`: Calls an animator in a given interval.
+* `PlayerDetector`: Provides information on player visibility.
+* `ProjectileShooter`: Responsible for shooting projectiles at runtime, e.g. with a gun.
+* `Pulser`: Deprecated, use Scaler instead.
+* `ReturnToPosition`: Deprecated
+* `Rotator`: Rotates an object, either automatically or upon variable changes.
+* `Scaler`: Scales an object, either automatically or upon variable changes.
+* `StateChanger`: Sets the object into an alternative state for a given duration, altering components and materials.
 * `TimeManipulator`: Slows down game time for a specified period of time. Usually triggered through a Variable Action component.
-* `TransformAligner`
+* `TransformAligner`: Keeps another object aligned to this one with a given offset.
 * `TriggerReactor`: Play an audio or TTS when the player enters a physics trigger.
 * `VariableAction`: Play a sound on variable changes and route user actions to the component, e.g. to turn something on/off.
 * `VariableListener`: Allows reacting to variable changes in multiple ways. Assignments_Only: Enable/Disable Game Objects, Components and/or colliders. Call_Reactors: Trigger all variable reactor components in child hierarchy. Activate_Object: Activate/Deactivate target/self. Activate_Component: Enable/Disable target component. 
