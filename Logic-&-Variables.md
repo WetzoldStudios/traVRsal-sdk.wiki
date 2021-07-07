@@ -28,7 +28,7 @@ A variety of high-level logic components are already included. Components marked
 * `ReturnToPosition`: Deprecated
 * `Rotator`: Rotates an object, either automatically or upon variable changes.
 * `Scaler`: Scales an object, either automatically or upon variable changes.
-* `Set Variable`: Play a sound on variable changes and route user actions to the component, e.g. to turn something on/off.
+* `Set Variable`: Bind events to variables (ReachedMin, ReachedMax, Toggle) and/or set other variables depending on the input variable. Optionally plays sound.
 * `StateChanger`: Sets the object into an alternative state for a given duration, altering components and materials.
 * `TimeManipulator`: Slows down game time for a specified period of time. Usually triggered through a Variable Action component.
 * `TransformAligner`: Keeps another object aligned to this one with a given offset.
