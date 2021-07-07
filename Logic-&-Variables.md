@@ -28,11 +28,11 @@ A variety of high-level logic components are already included. Components marked
 * `ReturnToPosition`: Deprecated
 * `Rotator`: Rotates an object, either automatically or upon variable changes.
 * `Scaler`: Scales an object, either automatically or upon variable changes.
+* `Set Variable`: Play a sound on variable changes and route user actions to the component, e.g. to turn something on/off.
 * `StateChanger`: Sets the object into an alternative state for a given duration, altering components and materials.
 * `TimeManipulator`: Slows down game time for a specified period of time. Usually triggered through a Variable Action component.
 * `TransformAligner`: Keeps another object aligned to this one with a given offset.
 * `TriggerReactor`: Play an audio or TTS when the player enters a physics trigger.
-* `VariableAction`: Play a sound on variable changes and route user actions to the component, e.g. to turn something on/off.
 * `VariableListener`: Allows reacting to variable changes in multiple ways. Assignments_Only: Enable/Disable Game Objects, Components and/or colliders. Call_Reactors: Trigger all variable reactor components in child hierarchy. Activate_Object: Activate/Deactivate target/self. Activate_Component: Enable/Disable target component. 
 * `WorldStateReactor`: Enable specified components after the world has been loaded (useful for navigation agents or other components sensitive to incomplete world state)
 * `ZoneRestriction`: Enable specified game objects and/or components only if the player is in the same zone (useful for Text Mesh Pro due to transparency issues or other objects with custom shaders).
