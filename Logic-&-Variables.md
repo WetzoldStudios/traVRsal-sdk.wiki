@@ -25,7 +25,6 @@ A variety of high-level logic components are already included. Components marked
 * `PeriodicAnimator`: Calls an animator in a given interval.
 * `PlayerDetector`: Provides information on player visibility.
 * `ProjectileShooter`: Responsible for shooting projectiles at runtime, e.g. with a gun.
-* `Pulser`: Deprecated, use Scaler instead.
 * `ReturnToPosition`: Deprecated
 * `Rotator`: Rotates an object, either automatically or upon variable changes.
 * `Scaler`: Scales an object, either automatically or upon variable changes.
