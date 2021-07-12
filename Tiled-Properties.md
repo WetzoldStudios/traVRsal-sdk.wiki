@@ -36,6 +36,9 @@
 
 * `LayerMin` (int): minimum number of elements to randomly keep in this layer
 * `LayerMax` (int): maximum number of elements to randomly keep in this layer
+* `DamageablesMin` (int): minimum number of elements containing a `Damageable` component to randomly keep in this layer
+* `DamageablesMax` (int): maximum number of elements containing a `Damageable` component to randomly keep in this layer
+* `CompletionVariable` (string): variable to set to true once all items in the layer have been destroyed/collected
 
 # Layers and Objects
 
@@ -70,6 +73,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `Offset` (string): Move object (x;y;z) in local space in meters
 * `Orientation` (string enum): rotation override to mostly introduce randomness on horizontal objects or place buttons and similar upside-down: Random_Side, East, West, North, South, Top, Bottom, Same, Opposite
 * `RandomType` (string): explicit type override for a tile to use instead of original defined one. In case the list contains multiple entries, a random one is picked.
+* `RemoveDamageable` (bool): indicator if `Damageable` component of object should be removed
 * `Rotate` (string): Rotation (x;y;z) in degrees (be sure to test visibility through transitions as this might not perfectly align to the internal grid anymore and could cause pop-ins)
 * `RotateRandomly` (string): Rotate object randomly in the range (x;y;z) in degrees (e.g. (0;5;0) to add a random rotation of -2.5 to 2.5 around y)
 * `Scale` (string): Adjustment to scale (x;y;z) of the object, base value being 1 (be sure to test visibility through transitions as this might not perfectly align to the internal grid anymore and could cause pop-ins)
