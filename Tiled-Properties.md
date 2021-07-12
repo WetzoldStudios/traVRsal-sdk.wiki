@@ -67,10 +67,10 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `Materials` (string): Materials to be assigned to objects
 * `MaxScale` (float): Limit scaling of an object with the tile size (e.g. 100cm tile size compared to the internal default size of 50cm would be an applied scale of 2)
 * `MaxY` (int): restricts height of walls
-* `Move` (string): Move object (x;y;z) in multiples of grid size
+* `Move` (string): Move object (x;y;z) in multiples of grid size relative to the world orientation
 * `MoveRandomly` (string): Move object randomly in the range (x;y;z) in multiples of grid size (e.g. (0.2;0.4;0) to add random movement of -0.1 to 0.1 to x, -0.2 to 0.2 to y and 0 to z)
 * `NoWidthReplacement` (bool): indicator that `replacement rules` must only select objects of the same size
-* `Offset` (string): Move object (x;y;z) in local space in meters
+* `Offset` (string): Move object (x;y;z) in meters relative to the object orientation
 * `Orientation` (string enum): rotation override to mostly introduce randomness on horizontal objects or place buttons and similar upside-down: Random_Side, East, West, North, South, Top, Bottom, Same, Opposite
 * `RandomType` (string): explicit type override for a tile to use instead of original defined one. In case the list contains multiple entries, a random one is picked.
 * `RemoveDamageable` (bool): indicator if `Damageable` component of object should be removed
