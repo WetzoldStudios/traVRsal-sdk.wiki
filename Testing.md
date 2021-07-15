@@ -20,8 +20,6 @@ If you do not put on a headset, keyboard & mouse controls are active. You cannot
 * `S`: Move backward
 * `A`: Move left
 * `D`: Move right
-* `Left Alt`: Move up
-* `Left Control`: Move down
 * `E`: Left trigger
 * `X`: Left grip
 * `R`: Right trigger
