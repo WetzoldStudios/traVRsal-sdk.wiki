@@ -40,7 +40,28 @@ Not everything concerns pure data but also structure. In order for traVRsal to k
 * Pivot
 * Object
 
-# Global Bindings
+# Global Binding
+
+Using the `DataBinding` component values and actions can be wired to the world or the game UI. A typical example is a text that should be shown, like a zone timer. The process to create that would be:
+
+* Create a `TextMeshPro` object
+* Add the `DataBinding` component and drag the TMP component into the `Target` field
+* Select the appropriate binding from the `Reference` list
+
+Supported target elements are: 
+* The current game object (leave target component empty), e.g. for "Show..." bindings
+* TextMeshPro & TextMeshProUGUI text
+* Unity UI slider, button
+* Unity renderer
+* Unity behaviours
+* Michsky Shift UI: SwitchManager
+* Michsky Dark UI: SwitchManager
+* Michsky Modern UI Pack: ProgressBar
+* travRsal TriggerReactor
+
+It is possible to use multiple data bindings in one text through placeholders. To activate that mode use `Reference` `Original Value`. 
+
+Example: `You have {WorldTimer} seconds left to escape {WorldName}.`
 
 ## Actions
 
