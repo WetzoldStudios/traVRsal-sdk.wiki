@@ -19,6 +19,8 @@ Adding this component to a prefab will make it react to the player. Multiple pro
  
 If the collider of the prefab is not on the same level, a Rigidbody should be added as it will aggregate all colliders.
 
+Player hands will deal 1 damage per 1 second per object. Impact force is not yet measured.
+
 # Behavior
 
 Adding the component `Enemy Behavior` will add artificial intelligence to the target. Enemies support three states:
