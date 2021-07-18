@@ -59,7 +59,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `DontCountAsTarget` (bool): override to not count towards targets hit for an object with assigned `Damageable`
 * `DontPropagate-Virtual` (bool): indicator that `Virtual` attribute should not be set again on filler objects during auto-scaling (e.g. when placing a virtual ground tile to act as a hole)
 * `FillHoles` (bool): indicator if also diagonal gaps during auto-scaling should be filled, e.g. for ground and ceiling
-* `Health` (int): override to health an object with assigned `Damageable` should have
+* `Health` (float): override to health an object with assigned `Damageable` should have
 * `Image` (string): name (inside World/Images folder) or URL of image to assign
 * `ImageOrder-?` (int): order in which images should be assigned, requires named object identifier (for ?), sockets will inherit this property to spawned objects (e.g. ImageOrder-Front=1, all images with order=0 will be loaded first)
 * `ImagePool` (string): either name of image to assign or `[variable]` indicating to use the assigned variable (most used for combos)
@@ -72,6 +72,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `NoWidthReplacement` (bool): indicator that `replacement rules` must only select objects of the same size
 * `Offset` (string): Move object (x;y;z) in meters relative to the object orientation
 * `Orientation` (string enum): rotation override to mostly introduce randomness on horizontal objects or place buttons and similar upside-down: Random_Side, East, West, North, South, Top, Bottom, Same, Opposite
+* `Regenerate` (float): override to how much regeneration per second an object with assigned `Damageable` should have
 * `RandomType` (string): explicit type override for a tile to use instead of original defined one. In case the list contains multiple entries, a random one is picked.
 * `RemoveDamageable` (bool): indicator if `Damageable` component of object should be removed
 * `Rotate` (string): Rotation (x;y;z) in degrees (be sure to test visibility through transitions as this might not perfectly align to the internal grid anymore and could cause pop-ins)
