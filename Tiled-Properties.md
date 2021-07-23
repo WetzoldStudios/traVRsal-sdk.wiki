@@ -25,6 +25,7 @@
 * `Skybox` (string): material to be used, there are many reusable skyboxes available, see the [list here](https://wetzoldstudios.github.io/traVRsal-worlds/Skybox/)
 * `SkyboxRotation` (string): Rotation (x;y;z) in degrees of the skybox
 * `TimeResetMode` (enum): behaviour when the remaining time for zones with `AvailableTime` should be reset: OnZoneEntryAndDeath (default), OnZoneEntry
+* `Variable` (string): name of variable(s) to trigger when entering the zone
 * `Virtual` (bool): indicator if this is just a template zone facilitating world construction that will not appear as a playable zone (e.g. labyrinth blueprints)
 
 # Floor (Group Layer)
@@ -92,6 +93,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `Variable-[channel]` (string): name of variable of the appropriate channel (starting at 0) to associate with the object
 * `Video` (string): name (inside World/Images folder) or URL of video to assign
 * `Virtual` (bool): indicator if this is just a tile facilitating world construction without any art assets behind
+* `Y` (float): vertical position in meters where object should be placed 
 * `Y` (int): vertical tile index (lowest is 0) where object should be placed 
 * `Y` (string): list of vertical tile indices to explicitly place objects multiple times vertically but intentionally leave some spots out, or `*` to spread over all tiles
 
