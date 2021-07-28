@@ -30,6 +30,7 @@
 
 # Floor (Group Layer)
 
+* `ConsiderPlayerHeight` (bool): indicator if height of player should be considered to adjust height of floor
 * `Height` (float): height of zone in meters
 * `Underground` (bool): indicator if this zone is under ground, multiple underground zones are possible
 
@@ -53,6 +54,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `CheckOccupiedNeighbor` (bool): indicator if not only same but also neighboring tile should be checked for `SkipOccupied` match, since e.g. front and back walls or doors can be on neighboring tiles
 * `Climbable` (bool): indicator if object can be grabbed by player to start climbing, will automatically add a collider on the first mesh if non is present
 * `ConnectToCeiling` (bool): indicator if tiles should be repeated vertically until ceiling
+* `ConsiderPlayerHeight` (bool): indicator if height of player should be considered to adjust vertical position of object
 * `Damage` (int): override to damage an object with assigned `DamageInflictor` should cause
 * `Deadly` (bool): indicator if player touching the object should cause instant death
 * `Damage` (int): override to damage an object with assigned `DamageInflictor` should cause
