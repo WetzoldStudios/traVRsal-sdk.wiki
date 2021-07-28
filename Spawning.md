@@ -44,9 +44,10 @@ This is most useful if objects should be placed in a meaningful but random way t
 
 ### Additional Properties
 
-* y: vertical placement of objects
-* orientation
-* snap: glue object to a wall
+* `considerPlayerHeight`: adjust vertical socket position using height of player
+* `orientation`
+* `snap`: glue object to a wall
+* `y`: vertical placement of objects
 
 ### Companion Objects
 
