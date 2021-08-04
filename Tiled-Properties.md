@@ -8,8 +8,8 @@
 * `InvisibleGround` (bool): indicator if player should be safe from falling
 * `IsExit` (bool): indicator if this is an outro zone
 * `IsIntro` (bool): indicator if this is an intro zone, will not cause timer to start yet
-* `ItemMain` (string): object key reference to an item that should be in the players main hand when entering the zone, empty for no item
-* `ItemSecondary` (string): object key reference to an item that should be in the players alternative hand entering the zone, empty for no item
+* `ItemMain` (string): object key reference to an item that should be in the players main hand when entering the zone, empty for no item, item has to be in the inventory already (defined in `World.json`)
+* `ItemSecondary` (string): object key reference to an item that should be in the players alternative hand entering the zone, empty for no item, item has to be in the inventory already (defined in `World.json`)
 * `LightIntensity` (float): value between 0 and 1
 * `LightColor` (string): HTML color code
 * `Music` (string): music file to play when entering the zone
