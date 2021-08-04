@@ -147,7 +147,8 @@ A powerful node-based logic system can be used to create complex logic. Two syst
 * `Tween Scale`
 
 **Variables**
-* `Set Variable`
+* `Get Bool Variable`
+* `Set Bool Variable`
 
 **Comparisons**
 * `Greater Than`
