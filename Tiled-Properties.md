@@ -19,7 +19,7 @@
 * `NoSpawning-[key]` (bool): prohibit executing spawn rule [key] in this zone
 * `Offset` (string): shift of the whole zone into the specified direction (e.g. "10;3;0" to move it 10 tiles right and 3 up) for redirected walking scenarios
 * `OffsetRaw` (string): like `Offset` but in meters instead of tiles
-* `RandomAmbience` (string): a comma-separated list of ambience tracks which will be randomly picked (continuously, shuffling) when entering the zone
+* `RandomAmbience` (string): a comma-separated list of ambience tracks where one will be picked to play when entering the zone
 * `RandomMusic` (string): a comma-separated list of music files where one will be picked to play when entering the zone
 * `ReactivateTransitions` (bool): set all previously deactivated one-way transitions that are flagged as `reactivatable` to active again
 * `Speak` (string): text to be spoken by TTS
