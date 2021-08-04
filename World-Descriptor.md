@@ -53,6 +53,7 @@ There are many sections that can be used. Non are mandatory though.
 * `maxSize` (string): maximum number of tiles supported for this world (e.g. "4,4")
 * `defaultConsiderPlayerHeight` (bool): if true all floors will consider player height and adjust if necessary
 * `playerHeight` (float): default assumed height of player in meters (default 1.8) which will be considered for height-dependent elements (e.g. sockets)
+* `lives` (int): number of lives (default 1) a player has until death / repositioning screen appears, dying by falling or out of bounds will always trigger repositioning
 
 ```json
 "name": "The Pyramid",
