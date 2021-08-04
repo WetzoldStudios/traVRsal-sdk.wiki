@@ -106,10 +106,74 @@ Example:
 ```
 This will cause the main light to be off initially, the flashlight to be on and initialize a combination riddle with the correct images and specify 4 actions must be done in the correct order.
 
-# Custom Logic
-
-A powerful node-based logic system can be used to create complex logic.
-
 # Restrictions
 
 * You cannot manage the visibility of a game object that contains a renderer. The system will override it again as a by-product of performance optimization. In order to make an object permanently invisible add an empty game object into the hierarchy above and set this one inactive.
+
+# Custom Logic
+
+A powerful node-based logic system can be used to create complex logic. Two systems are available: 
+
+* XNode: included in SDK, provides a big number of nodes to create logic
+* Flow Canvas: needs to be purchases separately, provides access to nearly all functions of Unity
+
+## Available XNodes
+
+**Events**
+* `On Variable Change`
+* `On Update`
+* `On Enable`
+* `On Disable`
+* `On Trigger`
+
+**Flow**
+* `For Loop`
+* `Split`
+* `AndMerge`
+* `OrMerge`
+* `Switch Condition`
+* `Chance`
+* `Cooldown`
+* `Do Once`
+* `Wait`
+* `Wait Until`
+* `Wait While`
+* `While True`
+* `Stop Logic`
+
+**Objects**
+* `Tween Position`
+* `Tween Rotation`
+* `Tween Scale`
+
+**Variables**
+* `Set Variable`
+
+**Comparisons**
+* `Greater Than`
+* `Greater Equal`
+* `Less Than`
+* `Less Equal`
+* `Equal`
+* `Not Equal`
+* `And`
+* `Or`
+* `XOR`
+* `Not`
+
+**Calculations**
+* `Add Int`
+* `Subtract Int`
+* `Multiply Int`
+* `Divide Int`
+* `Modulo Int`
+* `Add Float`
+* `Subtract Float`
+* `Multiply Float`
+* `Divide Float`
+* `Modulo Float`
+* `Add Vector3`
+* `Subtract Vector3`
+* `Multiply Vector3`
+* `Divide Vector3`
+* `Remap Float`
