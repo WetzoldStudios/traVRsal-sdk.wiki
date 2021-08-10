@@ -75,6 +75,10 @@ Setup:
 * Assign `combo-mydoor-blue` to one item
 * A new variable `combo-mydoor` is automatically created and can be used on the door
 
+Result:
+* A random order will be determined in which all variables must be activated
+* Restricting the sequence is possible with `TargetCount`, e.g. 2, so that 2 out of the 3 variables must be set in a correct order
+
 ### Inverter
 
 Inverter variables affect two or more other variables at the same time. Example scenario: there is a path of 4 tiles a player must cross, but some tiles of the path are rotated up. Next to it are a couple of buttons. Each button will affect two tiles. If a tile was up, it will be rotated down and vice versa. The goal is to observe what each button does and determine a combination where all tiles end up down.
