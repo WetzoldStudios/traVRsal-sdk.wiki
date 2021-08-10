@@ -67,6 +67,14 @@ When stating multiple variables in Tiled for the `Variable` property (e.g. "mydo
 
 Imagine an Escape Room setting where the player has to activate something in a specific order. This can be done with a special type of variable. Whenever you prefix a variable name with `combo-`, combo behavior will be activated and the variable will only be true if all parts of the combo are also true. In addition, a target sequence can be supplied or randomly generated (which has the advantage that the sequence is different with every play through) so that also the order matters.
 
+Example: Three items must be placed correctly (red, green, blue) on a chess board to activate a door.
+
+Setup: 
+* Assign `combo-mydoor-red` to one item
+* Assign `combo-mydoor-green` to one item
+* Assign `combo-mydoor-blue` to one item
+* A new variable `combo-mydoor` is automatically created and can be used on the door
+
 ### Inverter
 
 Inverter variables affect two or more other variables at the same time. Example scenario: there is a path of 4 tiles a player must cross, but some tiles of the path are rotated up. Next to it are a couple of buttons. Each button will affect two tiles. If a tile was up, it will be rotated down and vice versa. The goal is to observe what each button does and determine a combination where all tiles end up down.
