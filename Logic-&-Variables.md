@@ -53,8 +53,8 @@ Some variables are already pre-defined. These are:
 
 ## Naming
 
-* Including `[zone]` in the variable name will substitute `[zone]` with the index of the zone the variable is used in. This allows to create system that are confined to a single zone and can easily be repeated in other zones.
-* Adding -[channel] will designate a variable for a specific input channel, e.g. `Variable-1`
+* Including `[zone]` in the variable name will substitute `[zone]` with the index of the zone the variable is used in. This allows to create systems that are confined to a single zone and can easily be repeated in other zones.
+* Adding -[channel] will designate a variable to a specific input channel, e.g. `Variable-1`
 * `?` can be used inside a three part variable (separated by -, e.g. combo-door-?) which will lead to `?` being replaced by automatically incrementing numbers and a new two-part variable being created (e.g. combo-door)
 
 ## Combination Variables
