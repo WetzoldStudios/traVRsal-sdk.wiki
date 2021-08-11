@@ -74,10 +74,12 @@ Setup:
 * Assign `combo-mydoor-green` to one item
 * Assign `combo-mydoor-blue` to one item
 * A new variable `combo-mydoor` is automatically created and can be used on the door
+* When all of the three variables are true, the `combo-mydoor` will turn true
 
-Result:
-* A random order will be determined in which all variables must be activated
-* Restricting the sequence is possible with `TargetCount`, e.g. 2, so that 2 out of the 3 variables must be set in a correct order
+Extensions:
+* Set `order` to `Random` to have a specific random order in which the variables need to be activated
+* Set `order` to `Static` and define a `targetOrder` to have a specific order in which the variables need to be activated
+* Restricting the sequence is possible with `TargetCount`, e.g. 2, so that only 2 out of the 3 variables must be activated
 
 ### Inverter
 
