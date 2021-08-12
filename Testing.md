@@ -24,6 +24,8 @@ If you do not put on a headset, keyboard & mouse controls are active. You cannot
 * `X`: Left grip
 * `R`: Right trigger
 * `C`: Right grip
+* `Left Alt`: Move hands up
+* `Left Ctrl`: Move hands down
 * `Hold right mouse button`: Rotate with mouse
 
 ## Emulated VR
