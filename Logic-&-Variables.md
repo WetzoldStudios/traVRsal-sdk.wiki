@@ -7,7 +7,7 @@ Logic is what makes the experience tick, unique and interesting. Everything that
 A variety of high-level logic components are already included. Components marked with VL require a `Variable Listener` component on same or higher level):
 
 * `AnimatorTrigger` (VL): Will set parameters of an animator upon variable changes.
-* `AudioPlayer` (VL): Will play audio files upon variable changes.
+* `AudioPlayer` (VL): Will play audio files or change the background music upon variable changes.
 * `BlendShapeTrigger` (VL): Will animate a blendshape upon variable changes.
 * `BulletHellManager`: Models potentially complex patterns for rotation and spawning (e.g. shooting).
 * `Climbable`: Will transform the game object it is assigned to something a player can grab and pull himself up on.
