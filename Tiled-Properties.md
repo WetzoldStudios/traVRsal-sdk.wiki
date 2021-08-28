@@ -12,7 +12,7 @@
 * `ItemSecondary` (string): object key reference to an item that should be in the players alternative hand entering the zone, empty for no item, item has to be in the inventory already (defined in `World.json`)
 * `LightIntensity` (float): value between 0 and 1
 * `LightColor` (string): HTML color code
-* `Music` (string): music file to play when entering the zone
+* `Music` (string): music file to play when entering the zone, `[off]` to stop the current music
 * `MusicVolume` (float): adjustment to background music volume (relative to user settings), base value being 1
 * `NoAgents` (bool): flag if agents are prohibited from entering the zone
 * `NoSpawning` (bool): prohibit executing any spawn rules in this zone
@@ -134,7 +134,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `MazeZones` (string): name(s) of zone(s) to use as maze template(s), typically a zone marked `Virtual`, multiple exist already in `/Base`
 * `MazeTargetPosition` (string): manual override for coordinates where transition out of maze should occur (e.g. "0,3")
 * `MazeTransitions` (int): number of labyrinth zones to create
-* `Music` (string): music file to play when entering the transition
+* `Music` (string): music file to play when entering the transition, `[off]` to stop the current music
 * `OneWay` (bool): boolean indicating if a transition can only be crossed once and then closes automatically
 * `RandomMusic` (string): a comma-separated list of music files where one will be picked to play when entering the transition
 * `Reactivatable` (bool): indicator of transition can be reactivated by entering a specific zone that has `ReactivateTransitions` set
