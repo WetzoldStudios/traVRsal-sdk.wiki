@@ -4,7 +4,7 @@ First Steps
 * [Concepts](Concepts)
 * [Installation](Installation)
 * [Getting Started](Getting-Started)
-* [Testing & Release](Testing & Release)
+* [Testing & Release](Testing-&-Release)
 
 How-To's
 * [World Metadata](World-Metadata)
