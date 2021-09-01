@@ -2,17 +2,21 @@
 
 Testing a world during development can be done in multiple ways. Using the traVRsal studio on PC will allow to see the world under construction with instant updates upon any change in either Unity or Tiled. This should be the default way of working.
 
-# Third Person
+Once testing is done the world can be released to other players.
+
+# Testing
+
+## Third Person
 
 Using `F3` in the studio will toggle between emulation and non-emulation mode. When in emulation mode, a player dummy and his hands will be shown. All agents will react to it and red lines will indicate player detection.
 
 Movement of the agent is done through the same keys as for First Person Desktop below. Since the W and S keys are then reserved, switching between floors requires toggling out of emulator mode.
 
-# First Person
+## First Person
 
 Pressing `F12` can be used to toggle between studio view and first person game view. While in game view, there are two modes:
 
-## Desktop
+### Desktop
 
 If you do not put on a headset, keyboard & mouse controls are active. You cannot steer the hands yet but move and rotate the player.
 
@@ -28,7 +32,7 @@ If you do not put on a headset, keyboard & mouse controls are active. You cannot
 * `Left Ctrl`: Move hands down
 * `Hold right mouse button`: Rotate with mouse
 
-## Emulated VR
+### Emulated VR
 
 Putting on the headset will active VR mode. Supported headsets are right now:
 
@@ -37,7 +41,7 @@ Putting on the headset will active VR mode. Supported headsets are right now:
 
 You can now move around or use the controller sticks for movement (forward/backward/turn). This allows to test the experience remaining seated. Moving through transitions is simplified and might be glitchy and will not represent the final state.
 
-## Actual VR
+### Actual VR
 
 Once uploaded, a world remains publicly hidden until made visible. There are three states:
 
@@ -53,29 +57,39 @@ There are three channels available to publish to:
 
 Each app and editor will be built for a specific channel and the appropriate app needs to be used to access the channel. 
 
-# Chapters
+## Chapters
 
 To test chapters more easily if they are locked they can be unlocked right in the app, if in the Alpha or Beta channel. To do so, hold down `Left Trigger` and `Left Grab` while selecting the locked chapter.
 
-# Target Metrics
+## Play-Space
 
-Although the Oculus Quest and especially the Quest 2 are very powerful devices, reaching a constant framerate of 70 frames per second can be challenging. Here are some rules of thumb to be on the safe side when designing. Basically follow standard Unity performance best practices, but especially:
+The studio allows to test the world with different tile counts and tile sizes to simulate potential player setups. Ensure that different tile counts scale correctly or set a fixed tile count.
 
-* Use as few different materials as possible, use atlas textures
-* Reduce vertex count as much as possible
+# Release
 
-## Tooling
+## Target Metrics
+
+Although the Oculus Quest and especially the Quest 2 are very powerful devices, reaching a constant frame rate of 72 frames per second can be challenging. Here are some rules of thumb to be on the safe side when designing. Basically follow standard Unity performance best practices, but especially:
+
+* Use as few different materials as possible
+* Use atlas textures
+* Reduce vertex count as much as possible, activate mesh compression
+* Reduce number of lights and particle systems
+* Combine meshes, especially in sceneries
+
+### Tooling
 
 To see the current FPS and other statistics the [Oculus Metrics Tool](https://developer.oculus.com/downloads/package/ovr-metrics-tool/) is a great help.
 
-# Setting Worlds Live
+## Setting Worlds Live
 
 Please contact Robert via Discord to discuss the procedure to release a new world. We will go through the new world together, check any potential issues and then decide how to proceed. In general keep the following aspects in mind (and imagine you would be a player yourself, what would you expect): 
 
 * Meta data (name, description, cover...)
 * World version (does not start with a 0 anymore)
 * World & Asset keys (should be named nicely for easier reuse)
-* Download size (should be below 100Mb, must be below 200Mb)
+* Supported play-spaces and tile counts
+* Download size (should be below 100 Mb, must be below 200 Mb)
 * Game breaking bugs (players should not get stuck)
 * Overall quality (no clipping, no overdraw, performance acceptable, nice visuals, good audio)
 * Scalability to different play sizes (test with various play-areas or set a fixed tile count)
