@@ -71,6 +71,7 @@ The studio allows to test the world with different tile counts and tile sizes to
 
 Although the Oculus Quest and especially the Quest 2 are very powerful devices, reaching a constant frame rate of 72 frames per second can be challenging. Here are some rules of thumb to be on the safe side when designing. Basically follow standard Unity performance best practices, but especially:
 
+* Mark all objects that don't move `static`
 * Use as few different materials as possible
 * Use atlas textures
 * Reduce vertex count as much as possible, activate mesh compression
