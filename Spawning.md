@@ -84,6 +84,7 @@ Via restrictions the placement of objects can be refined and constrained.
 * Corner
 * DeadEnd
 * NextToTransition
+* BehindTransition
 * OuterBorder
 * FacingOuterBorder
 
