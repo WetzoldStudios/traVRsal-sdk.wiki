@@ -74,7 +74,10 @@ Although the Oculus Quest and especially the Quest 2 are very powerful devices, 
 * Mark all objects that don't move `static`
 * Use as few different materials as possible
 * Use atlas textures
-* Reduce vertex count as much as possible, activate mesh compression
+* Reduce texture resolution
+* Reduce resolution of secondary textures (normal, metal...) even more
+* Reduce vertex count as much as possible
+* Set mesh compression to highest feasible level
 * Reduce number of lights and particle systems
 * Combine meshes, especially in sceneries
 
