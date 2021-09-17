@@ -211,6 +211,11 @@ There are many sections that can be used. Non are mandatory though.
   * `yRange` (int array): multiple possible vertical tile positions to be picked from randomly
   * `minDistance` (int): minimal distance in each direction where a spawned object can appear again
   * `snap` (bool): cause objects to snap to surface in front
+  * `ShieldProbability` (float)
+  * `ShieldRegenerationPeriod` (float)
+  * `MaxShieldStrength` (int)
+  * `MinShields` (int)
+  * `MaxShields` (int)
   * `companions` (spawnRules array): optional objects to be spawned in addition (without rule checks) once a position for the main object has been found
 
 ```json
