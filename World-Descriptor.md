@@ -251,7 +251,7 @@ There are many sections that can be used. Non are mandatory though.
 ## Speech
 
 * `speech` (array): one or more blocks of speech rules
-  * `event` (enum): Loading_Done (default), Variable_On, Variable_Off, Enter_Zone, Enter_Transaction, See_Object, Hear_Object
+  * `event` (enum): LoadingDone (default), VariableOn, VariableOff, EnterZone, EnterTransaction, SeeObject, HearObject
   * `repetition` (enum): Once (default), Always
   * `key` (string): object/room/variable key
   * `audioEffect` (string): audio file to play from `Effects` folder
