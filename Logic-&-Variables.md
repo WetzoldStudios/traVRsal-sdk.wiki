@@ -29,6 +29,7 @@ A variety of high-level logic components are already included. Components marked
 * `Rotator`: Rotates an object, either automatically or upon variable changes.
 * `Scaler`: Scales an object, either automatically or upon variable changes.
 * `Set Variable`: Bind events to variables (ReachedMin, ReachedMax, Toggle) and/or set other variables depending on the input variable. Optionally plays sound.
+* `Shield`: Adds additional protection to a damageable. Will generate shield types which can only be destroyed with the correct weapon. Optional regeneration.
 * `StateChanger`: Sets the object into an alternative state for a given duration, altering components and materials.
 * `TimeManipulator`: Slows down game time for a specified period of time. Usually triggered through a Variable Action component.
 * `TransformAligner`: Keeps another object aligned to this one with a given offset.
@@ -128,8 +129,14 @@ This will cause the main light to be off initially, the flashlight to be on and 
 
 A powerful node-based logic system can be used to create complex logic. Two systems are available: 
 
-* XNode: included in SDK, provides a big number of nodes to create logic
 * Flow Canvas: needs to be purchases separately, provides access to nearly all functions of Unity
+* XNode: included in SDK, provides a big number of nodes to create logic
+
+## Flow Canvas Hints
+
+### Variables
+
+In order to get, set and react to global variables, use the type `DynamicVar` and enter the plain name. At runtime everything will be wired correctly. In order to get a global variable, use the `Get Variable` node and switch it to a linked dynamic variable.
 
 ## Available XNodes
 
