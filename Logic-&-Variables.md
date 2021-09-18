@@ -138,6 +138,8 @@ A powerful node-based logic system can be used to create complex logic. Two syst
 
 In order to get, set and react to global variables, use the type `DynamicVar` and enter the plain name. At runtime everything will be wired correctly. In order to get a global variable, use the `Get Variable` node and switch it to a linked dynamic variable.
 
+It will be necessary to declare the variable first in the `World.json` to ensure all wiring can be done correctly if the variable is not used on any other pieces that would trigger the registration automatically otherwise.
+
 ## Available XNodes
 
 **Events**
