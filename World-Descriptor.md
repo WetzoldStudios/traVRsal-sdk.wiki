@@ -145,16 +145,18 @@ There are many sections that can be used. Non are mandatory though.
   * `targetCount` (int)
   * `imageFolder` (string)
   * `resetOnCheckpoint` (bool): indicator if to reset this value to the previous state valid at the checkpoint (default true)
+  * `isLocal` (bool): indicator if variable should be synced in multiplayer mode (default true)
 
 ```json
 "initialVariables": [
     {
         "key": "lights",
-        "value": "0"
+        "value": false
     },
     {
         "key": "flashlight",
-        "value": "1"
+        "value": true,
+        "isLocal": true,
     },
     {
         "key": "combo-door",
