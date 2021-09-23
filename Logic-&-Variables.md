@@ -28,7 +28,7 @@ A variety of high-level logic components are already included. Components marked
 * `ReturnToPosition`: Deprecated
 * `Rotator`: Rotates an object, either automatically or upon variable changes.
 * `Scaler`: Scales an object, either automatically or upon variable changes.
-* `Set Variable`: Bind events to variables (ReachedMin, ReachedMax, Toggle) and/or set other variables depending on the input variable. Optionally plays sound.
+* `SetVariable`: Bind events to variables (ReachedMin, ReachedMax, Toggle) and/or set other variables depending on the input variable. Optionally plays sound.
 * `Shield`: Adds additional protection to a damageable. Will generate shield types which can only be destroyed with the correct weapon. Optional regeneration.
 * `StateChanger`: Sets the object into an alternative state for a given duration, altering components and materials.
 * `TimeManipulator`: Slows down game time for a specified period of time. Usually triggered through a Variable Action component.
