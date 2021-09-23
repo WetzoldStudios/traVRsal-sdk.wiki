@@ -21,11 +21,11 @@ How-To's
 * [Data Binding](Data-Binding)
 
 Reference
-* [Studio UI](Studio-UI)
 * [World Descriptor](World-Descriptor)
 * [Tiled Properties](Tiled-Properties)
 * [Unity Components](Unity-Components)
 * [Unity Plugin](Unity-Plugin)
+* [Studio UI](Studio-UI)
 
 Misc
 * [Technology](Technology)
