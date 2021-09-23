@@ -19,7 +19,7 @@ This is easy to achieve. Typically a button consists of at least two pieces, a b
 * add a `Button` component, and set `Max Local Z` to the current `local Z` value of the transform
 * activate editor gizmos to get a visualization of the push length
 * adjust the `Min Local Z` until the gizmo is at the wanted position in front of the back plate
-* add a `Set Variable` component in `Active Only`
+* add a `Set Variable` component in `Active Only`-mode
 * connect the `On Button Down` event to `SetVariable.ToggleAction`
 * add a `Joint Helper` component and lock all entries except `Lock Z Position`
 
