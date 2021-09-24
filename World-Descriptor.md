@@ -46,7 +46,7 @@ There are many sections that can be used. Non are mandatory though.
 ## Misc
 
 * `credits` (array): one or more blocks of credits for people who contributed to a world
-* `availableTime` (int): seconds a player has to complete the world (default 300), no effect at 0 right now, but timer can be used in data binding
+* `availableTime` (int): seconds a player has to complete the world (default 300), timer can be used in data binding
 * `minAppVersion` (string): minimum version of the app that the world needs to run (e.g. "1.0.121", "1.1")
 * `minCompatibilityVersionCode` (int): minimum version code to consider online runs and challenges as compatible to this world
 * `minSize` (string): minimum number of tiles required for this world (e.g. "3,3"), if not set will be derived from the TMX files
