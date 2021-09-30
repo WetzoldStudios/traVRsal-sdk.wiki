@@ -81,6 +81,8 @@ Although the Oculus Quest and especially the Quest 2 are very powerful devices, 
 * Reduce number of lights and particle systems
 * Combine meshes, especially in sceneries
 
+For mesh combining and atlas creation there are many tools available on the asset store, e.g. [Easy Mesh Combiner MT](https://assetstore.unity.com/packages/tools/game-toolkits/easy-mesh-combiner-mt-scene-mesh-merge-atlasing-support-more-138805)
+
 ### Tooling
 
 To see the current FPS and other statistics the [Oculus Metrics Tool](https://developer.oculus.com/downloads/package/ovr-metrics-tool/) is a great help.
