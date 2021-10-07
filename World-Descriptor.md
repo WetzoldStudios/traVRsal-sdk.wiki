@@ -51,6 +51,8 @@ There are many sections that can be used. Non are mandatory though.
 * `minCompatibilityVersionCode` (int): minimum version code to consider online runs and challenges as compatible to this world
 * `minSize` (string): minimum number of tiles required for this world (e.g. "3,3"), if not set will be derived from the TMX files
 * `maxSize` (string): maximum number of tiles supported for this world (e.g. "4,4")
+* `minTileSize` (float): minimum size per tile (default 0.5) required for this world (e.g. "0.4")
+* `maxTileSize` (float): maximum size per tile supported for this world (e.g. "0.8")
 * `defaultConsiderPlayerHeight` (bool): if true all floors will consider player height and adjust if necessary
 * `playerHeight` (float): default assumed height of player in meters (default 1.8) which will be considered for height-dependent elements (e.g. sockets)
 * `lives` (int): number of lives (default 1) a player has until death / repositioning screen appears, dying by falling or out of bounds will always trigger repositioning
