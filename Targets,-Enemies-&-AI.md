@@ -21,6 +21,10 @@ If the collider of the prefab is not on the same level, a Rigidbody should be ad
 
 Player hands will deal 1 damage per 1 second per object. Impact force is not yet measured.
 
+# Shields
+
+Damageables can be augemented with shields using the `Shield` component. These absorb damage before hurting the target, can have varying strength and also regeneration.
+
 # Behavior
 
 Adding the component `Enemy Behavior` will add artificial intelligence to the target. Enemies support three states:
