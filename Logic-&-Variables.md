@@ -4,7 +4,7 @@ Logic is what makes the experience tick, unique and interesting. Everything that
 
 # Ready-Made Logic Scripts
 
-A variety of high-level logic components are already included. Components marked with VL require a `Variable Listener` component on same or higher level):
+A variety of high-level logic components are already included. Many of these expose events so that they can easily be chained together and complex logic created. Components marked with VL require a `Variable Listener` component on same or higher level):
 
 * `AnimatorTrigger` (VL): Will set parameters of an animator upon variable changes.
 * `AudioPlayer` (VL): Will play audio files or change the background music upon variable changes.
@@ -14,6 +14,7 @@ A variety of high-level logic components are already included. Components marked
 * `Damageable`: Marks an object as capable of receiving damage and potentially destructible.
 * `DamageInflictor`: Specifies that the object can damage something else and how much damage it will deal.
 * `DataBinding`: Assigns data dyamically to UI elements.
+* `Delay`: Waits for a given period and then calls the specified events.
 * `EnemyBehavior`: Defines complex state based (scan, investigate, engage) behavior for enemies. Will use different attached `BulletHellManager` components per state and supports dealing proximity damage. Can track a player (e.g. a turret). Also used to define the movement behavior of mobile enemies.
 * `ImageAssignment`: Loads an image at runtime from the world or a URL.
 * `ItemTooltip`: Shows a tooltip explaining an item upon first grab.
