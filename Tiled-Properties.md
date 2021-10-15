@@ -128,6 +128,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 
 # Transitions
 
+* `Animation` (string): name of animation to be played (default none), right now there is only one animation so any string can be entered to trigger it
 * `AudioEffect` (string): audio file to play upon entering transition from `Effects` folder
 * `HoleProbability` (float): value between 0-100 how likely inner maze walls for worlds of tile count 5 and greater should be removed again to create bigger sub-zones
 * `InnerMaxY` (int): restricts height of inner maze walls for worlds of tile count 5 and greater
