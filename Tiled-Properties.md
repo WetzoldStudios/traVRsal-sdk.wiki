@@ -108,6 +108,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `InnerMaxY` (int): restricts height of inner maze walls for worlds of tile count 5 and greater
 * `MazeType` (string): Maze - generates a labyrinth with walls, Path - generates a single path out of tiles specified as object keys
 * `ObjectKeys` (string): keys of object to be used for path mazes as ground tile. In case the list contains multiple objects, a random one is picked for each path segment.
+* `ObjectKeysFirst` (string): like `ObjectKeys` but applied to the very first tile along the path. Useful to have a stable first tile for respawn.
 
 # Moving Platforms
 
