@@ -20,6 +20,7 @@ There are many sections that can be used. Non are mandatory though.
 * `shortDescription` (string)
 * `longDescription` (string): if missing, `shortDescription` will be used
 * `coverImage` (string): if missing, default cover image will be used
+* `trailer` (string): URL of a trailer to open in the system browser
 
 ## Unlocking
 
