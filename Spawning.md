@@ -2,6 +2,20 @@
 
 Contrary to manual modelling where all objects are placed by the creator at predefined spots, in procedural modelling this is done via rules. Spawn rules contain the information which objects to create in which locations. Restrictions apply to the number of objects, the possible locations and more.
 
+Basic Setup:
+```
+"spawnRules": [
+	{
+		"key": "SpiderBots",
+		"objectKeys": [
+			"SpiderBot"
+		],
+		"amount": 7,
+		"orientation": "Random_Side",
+	}
+]
+```
+
 # Object Selection
 
 Each rule contains an `objectKeys` array. In case the list contains multiple objects, a random one is picked each time the rule is executed.
