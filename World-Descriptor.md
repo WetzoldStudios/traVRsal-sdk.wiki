@@ -90,6 +90,12 @@ There are many sections that can be used. Non are mandatory though.
 * `defaultSkybox` (string): material to applied as skybox if none is specified, can be a list of items where one will be picked at random for each zone
 * `firstSkyboxInIntro` (bool): indicator if intro should use menu skybox or already first game skybox (default false)
 * `lastSkyboxInOutro` (bool): indicator if outro should use menu skybox or skybox of the last zone (default false)
+* `qualityRules` (array): one or more blocks of rules to override specific quality settings device-specific
+  * `restrictions` (string array): LowMemory, LowQuality; prefixing restrictions with `!` will negate the meaning
+  * `overrideRenderScale` (bool): indicator if to override the render scale
+  * `renderScale` (float)
+  * `overrideHQShaders` (bool): indicator if to override the render scale
+  * `hqShaders` (bool)
 
 ```json
 "defaultHandHudMain": {
