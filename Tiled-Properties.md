@@ -17,7 +17,7 @@
 * `NoAgents` (bool): flag if agents are prohibited from entering the zone
 * `NoSpawning` (bool): prohibit executing any spawn rules in this zone
 * `NoSpawning-[key]` (bool): prohibit executing spawn rule [key] in this zone
-* `Offset` (string): shift of the whole zone into the specified direction (e.g. "10;3;0" to move it 10 tiles right and 3 up) for redirected walking scenarios
+* `Offset` (string): shift of the whole zone into the specified direction (e.g. "10;3;0" to move it 10 tiles right and 3 up) for redirected walking scenarios. Accepts optional units (`zx`, `zy`, `zz`) to shift the zone in multiples of the zone dimensions (e.g. "2zx;3;-1zz" to move it to the right with 1 zone space inbetween, 3 tiles up and exactly 1 zone to the front).
 * `OffsetRaw` (string): like `Offset` but in meters instead of tiles
 * `RandomAmbience` (string): a comma-separated list of ambience tracks where one will be picked to play when entering the zone
 * `RandomMusic` (string): a comma-separated list of music files where one will be picked to play when entering the zone
