@@ -101,3 +101,4 @@ Please contact Robert via Discord to discuss the procedure to release a new worl
 * Overall quality (no clipping, no overdraw, performance acceptable, nice visuals, good audio)
 * Scalability to different play sizes (test with various play-areas or set a fixed tile count)
 * Settings & Achievements (define hand huds & measures)
+* Diversity (range of NPCs, appealing to all audiences...)
