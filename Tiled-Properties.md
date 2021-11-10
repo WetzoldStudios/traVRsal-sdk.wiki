@@ -1,3 +1,9 @@
+# Introduction
+
+Properties in Tiled can be specified on different levels. The top-most is the map (reachable through Map/Map Properties). All others can be reached by selecting objects in the hierarchy view.
+
+Property types are stated behind each property. Enums are string properties.
+
 # Zone (Tilemap)
 
 * `AmbientColor` (string): HTML color code
