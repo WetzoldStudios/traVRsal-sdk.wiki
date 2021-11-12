@@ -152,6 +152,7 @@ There are many sections that can be used. Non are mandatory though.
   * `key` (string)
   * `value` (string)
   * `targetCount` (int)
+  * `behaviour` (enum): Unrestricted (default), Change_Higher, Change_Lower
   * `imageFolder` (string)
   * `resetOnCheckpoint` (bool): indicator if to reset this value to the previous state valid at the checkpoint (default true)
   * `isLocal` (bool): indicator if variable should be synced in multiplayer mode (default true)
