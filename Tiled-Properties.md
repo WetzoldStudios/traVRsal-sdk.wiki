@@ -20,6 +20,7 @@ Property types are stated behind each property. Enums are string properties.
 * `LightColor` (string): HTML color code
 * `Music` (string): music file to play when entering the zone, `[off]` to stop the current music
 * `MusicVolume` (float): adjustment to background music volume (relative to user settings), base value being 1
+* `NavigationToScenery` (bool): flag if the navmesh should connect the zone and the scenery (default false)
 * `NoAgents` (bool): flag if agents are prohibited from entering the zone
 * `NoSpawning` (bool): prohibit executing any spawn rules in this zone
 * `NoSpawning-[key]` (bool): prohibit executing spawn rule [key] in this zone
