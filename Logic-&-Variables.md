@@ -173,17 +173,36 @@ It will be necessary to declare the variable first in the `World.json` to ensure
 * `Tween Rotation`
 * `Tween Scale`
 
+**Strings**
+* `Concat String`
+* `Split String`
+* `Substring`
+
 **Variables**
+* `Constant Bool`
+* `Constant Int`
+* `Constant Float`
+* `Constant String`
 * `Get Bool Variable`
 * `Set Bool Variable`
+* `Get Int Variable`
+* `Set Int Variable`
+* `Get Float Variable`
+* `Set Float Variable`
+* `Get String Variable`
+* `Set String Variable`
 
 **Comparisons**
-* `Greater Than`
-* `Greater Equal`
-* `Less Than`
-* `Less Equal`
-* `Equal`
-* `Not Equal`
+* `Greater Than (Float)`
+* `Greater Equal (Float)`
+* `Less Than (Float)`
+* `Less Equal (Float)`
+* `Equal (Float)`
+* `Equal (Int)`
+* `Equal (String)`
+* `Not Equal (Float)`
+* `Not Equal (Int)`
+* `Not Equal (String)`
 * `And`
 * `Or`
 * `XOR`
