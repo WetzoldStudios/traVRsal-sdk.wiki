@@ -77,7 +77,7 @@ Although the Oculus Quest and especially the Quest 2 are very powerful devices, 
 * Use atlas textures
 * Reduce texture resolution
 * Reduce resolution of secondary textures (normal, metal...) even more
-* Reduce vertex count as much as possible
+* Reduce vertex count as much as possible and use LODs for hero objects or scenery
 * Set mesh compression to highest feasible level
 * Reduce number of lights and particle systems
 * Combine meshes, especially in sceneries
