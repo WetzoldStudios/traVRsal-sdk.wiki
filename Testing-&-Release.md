@@ -84,6 +84,13 @@ Although the Oculus Quest and especially the Quest 2 are very powerful devices, 
 
 For mesh combining and atlas creation there are many tools available on the asset store, e.g. [Easy Mesh Combiner MT](https://assetstore.unity.com/packages/tools/game-toolkits/easy-mesh-combiner-mt-scene-mesh-merge-atlasing-support-more-138805)
 
+### Performance Budget (rule of thumb)
+
+* Quest 1: 100K vertices
+* Quest 2: 200K vertices
+
+To check this, an easy approximation is to create an empty scene and drag in the scenery and prefabs you intend to use and check the Stats view of the Unity game window.
+
 ### Tooling
 
 To see the current FPS and other statistics the [Oculus Metrics Tool](https://developer.oculus.com/downloads/package/ovr-metrics-tool/) is a great help.
