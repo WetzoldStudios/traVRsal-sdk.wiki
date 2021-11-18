@@ -11,6 +11,7 @@ Property types are stated behind each property. Enums are string properties.
 * `AvailableTime` (int): time in seconds to complete a zone (no effect at 0 right now, but timer can be used in data binding)
 * `BackgroundColor` (string): HTML color code
 * `Chapter` (string): chapter to which the zone belongs
+* `CreateCheckpoint` (bool): create a manual checkpoint for that zone
 * `InvisibleGround` (bool): indicator if player should be safe from falling
 * `IsExit` (bool): indicator if this is an outro zone
 * `IsIntro` (bool): indicator if this is an intro zone, will not cause timer to start yet
