@@ -109,6 +109,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `Y` (float): vertical position in meters where object should be placed 
 * `Y` (int): vertical tile index (lowest is 0) where object should be placed 
 * `Y` (string): list of vertical tile indices to explicitly place objects multiple times vertically but intentionally leave some spots out, or `*` to spread over all tiles
+* `Waypoints` (string): comma-separated list of waypoints to move along (moving platforms, enemy behavior)
 
 # Maze
 
