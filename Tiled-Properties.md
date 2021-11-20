@@ -109,7 +109,6 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `Y` (float): vertical position in meters where object should be placed 
 * `Y` (int): vertical tile index (lowest is 0) where object should be placed 
 * `Y` (string): list of vertical tile indices to explicitly place objects multiple times vertically but intentionally leave some spots out, or `*` to spread over all tiles
-* `Waypoints` (string): comma-separated list of waypoints to move along (moving platforms, enemy behavior)
 
 # Maze
 
@@ -120,12 +119,18 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `ObjectKeys` (string): keys of object to be used for path mazes as ground tile. In case the list contains multiple objects, a random one is picked for each path segment.
 * `ObjectKeysFirst` (string): like `ObjectKeys` but applied to the very first tile along the path. Useful to have a stable first tile for respawn.
 
+# Enemies/Agents
+
+* `Speed` (float): speed of the agent
+* `Waypoints` (string): comma-separated list of waypoints to move along
+
 # Moving Platforms
 
 * `AutoMovement` (enum): None, PingPong, AutoReturn, ReturnToPlayer (default)
 * `Duration` (float): seconds it takes for the moving platform to get to the destination
 * `TargetFloor` (int): floor this platform should move to, range starting from 0 for ground floor and negative values for underground floors
 * `TargetLocation` (string): name of the zone this platform should move to
+* `Waypoints` (string): comma-separated list of waypoints to move along
 
 # Scenery
 
