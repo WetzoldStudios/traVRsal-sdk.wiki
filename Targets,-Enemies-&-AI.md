@@ -65,6 +65,8 @@ Using the `Waypoint` component (e.g. directly in the scenery or placed via Tiled
 
 # Waves
 
-Simple and complex spawning behavior at runtime can be done with the `Wave` component. Typical examples include wave shooters (e.g. zombies attacking) or rythm games (e.g. objects flying toward you).
+Simple and complex spawning behavior at runtime can be done with the `Wave` component. Typical examples include wave shooters (e.g. zombies attacking) or rythm games (e.g. objects flying toward you) but could also be something like interactable stones falling from the cave ceiling every now and then.
 
 A single wave consists of a spawn pattern and associated spawn rules that define which, where and how objects should be created. Through events waves can be chained.
+
+When spawning into `Sockets`, a never ending supply of a required object can be guaranteed since as soon as the object in the socket is removed, another one will be spawned.
