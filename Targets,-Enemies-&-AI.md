@@ -62,3 +62,9 @@ This will cause the agent to navigate through the world on its own, also crossin
 ## Waypoints
 
 Using the `Waypoint` component (e.g. directly in the scenery or placed via Tiled) named locations can be specified. `EnemyBehavior` (and also moving platforms) will optionally accept a comma-separated list of waypoint names to move along.
+
+# Waves
+
+Simple and complex spawning behavior at runtime can be done with the `Wave` component. Typical examples include wave shooters (e.g. zombies attacking) or rythm games (e.g. objects flying toward you).
+
+A single wave consists of a spawn pattern and associated spawn rules that define which, where and how objects should be created. Through events waves can be chained.
