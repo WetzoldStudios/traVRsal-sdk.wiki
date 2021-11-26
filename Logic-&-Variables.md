@@ -15,7 +15,10 @@ A variety of high-level logic components are already included. Many of these exp
 * `DamageInflictor`: Specifies that the object can damage something else and how much damage it will deal.
 * `DataBinding`: Assigns data dyamically to UI elements.
 * `Delay`: Waits for a given period and then calls the specified events.
+* `Destroy`: Destructs a game object after a given period of time.
 * `EnemyBehavior`: Defines complex state based (scan, investigate, engage) behavior for enemies. Will use different attached `BulletHellManager` components per state and supports dealing proximity damage. Can track a player (e.g. a turret). Also used to define the movement behavior of mobile enemies.
+* `EnvironmentRetriction`: Checks for the current runtime, memory and performance capabilities and allows to react to the result, e.g. to remove expensive objects.
+* `HideOnProximity`: Sets the visibility of a managed game object depending on the proximity with another one.
 * `ImageAssignment`: Loads an image at runtime from the world or a URL.
 * `ItemTooltip`: Shows a tooltip explaining an item upon first grab.
 * `Mover`: Moves an object, either automatically or upon variable changes.
@@ -29,7 +32,7 @@ A variety of high-level logic components are already included. Many of these exp
 * `ReturnToPosition`: Deprecated
 * `Rotator`: Rotates an object, either automatically or upon variable changes.
 * `Scaler`: Scales an object, either automatically or upon variable changes.
-* `SetVariable`: Bind events to variables (ReachedMin, ReachedMax, Toggle) and/or set other variables depending on the input variable. Optionally plays sound.
+* `SetVariable`: Binds events to variables (ReachedMin, ReachedMax, Toggle) and/or set other variables depending on the input variable. Can also be colled in events to manipulate named variables directly. Optionally plays sound.
 * `Shield`: Adds additional protection to a damageable. Will generate shield types which can only be destroyed with the correct weapon. Optional regeneration.
 * `StateChanger`: Sets the object into an alternative state for a given duration, altering components and materials.
 * `TextureCompressor`: Compresses all textures on the game object and its children at runtime.
@@ -37,6 +40,7 @@ A variety of high-level logic components are already included. Many of these exp
 * `TransformAligner`: Keeps another object aligned to this one with a given offset.
 * `TriggerReactor`: Triggers an attached variable and can play audio or TTS when an object with a specific tag (e.g. the player) enters a physics trigger.
 * `VariableListener`: Allows reacting to variable changes in multiple ways. Assignments_Only: Enable/Disable Game Objects, Components and/or colliders. Call_Reactors: Trigger all variable reactor components in child hierarchy. Activate_Object: Activate/Deactivate target/self. Activate_Component: Enable/Disable target component. 
+* `Wave`: Allows to spawn objects regularly and in patterns to create enemy waves or any other pattern based behavior like rythm games. Allows to use the full power of spawn rules at runtime.
 * `WorldStateReactor`: Enable specified components after the world has been loaded (useful for navigation agents or other components sensitive to incomplete world state)
 * `ZoneRestriction`: Enable specified game objects and/or components only if the player is in the same zone (useful for Text Mesh Pro due to transparency issues or other objects with custom shaders).
 
