@@ -55,6 +55,10 @@ Adding the component `Projectile Shooter` will cause an enemy to shoot at the pl
 These types of enemies are also called `Agents`. In order to make an agent move two steps are needed:
 
 * `Nav Mesh Agent`: add this component with default settings and initially deactivated (to work-around placement issues)
-* `Enemy Behavior`: select a `Movement Type` (Random) 
+* `Enemy Behavior`: select a `Movement Type` (Random, Waypoints) 
 
 This will cause the agent to navigate through the world on its own, also crossing zones. It is possible to restrict the zones it will navigate into by setting the `NoAgents` property on zone level.
+
+## Waypoints
+
+Using the `Waypoint` component (e.g. directly in the scenery or placed via Tiled) named locations can be specified. `EnemyBehavior` (and also moving platforms) will optionally accept a comma-separated list of waypoint names to move along.
