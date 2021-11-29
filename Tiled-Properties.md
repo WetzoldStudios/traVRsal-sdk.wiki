@@ -33,7 +33,8 @@ Property types are stated behind each property. Enums are string properties.
 * `Speak` (string): text to be spoken by TTS
 * `RandomSkybox` (string): random material to be used from a comma-separated list
 * `Skybox` (string): material to be used, there are many reusable skyboxes available, see the [list here](https://wetzoldstudios.github.io/traVRsal-worlds/Skybox/)
-* `SkyboxRotation` (string): Rotation (x;y;z) in degrees of the skybox
+* `SkyboxPosition` (string): Position (x;y;z) of the skybox (measured in number of tiles)
+* `SkyboxRotation` (string): Rotation (x;y;z) of the skybox in degrees 
 * `TimeResetMode` (enum): behaviour when the remaining time for zones with `AvailableTime` should be reset: OnZoneEntryAndDeath (default), OnZoneEntry
 * `Variable` (string): name of variable(s) to trigger when entering the zone
 * `Virtual` (bool): indicator if this is just a template zone facilitating world construction that will not appear as a playable zone (e.g. labyrinth blueprints)
