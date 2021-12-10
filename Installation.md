@@ -8,11 +8,11 @@ It's typically best to start with downloading Tiled, Unity and the traVRsal stud
   * It's typically best to restart the PC once to have all paths register correctly
 * Unity
   * If you have not installed Unity Hub already do so from the [download page](https://unity3d.com/get-unity/download)
-  * Inside Unity Hub install the latest `Unity 2021.1` version
+  * Inside Unity Hub install the latest `Unity 2022.1` version
   * Add the Android and the IL2CPP Windows modules
   * Create a new empty project from template `Universal Render Pipeline` to contain your worlds and save it
 * Tilemap Editor
-  * Install `Tiled` from [itch.io](https://thorbjorn.itch.io/tiled) (free, version 1.6 at time of writing, newer versions typically work just fine)
+  * Install `Tiled` from [itch.io](https://thorbjorn.itch.io/tiled) (free, version 1.7 at time of writing, newer versions typically work just fine)
 * traVRsal studio
   * Download the latest version from the [release page](https://github.com/WetzoldStudios/traVRsal-sdk/releases)
   * Expand the zip file into any directory with easy write access (e.g. C:\traVRsal, but not C:\Programs\....)
