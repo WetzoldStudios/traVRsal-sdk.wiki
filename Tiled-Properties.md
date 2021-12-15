@@ -78,6 +78,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `Image` (string): name (inside World/Images folder) or URL of image to assign
 * `ImageOrder-?` (int): order in which images should be assigned, requires named object identifier (for ?), sockets will inherit this property to spawned objects (e.g. ImageOrder-Front=1, all images with order=0 will be loaded first)
 * `ImagePool` (string): either name of image to assign or `[variable]` indicating to use the assigned variable (most used for combos)
+* `LoadWorld` (string): load the specified world and switch to it
 * `MatchPosition` (string): causes placement at the exact same coordinates as another named object in a specific zone has been placed, e.g. MyZone1-Door
 * `Materials` (string): Materials to be assigned to objects
 * `MaxScale` (float): Limit scaling of an object with the tile size (e.g. 100cm tile size compared to the internal default size of 50cm would be an applied scale of 2)
