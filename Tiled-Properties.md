@@ -96,6 +96,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `ScaleRandomly` (string): Scale object randomly in the range (x;y;z) (e.g. (20;0;20) to add a random scale of -10 to 10 to x and z)
 * `SkipOccupied` (string): object key of the object that should block tile placement of this one
 * `Snap` (bool): indicator if object should be snapped to the nearest wall it faces (will only work on walls very close to current tile)
+* `Socket` (bool): indicator if object should be placed into a socket (e.g. restricted with `ValidSockets` attribute)
 * `StretchToCeiling` (bool): indicator if object should be scaled all the way up
 * `Text` (string): override for the text of a TextMeshPro component inside the object
 * `TriggerTheater` (bool): indicator if upon interaction (button) a switch to 360° movie theater mode should be done
