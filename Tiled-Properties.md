@@ -12,6 +12,7 @@ Property types are stated behind each property. Enums are string properties.
 * `BackgroundColor` (string): HTML color code
 * `Chapter` (string): chapter to which the zone belongs
 * `CreateCheckpoint` (bool): create a manual checkpoint for that zone
+* `FogDensity` (float): value between 0 and 1 for global fog, typically uses rather low values (e.g. 0.015)
 * `InvisibleGround` (bool): indicator if player should be safe from falling
 * `IsExit` (bool): indicator if this is an outro zone
 * `IsIntro` (bool): indicator if this is an intro zone, will not cause timer to start yet
