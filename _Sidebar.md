@@ -12,6 +12,7 @@ How-To's
 * [Locomotion](Locomotion)
 * [Journeys](Journeys)
 * [Spawning](Spawning)
+* [Audio](Audio)
 * [Shaders & Materials](Shaders-&-Materials)
 * [Logic & Variables](Logic-&-Variables)
 * [Interactions](Interactions)
