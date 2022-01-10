@@ -154,6 +154,7 @@ There are many sections that can be used. Non are mandatory though.
   * `value` (string)
   * `targetCount` (int)
   * `behaviour` (enum): Unrestricted (default), Change_Higher, Change_Lower
+  * `cooldown` (float): minimum delay in seconds (default 0) until variable can be changed again
   * `imageFolder` (string)
   * `resetOnCheckpoint` (bool): indicator if to reset this value to the previous state valid at the checkpoint (default true)
   * `isLocal` (bool): indicator if variable should be synced in multiplayer mode (default true)
