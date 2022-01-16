@@ -6,7 +6,7 @@ Property types are stated behind each property. Enums are string properties.
 
 # Zone (Tilemap)
 
-* `AmbientColor` (string): HTML color code
+* `AmbientColor` (string): HTML color code of the always visible lighting, even if the main light is turned off
 * `AudioEffect` (string): audio file to play upon entering zone from `Effects` folder
 * `AvailableTime` (int): time in seconds to complete a zone (no effect at 0 right now, but timer can be used in data binding)
 * `BackgroundColor` (string): HTML color code of the scene background in case no skybox is set
