@@ -4,6 +4,15 @@ All materials must be URP compatible. If they appear pink in the editor, run the
 
 All shaders of non-moving objects will at runtime be switched to `URP/Simple Lit`. Moving objects will use the `MRTK/Standard Shader`. It is recommendable to use these already during object creation in your world if you see discrepancies while testing.
 
+# Lighting
+
+Due to performance there is only one main directional light and ambient lighting. The main light uses pixel lighting. There are no shadows. Additional point lights can be used, but they will use vertex lighting. If light is distributed too broadly, geometry can be subdivided to get better lighting behavior.
+
+* To set the main light, the properties `LightColor` and `LightIntensity` on zone level can be used.
+* The ambient light is governed through `AmbientColor` and defines the "base" light that is always on even if the main light is turned off. It mixes with the main light.
+* The `BackgroundColor` defines the back plate for the scene if no skybox is used
+* Colors are defined in (HEX format)[https://www.w3schools.com/colors/colors_picker.asp] (e.g. #FFFFFF)
+
 # Transparency
 
 Materials with shaders using transparency are not supported out of the box and will render incorrectly (with transparency disabled, typically resulting in a white background). The main reason for missing support is that transparent shaders are not visible through portals.
@@ -12,14 +21,6 @@ There is a workaround for use-cases that allow such level design:
 
 * Disable `Adjust Materials` in the `Extended Attributes`: this will make the objects ALWAYS visible even if not in the zone, but they will be rendered with transparency
 * Add a `Zone Restriction` component to make the objects only appear when inside their zone: this can lead to pop-in effects
-
-# Lighting
-
-Due to performance there is only one main directional light and ambient lighting. The main light uses pixel lighting. There are no shadows. Additional point lights can be used, but they will use vertex lighting. If light is distributed too broadly, geometry can be subdivided to get better lighting behavior.
-
-* To set the main light, the properties `LightColor` and `LightIntensity` on zone level can be used.
-* The ambient light is governed through `AmbientColor` and defines the "base" light that is always on even if the main light is turned off. It mixes with the main light.
-* The `BackgroundColor` defines the back plate for the scene if no skybox is used
 
 # Render Queue
 
