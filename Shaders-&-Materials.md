@@ -11,7 +11,7 @@ Due to performance there is only one main directional light and ambient lighting
 * To set the main light, the properties `LightColor` and `LightIntensity` on zone level can be used.
 * The ambient light is governed through `AmbientColor` and defines the "base" light that is always on even if the main light is turned off. It mixes with the main light.
 * The `BackgroundColor` defines the back plate for the scene if no skybox is used
-* Colors are defined in (HEX format)[https://www.w3schools.com/colors/colors_picker.asp] (e.g. #FFFFFF)
+* Colors are defined in [HEX format](https://www.w3schools.com/colors/colors_picker.asp) (e.g. #FFFFFF)
 
 # Transparency
 
