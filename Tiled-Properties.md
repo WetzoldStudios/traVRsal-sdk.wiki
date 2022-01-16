@@ -9,7 +9,7 @@ Property types are stated behind each property. Enums are string properties.
 * `AmbientColor` (string): HTML color code
 * `AudioEffect` (string): audio file to play upon entering zone from `Effects` folder
 * `AvailableTime` (int): time in seconds to complete a zone (no effect at 0 right now, but timer can be used in data binding)
-* `BackgroundColor` (string): HTML color code
+* `BackgroundColor` (string): HTML color code of the scene background in case no skybox is set
 * `Chapter` (string): chapter to which the zone belongs
 * `CreateCheckpoint` (bool): create a manual checkpoint for that zone
 * `FogDensity` (float): value between 0 and 1 for global fog, typically uses rather low values (e.g. 0.015)
