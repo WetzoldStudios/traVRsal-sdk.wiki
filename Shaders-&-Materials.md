@@ -17,6 +17,10 @@ There is a workaround for use-cases that allow such level design:
 
 Due to performance there is only one main directional light and ambient lighting. The main light uses pixel lighting. There are no shadows. Additional point lights can be used, but they will use vertex lighting. If light is distributed too broadly, geometry can be subdivided to get better lighting behavior.
 
+* To set the main light, the properties `LightColor` and `LightIntensity` on zone level can be used.
+* The ambient light is governed through `AmbientColor` and defines the "base" light that is always on even if the main light is turned off. It mixes with the main light.
+* The `BackgroundColor` defines the back plate for the scene if no skybox is used
+
 # Render Queue
 
 The engine will determine the render queue automatically. There are very few boundary conditions when this needs to be influenced. Setting the game 
