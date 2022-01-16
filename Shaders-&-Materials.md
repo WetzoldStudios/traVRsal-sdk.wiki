@@ -13,10 +13,13 @@ There is a workaround for use-cases that allow such level design:
 * Disable `Adjust Materials` in the `Extended Attributes`: this will make the objects ALWAYS visible even if not in the zone, but they will be rendered with transparency
 * Add a `Zone Restriction` component to make the objects only appear when inside their zone: this can lead to pop-in effects
 
+# Lighting
+
+Due to performance there is only one main directional light and ambient lighting. The main light uses pixel lighting. There are no shadows. Additional point lights can be used, but they will use vertex lighting. If light is distributed too broadly, geometry can be subdivided to get better lighting behavior.
+
 # Render Queue
 
-The engine will determine the render queue automatically. There are very few boundary conditions when this needs to be influenced. Setting the game object layer to `Always In Front` will force the object to be always drawn above portals. This is useful e.g. for scenery objects acting as floors.
-
+The engine will determine the render queue automatically. There are very few boundary conditions when this needs to be influenced. Setting the game 
 # Custom Shaders
 
 It is possible to use custom shaders. There are two cases:
