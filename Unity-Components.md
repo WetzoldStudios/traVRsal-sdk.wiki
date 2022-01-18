@@ -4,10 +4,11 @@ While C# scripts are not possible, many components can be used freely to add beh
 
 # Supported Components
 
-* Default Unity 2020.1: no restrictions
+* Default Unity 2021.1: no restrictions
   * Unity NavMesh Components
   * TextMesh Pro
   * ProBuilder
+  * Visual Scripting
   * XR Toolkit
 * [Flow Canvas](https://assetstore.unity.com/packages/tools/visual-scripting/flowcanvas-33903): creating logic with Flow Canvas will allow you to use many additional nodes and arbitrary C# functionality not available in the simplified XNode version
 * Living Particles
