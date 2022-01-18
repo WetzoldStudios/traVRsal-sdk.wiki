@@ -139,6 +139,7 @@ A powerful node-based logic system can be used to create complex logic. Two syst
 
 * Flow Canvas: needs to be purchases separately, provides access to nearly all functions of Unity
 * XNode: included in SDK, provides a big number of nodes to create logic
+* Unity Visual Scripting: powerful and free, experimental state, no access to traVRsal variables yet
 
 ## Flow Canvas Hints
 
