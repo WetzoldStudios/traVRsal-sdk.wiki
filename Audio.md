@@ -10,7 +10,7 @@ By default the description of the world will be spoken using the default voice-o
 
 ### Setup
 
-* Sign-up for 1h of free credits: [My special referral link](https://replicastudios.com/account/signup?referral_code=qaQwj5dn)
+* Sign-up for 1h (instead of 30min) of free credits: [My special referral link](https://replicastudios.com/account/signup?referral_code=qaQwj5dn)
 * Install their Unity plugin into your Unity project, you should see a "Connected" indicator in the replica studio
 
 ### Usage
