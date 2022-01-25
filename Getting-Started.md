@@ -20,12 +20,13 @@ Underneath are multiple folders, each with a special purpose. The folder names a
 
 * `Audio/Effects`: sound effect files to be played ad-hoc
 * `Audio/Music`: music files to be played in the background
+* `Audio/Voice`: voice-over files
 * `Data`: map files for the zones, an optional `Config.world` file listing all the map files in use
 * `Images`: images and textures used when direct image references are possible in a world
-* `Logic`: Logic graphs of `XNode` and `Flow Canvas`
-* `Materials`: Shaders and materials
-* `Pieces`: Object prefabs and meshes
-* `Sceneries`: Scenery prefabs
+* `Logic`: logic graphs of `XNode` and `Flow Canvas`
+* `Materials`: shaders and materials
+* `Pieces`: object prefabs and meshes
+* `Sceneries`: scenery prefabs
 
 You can store files referenced by the items in folders somewhere outside the `Worlds` folder if wanted. Due to the reference they will still be pulled into the final package correctly. An example would be image files for materials, where the material file must be in the `Materials` folder but the images can be anywhere.
 
@@ -41,7 +42,7 @@ The top bar contains all main functions to add additional overlays, switch the p
 
 The bar on the left-hand side shows data about the world, the current zone and floor, as well as the layers (which correspond to the layers in the Tiled map files and spawn rules) and variables. Layers can be toggled on and off. Try it out! Variables support the same, providing a convenient way to test logic without having to interact with objects (e.g. buttons) all the time.
 
-The bottom of the screen will show if there are any errors or warnings that you need to take care of (traVRsal will detect more than 70 different issues). Errors must always be resolved. Warnings can also happen if for example spawn rules do not find a fitting target. Depending on your world, this might not be an issue. 
+The bottom of the screen will show if there are any errors or warnings that you need to take care of (traVRsal will detect more than 170 different issues). Errors must always be resolved. Warnings can also happen if for example spawn rules do not find a fitting target. Depending on your world, this might not be an issue. 
 
 One warning will initially be shown stating that the world has not been packaged yet. Let's get to this now.
 
@@ -121,9 +122,9 @@ The reason is different: the engine does not know the height yet of the object a
 
 The door does not open anymore though when toggling the variable in the traVRsal studio since our own door does not come with any behaviors yet. Let's start with a pre-made component we can customize and afterwards add some custom nodes as well.
 
-Open the `MyDoor` prefab and click on `Add Component` on the root object. Under `Scripts/traVRsal.SDK` all packaged components are shown. Select `AnimationTrigger` and enter `(0,2,0)` for the direction. Add a second component `VariableListener` to make sure our door listens to all variable changes and select `CALL_REACTORS` as action. Package and voila. The door moves up and down depending on the state of the variable.
+Open the `MyDoor` prefab and click on `Add Component` on the root object. Under `Scripts/traVRsal.SDK` all packaged components are shown. Select `Mover` and enter `(0,2,0)` for the direction. Add a second component `VariableListener` to make sure our door listens to all variable changes and select `CALL_REACTORS` as action. Package and voila. The door moves up and down depending on the state of the variable.
 
-Now the node-based approach. Delete both components again and add an `X Node Graph` instead. In the `Logic` folder of the world, right click and select `Create > traVRsal > Logic Graph`. This will create an asset that can actually be reused across multiple objects now. Name it `Door`. In the node canvas right-click and select `Events > On Variable Change`. Enter` door` as the `Var Name`. Drag a connector line from `On Change` to somewhere on the canvas and select `Flow > Switch Condition`. Connect the `Bool Value` to `Condition`. From `If True` drag again and select `Objects > Tween Position`. For `Pos` enter `(0, 2, 0)`, for `Duration` set `3` and activate `Relative`. Create another `Tween Position` node by dragging from `If False` and use the same settings except for `Pos` use `(0, -2, 0)` and optionally set a shorter `Duration` of `0.5` to add some drama. Assign the graph to the `X Node Graph` of the `MyDoor` and package. Voila, the door moves as before, but now with custom nodes that can be tweaked in many details.
+Now the node-based approach. Delete both components again and add an `X Node Graph` instead. In the `Logic` folder of the world, right click and select `Create > traVRsal > Logic Graph`. This will create an asset that can actually be reused across multiple objects now. Name it `Door`. In the node canvas right-click and select `Events > On Bool Variable Change`. Enter` door` as the `Var Name`. Drag a connector line from `On Change` to somewhere on the canvas and select `Flow > Switch Condition`. Connect the `Bool Value` to `Condition`. From `If True` drag again and select `Objects > Tween Position`. For `Pos` enter `(0, 2, 0)`, for `Duration` set `3` and activate `Relative`. Create another `Tween Position` node by dragging from `If False` and use the same settings except for `Pos` use `(0, -2, 0)` and optionally set a shorter `Duration` of `0.5` to add some drama. Assign the graph to the `X Node Graph` of the `MyDoor` and package. Voila, the door moves as before, but now with custom nodes that can be tweaked in many details.
 
 ## Procedural Labyrinths
 
