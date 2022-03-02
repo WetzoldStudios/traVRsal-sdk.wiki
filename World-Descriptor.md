@@ -91,6 +91,10 @@ There are many sections that can be used. Non are mandatory though.
 * `defaultSkybox` (string): material to applied as skybox if none is specified, can be a list of items where one will be picked at random for each zone
 * `firstSkyboxInIntro` (bool): indicator if intro should use menu skybox or already first game skybox (default false)
 * `lastSkyboxInOutro` (bool): indicator if outro should use menu skybox or skybox of the last zone (default false)
+* `autoCheckpoints` (bool): will place checkpoints at the beginning of each zone, resulting in a zone reset upon death (default false)
+* `loadingMusicVolume` (float): volume of music while world is being loaded (default 1)
+* `createIntro` (bool): will cause the player to start in a menu-like zone to position him correctly before entering the world (default true)
+* `deathSound` (string): sound to play at death
 * `qualityRules` (array): one or more blocks of rules to override specific quality settings device-specific
   * `restrictions` (string array): LowMemory, LowQuality; prefixing restrictions with `!` will negate the meaning
   * `overrideRenderScale` (bool): indicator if to override the render scale
@@ -136,9 +140,6 @@ There are many sections that can be used. Non are mandatory though.
 
 * `measures` (array): measures (default Time & Distance) to be shown on Game Over overview screen (possible: Time, Distance, Deaths, Points, Targets, Accuracy)
 * `enableChallenges` (bool): indicator if players should be able to post and play challenges by other players (default true)
-* `autoCheckpoints` (bool): will place checkpoints at the beginning of each zone, resulting in a zone reset upon death (default false)
-* `createIntro` (bool): will cause the player to start in a menu-like zone to position him correctly before entering the world (default true)
-* `deathSound` (string): sound to play at death
 
 ```json
 "measures": [
