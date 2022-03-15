@@ -18,6 +18,7 @@ A variety of high-level logic components are already included. Many of these exp
 * `Destroy`: Destructs a game object after a given period of time.
 * `EnemyBehavior`: Defines complex state based (scan, investigate, engage) behavior for enemies. Will use different attached `BulletHellManager` components per state and supports dealing proximity damage. Can track a player (e.g. a turret). Also used to define the movement behavior of mobile enemies.
 * `EnvironmentRetriction`: Checks for the current runtime, memory and performance capabilities and allows to react to the result, e.g. to remove expensive objects.
+* `GlobalFeatures`: Contains many methods that can be called from events to perfrom more high level actions (loading a new world, changing the lighting, changing the music...)
 * `HideOnProximity`: Sets the visibility of a managed game object depending on the proximity with another one.
 * `ImageAssignment`: Loads an image at runtime from the world or a URL.
 * `ItemTooltip`: Shows a tooltip explaining an item upon first grab.
