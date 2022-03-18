@@ -36,6 +36,7 @@ Property types are stated behind each property. Enums are string properties.
 * `Skybox` (string): material to be used, there are many reusable skyboxes available, see the [list here](https://wetzoldstudios.github.io/traVRsal-worlds/Skybox/)
 * `SkyboxPosition` (string): Position (x;y;z) of the skybox (measured in number of tiles)
 * `SkyboxRotation` (string): Rotation (x;y;z) of the skybox in degrees 
+* `Tag` (string): Optional tag to be used later, e.g. in spawn rules as a filter
 * `TimeResetMode` (enum): behaviour when the remaining time for zones with `AvailableTime` should be reset: OnZoneEntryAndDeath (default), OnZoneEntry
 * `Variable` (string): name of variable(s) to trigger when entering the zone
 * `Virtual` (bool): indicator if this is just a template zone facilitating world construction that will not appear as a playable zone (e.g. labyrinth blueprints)
@@ -159,5 +160,6 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `RandomMusic` (string): a comma-separated list of music files where one will be picked to play when entering the transition
 * `Reactivatable` (bool): indicator of transition can be reactivated by entering a specific zone that has `ReactivateTransitions` set
 * `Speak` (string): text to be spoken by TTS
+* `Tag` (string): Optional tag applied to all maze zones if any, to be used later, e.g. in spawn rules as a filter
 * `TargetZone` (string): name of a zone to enter when crossing a transition, `[exit]` is a special zone name marking the exit of the world
 * `Variable` (string): name of variable that determines if portal should be accessible or not
