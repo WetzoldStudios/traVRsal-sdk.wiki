@@ -4,7 +4,7 @@ Logic is what makes the experience tick, unique and interesting. Everything that
 
 # Ready-Made Logic Scripts
 
-A variety of high-level logic components are already included. Many of these expose events so that they can easily be chained together and complex logic created. Components marked with VL require a `Variable Listener` component on same or higher level):
+A variety of high-level logic components are already included. Many of these expose events so that they can easily be chained together to create complex logic. Components marked with VL require a `Variable Listener` component on same or higher level):
 
 * `AnimatorTrigger` (VL): Will set parameters of an animator upon variable changes.
 * `AudioPlayer` (VL): Will play audio files or change the background music upon variable changes.
