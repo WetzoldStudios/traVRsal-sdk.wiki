@@ -39,7 +39,7 @@ A variety of high-level logic components are already included. Many of these exp
 * `TextureCompressor`: Compresses all textures on the game object and its children at runtime.
 * `TimeManipulator`: Slows down game time for a specified period of time. Usually triggered through a Variable Action component.
 * `TransformAligner`: Keeps another object aligned to this one with a given offset.
-* `TriggerReactor`: Triggers an attached variable and can play audio or TTS when an object with a specific tag (e.g. the player) enters a physics trigger.
+* `TriggerReactor`: Triggers an attached variable and can play audio or TTS when an object with a specific tag (e.g. the player) enters a physics trigger. Will optionally validate if another variable is set and only pass if true and also supports delayed activation.
 * `VariableListener`: Allows reacting to variable changes in multiple ways. Assignments_Only: Enable/Disable Game Objects, Components and/or colliders. Call_Reactors: Trigger all variable reactor components in child hierarchy. Activate_Object: Activate/Deactivate target/self. Activate_Component: Enable/Disable target component. 
 * `Wave`: Allows to spawn objects regularly and in patterns to create enemy waves or any other pattern based behavior like rythm games. Allows to use the full power of spawn rules at runtime.
 * `WorldStateReactor`: Enable specified components after the world has been loaded (useful for navigation agents or other components sensitive to incomplete world state)
@@ -66,6 +66,8 @@ Some variables are already pre-defined. These are:
 * Putting `[local]` anywhere into the name will mark this variable as a local variable. The `[local]` tag will automatically be stripped so it can also be used without the tag later.
 * All variables consisting of exactly 2 components (separated by a -) will be set to local automatically
 * `?` can be used inside a three part variable (separated by -, e.g. combo-door-?) which will lead to `?` being replaced by automatically incrementing numbers and a new two-part variable being created (e.g. combo-door)
+* Naming a variable `+` will result in a temporary boolean variable which is true, useful e.g. in validation conditions to always pass
+* Naming a variable `-` will result in a temporary boolean variable which is false, useful e.g. in validation conditions to always fail
 
 ## Combination Variables
 
