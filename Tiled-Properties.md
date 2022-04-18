@@ -105,6 +105,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `TriggerTheater` (bool): indicator if upon interaction (button) a switch to 360° movie theater mode should be done
 * `TriggerVariable` (string): name of variable to trigger on a damageable
 * `Type` (string): explicit type override for a tile to use instead of original defined one
+* `ValidationCondition` (string): name of variable that needs to be true in order for validation to pass (e.g. in TriggerReactor)
 * `ValidSockets` (string): optional placement restriction, list of possible socket types the object can be put in, will ignore Tiled placement and move item directly to socket position
 * `Variable` (string): name of variable to associate with the object (short-hand notation for channel 0)
 * `Variable-[channel]` (string): name of variable of the appropriate channel (starting at 0) to associate with the object
