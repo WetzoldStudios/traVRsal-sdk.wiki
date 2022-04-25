@@ -31,7 +31,7 @@ It is possible to use custom shaders. There are two cases:
 
 ## All-Purpose (Stencilized)
 
-Due to the nature of the impossible spaces with overlapping zones, all shaders that should be visible through a portal must be non-transparent and have stencil support with the predefined properties below:
+Due to the nature of the impossible spaces with overlapping zones, all shaders that should be visible through a portal must be **non-transparent** and have stencil support with the predefined properties below:
 
 ```
 [IntRange] _StencilReference("Stencil Reference", Range(0, 255)) = 0
@@ -50,6 +50,8 @@ Stencil {
     WriteMask[_StencilWriteMask]
 }
 ```
+
+There is an experimental helper function to "stencilize" any URP shader automatically. Simply select the shader and run `traVRsal/Utilities/Add Stencil Support` (make a backup first). This will add the above snippets automatically.
 
 ## Special-Purpose
 
