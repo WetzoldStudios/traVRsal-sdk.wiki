@@ -35,7 +35,9 @@ A variety of high-level logic components are already included. Many of these exp
 * `Scaler`: Scales an object, either automatically or upon variable changes.
 * `SetVariable`: Binds events to variables (ReachedMin, ReachedMax, Toggle) and/or set other variables depending on the input variable. Can also be colled in events to manipulate named variables directly. Optionally plays sound.
 * `Shield`: Adds additional protection to a damageable. Will generate shield types which can only be destroyed with the correct weapon. Optional regeneration.
+* `SpeechPlayer`: Plays audio files with events for chaining upon completion.
 * `StateChanger`: Sets the object into an alternative state for a given duration, altering components and materials.
+* `StoryPlayer`: Starts a story playback.
 * `TextureCompressor`: Compresses all textures on the game object and its children at runtime.
 * `TimeManipulator`: Slows down game time for a specified period of time. Usually triggered through a Variable Action component.
 * `TransformAligner`: Keeps another object aligned to this one with a given offset.
