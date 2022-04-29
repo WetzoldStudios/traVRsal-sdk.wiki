@@ -1,10 +1,19 @@
 # Introduction
 
-Testing a world during development can be done in multiple ways. Using the traVRsal studio on PC will allow to see the world under construction with instant updates upon any change in either Unity or Tiled. This should be the default way of working.
+Worlds have a lifecycle attached to them. This ranges from:
 
-Once testing is done the world can be released to other players.
+* initial development alone
+* involving co-developers
+* having early testers in a closed environment
+* making the workd available to all
+* updating a live world
+* adding new chapters
+* monetizing the world or chapters
+* deprecate and delete it
 
 # Testing
+
+Testing a world during development can be done in multiple ways. Using the traVRsal studio on PC will allow to see the world under construction with instant updates upon any change in either Unity or Tiled. This should be the default way of working.
 
 ## Third Person
 
