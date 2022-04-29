@@ -109,3 +109,13 @@ Please contact Robert via Discord to discuss the procedure to release a new worl
 * Scalability to different play sizes (test with various play-areas or set a fixed tile count)
 * Settings & Achievements (define hand huds & measures)
 * Diversity (range of NPCs, appealing to all audiences...)
+
+# Monetization
+
+It is possible to sell worlds. This is in early Alpha and can be tested upon request. The following models are available:
+
+* Sell full world
+* Sell individual chapters
+* Provide one or more free sample chapters and sell remainder, either full or individually
+
+Sales will happen as in-app-purchases credited to the traVRsal platform. Payouts are then done for world creators following certain rules. The concrete legal documents will be published once finalized.
