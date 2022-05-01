@@ -58,7 +58,8 @@ More complex objects can expose multiple reactions. Example elevator: one variab
 Some variables are already pre-defined. These are:
 
 * `lights` (bool): state of main light
-* `Chapter_KEY` (bool): indication of unlock state of each chapter in case chapters are used
+* `ChapterPurchased_KEY` (bool): indication of purchase state of each chapter in case chapters are sold
+* `ChapterUnlocked_KEY` (bool): indication of unlock state of each chapter in case chapters are used
 * `ZoneTimer_[zone]` (float): continuously counting from 0 to 1 in case a zone defines `AvailableTime`
 
 ## Naming
