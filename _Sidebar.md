@@ -8,9 +8,8 @@ First Steps
 
 How-To's
 * [World Metadata](World-Metadata)
-* [Creating Zones](Creating-Zones)
+* [Zones & Journeys](Zones-&-Journeys)
 * [Locomotion](Locomotion)
-* [Journeys](Journeys)
 * [Spawning](Spawning)
 * [Audio](Audio)
 * [Shaders & Materials](Shaders-&-Materials)
