@@ -11,7 +11,7 @@ How-To's
 * [Zones & Journeys](Zones-&-Journeys)
 * [Locomotion](Locomotion)
 * [Spawning](Spawning)
-* [Audio](Audio)
+* [Audio & Stories](Audio-&-Stories)
 * [Shaders & Materials](Shaders-&-Materials)
 * [Logic & Variables](Logic-&-Variables)
 * [Interactions](Interactions)
