@@ -45,7 +45,7 @@ A variety of high-level logic components are already included. Many of these exp
 * `VariableListener`: Allows reacting to variable changes in multiple ways. Assignments_Only: Enable/Disable Game Objects, Components and/or colliders. Call_Reactors: Trigger all variable reactor components in child hierarchy. Activate_Object: Activate/Deactivate target/self. Activate_Component: Enable/Disable target component. 
 * `Wave`: Allows to spawn objects regularly and in patterns to create enemy waves or any other pattern based behavior like rythm games. Allows to use the full power of spawn rules at runtime.
 * `WorldStateReactor`: Enable specified components after the world has been loaded (useful for navigation agents or other components sensitive to incomplete world state)
-* `ZoneRestriction`: Enable specified game objects and/or components only if the player is in the same zone (useful for Text Mesh Pro due to transparency issues or other objects with custom shaders).
+* `ZoneRestriction`: Enable specified game objects and/or components only if the player is in the same (or specified) zone. Useful for triggering stories or because of Text Mesh Pro due to transparency issues or other objects with custom shaders.
 
 # Variables
 
