@@ -29,6 +29,9 @@ There are special commands which can be used to trigger behavior or wait on cert
 * `[pause:X]`: Pause for X seconds, e.g. [pause:2.5]
 * `[waitforzone:X]`: Wait until player reaches specified zone, e.g. [waitforzone:ServiceElevator]
 * `[waitforvariable:X]`: Wait until specified variable becomes true, e.g. [waitforvariable:StartElevator]
+* `[setvariable:X:value]`: Sets a (bool only for now) variable to a new value, e.g. [setvariable:StartElevator]
+* `[incvariable:X]`: Increases a numeric variable by 1, e.g. [incvariable:ElevatorFloor]
+* `[decvariable:X]`: Decreases a numeric variable by 1, e.g. [decvariable:ElevatorFloor]
 * `//`: Comment line, will be ignored
 
 Example world.json segment:
