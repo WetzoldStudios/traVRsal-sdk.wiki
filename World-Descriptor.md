@@ -84,7 +84,7 @@ There are many sections that can be used. Non are mandatory though.
   * `defaultValue` (string), default "true"
 * `showHandHud` (bool): indicator if overlay information should be shown on hands or not (e.g. time elapsed, bullets left)
 * `defaultHandHud`, `defaultHandHudMain`, `defaultHandHudSecondary` (string): [data binding](Data-Binding) reference
-* `customHandHuds` (array): what information to show on both or individual hands, if targeting default huds only the title will be changed
+* `customHuds` (array): what information to show on both or individual hands as well as on-screen. If targeting default huds only the title will be changed.
 * `customShaders` (array): list of shader names that should not be replaced with stencil shaders
 * `outroMusic` (string): name of music file inside `Audio/Music`, if set to empty string "" no music will be played
 * `defaultRandomSkybox` (string array): material to be assigned as the `DefaultSkybox`, which can in turn be again a comma-separated list of skyboxes to define a specific theme
