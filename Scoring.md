@@ -30,7 +30,7 @@ When posting a challenge, others can try to beat the achieved measures for that 
 
 # Configuring HUDs
 
-Any data available through [data binding](Data-Binding) can be shown on the HUD. Default is `TimeElapsed`. Additional views can be added through the `World.json` file. Switching between HUDs happens with the thumbsticks of each controller.
+Any data available through [data binding](Data-Binding) can be shown on the HUD. Huds are available on either hand and on-screen in each corner. Default is `TimeElapsed`. Additional views can be added through the `World.json` file. Switching between hand HUDs happens with the thumbsticks of each controller.
 
 The most interesting HUDs are:
 
@@ -43,7 +43,7 @@ The most interesting HUDs are:
 Example for adding a custom HUD:
 
 ```json
-"customHandHuds": [
+"customHuds": [
     {
         "text": "RemainingTargets",
         "subText": "Detected Scrap"
