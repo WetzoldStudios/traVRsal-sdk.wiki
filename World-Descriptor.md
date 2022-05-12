@@ -19,8 +19,10 @@ There are many sections that can be used. Non are mandatory though.
 * `category` (string): default "Experience"
 * `shortDescription` (string)
 * `longDescription` (string): if missing, `shortDescription` will be used
+* `prePurchaseLongDescription` (string): shown if world is not purchased yet, fallback like above
 * `coverImage` (string): if missing, default cover image will be used
 * `trailer` (string): URL of a trailer to open in the system browser
+* `hasDemo` (bool): flag if world can be tested before purchasing, will stop at transition marked as `DemoEnd`
 
 ## Unlocking
 
@@ -46,6 +48,11 @@ There are many sections that can be used. Non are mandatory though.
 
 ## Misc
 
+* `testimonials` (array): one or more testimonials shown when a world is not purchased yet
+  * `text` (string)
+  * `author` (string): optional author
+  * `date` (string): optional date in any format
+  * `source` (string): optional source, e.g. Discord
 * `credits` (array): one or more blocks of credits for people who contributed to a world
 * `availableTime` (int): seconds a player has to complete the world (default 300), timer can be used in data binding
 * `minAppVersion` (string): minimum version of the app that the world needs to run (e.g. "1.0.121", "1.1")
