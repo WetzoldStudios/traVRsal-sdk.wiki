@@ -131,3 +131,5 @@ It is possible to sell worlds or individual chapters. This is in early preview a
 * Provide one or more free sample chapters and sell remainder, either full or individually
 
 Sales will happen as in-app-purchases credited to the traVRsal platform. Payouts are then done regularly to world creators. The concrete legal documents will be published once finalized.
+
+When doing a multiplayer session it is sufficient if the host owns the world.
