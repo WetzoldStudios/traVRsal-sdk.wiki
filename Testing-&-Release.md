@@ -64,6 +64,8 @@ There are three channels available to publish to:
 * `Beta`: to be used for released worlds, to test new features or adapt to new capabilities only available in the beta app (currently NOT used)
 * `Alpha`: to be used in cases where beta does not contain required features or where short-term restrictions don't allow to use beta (e.g. beta channel in use by a publisher to evaluate traVRsal)
 
+To get access to Alpha or Beta, contact `Impossible Robert` on Discord and send the e-mail adress which is used to log into the Oculus platform to receive an invite.
+
 Each app and editor will be built for a specific channel and the appropriate app needs to be used to access the channel. To switch to a different channel in the headset, go to the [store page](https://www.oculus.com/experiences/quest/3381040775329400/) and select the channel there from the version dropdown.
 
 While on Alpha or Beta, the following additional options are available:
