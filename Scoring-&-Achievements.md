@@ -50,3 +50,21 @@ Example for adding a custom HUD:
     }
 ]
 ```
+
+# Achievements
+
+When reaching certain milestones players can be awarded achievements. The following types are currently supported:
+
+* unlocking a locked world
+* unlocking a locked chapter
+* reaching a chapter
+* finishing a world (finding the exit)
+
+These are specified in the `World.json` file but need to be setup first in the Oculus Store. For that reach out to Impossible Robert on the Discord. The following information needs to be supplied:
+
+* title
+* description
+* description after unlocking (optional)
+* should it be initially visible or secret
+* icon (256x256) while locked (optional)
+* icon (256x256) when unlocked (optional)
