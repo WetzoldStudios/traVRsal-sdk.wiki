@@ -8,6 +8,8 @@ Examples from existing worlds:
 * [A.I. Take-Over](https://github.com/WetzoldStudios/traVRsal-worlds/blob/master/TrainingGround/World.json)
 * [and more...](https://github.com/WetzoldStudios/traVRsal-worlds)
 
+The creators of a world are listed in the world details. The initial world creator will always be listed. Additional owners can be specified (request through Discord as there is no UI yet).
+
 # Sections
 
 There are many sections that can be used. Non are mandatory though.
