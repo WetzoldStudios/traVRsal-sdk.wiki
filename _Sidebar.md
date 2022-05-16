@@ -7,7 +7,6 @@ First Steps
 * [Testing & Release](Testing-&-Release)
 
 How-To's
-* [World Metadata](World-Metadata)
 * [Zones & Journeys](Zones-&-Journeys)
 * [Locomotion](Locomotion)
 * [Spawning](Spawning)
