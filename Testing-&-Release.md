@@ -13,13 +13,13 @@ Worlds have a lifecycle attached to them. This ranges from:
 
 # Testing
 
-Testing a world during development can be done in multiple ways. Using the traVRsal studio on PC will allow to see the world under construction with instant updates upon any change in either Unity or Tiled. This should be the default way of working.
+Testing a world during development can be done in multiple ways. Using the traVRsal studio will allow to see the world under construction with instant updates upon any change in either Unity or Tiled. This should be the default way of working.
 
 ## Third Person
 
 Using `F3` in the studio will toggle between emulation and non-emulation mode. When in emulation mode, a player dummy and his hands will be shown. All agents will react to it and red lines will indicate player detection.
 
-Movement of the agent is done through the same keys as for First Person Desktop below. Since the W and S keys are then reserved, switching between floors requires toggling out of emulator mode.
+Movement of the agent is done through the same keys as for First Person Desktop below while the right mouse button is pressed. 
 
 ## First Person
 
@@ -27,7 +27,7 @@ Pressing `F12` can be used to toggle between studio view and first person game v
 
 ### Desktop
 
-If you do not put on a headset, keyboard & mouse controls are active. You cannot steer the hands yet but move and rotate the player.
+If you do not put on a headset, keyboard & mouse controls are active. You cannot steer the individual hands yet but move and rotate the player.
 
 * `W`: Move forward
 * `S`: Move backward
@@ -52,7 +52,7 @@ You can now move around or use the controller sticks for movement (forward/backw
 
 ### Actual VR
 
-Once uploaded, a world remains publicly hidden until made visible. There are three states:
+Once uploaded, a world is only visible to the world owners and remains publicly hidden until released. There are three states:
 
 * `Initial`: World is only visible when logged in as one of the world creators
 * `Preview`: World is visible but marked "Lab Preview"
@@ -61,14 +61,15 @@ Once uploaded, a world remains publicly hidden until made visible. There are thr
 There are three channels available to publish to: 
 
 * `Live`: default channel for publishing, should be used for new unpublished worlds as they are invisible by default
-* `Beta`: to be used for released worlds, to test new features or adapt to new capabilities only available in the beta app
+* `Beta`: to be used for released worlds, to test new features or adapt to new capabilities only available in the beta app (currently NOT used)
 * `Alpha`: to be used in cases where beta does not contain required features or where short-term restrictions don't allow to use beta (e.g. beta channel in use by a publisher to evaluate traVRsal)
 
-Each app and editor will be built for a specific channel and the appropriate app needs to be used to access the channel. 
+Each app and editor will be built for a specific channel and the appropriate app needs to be used to access the channel. To switch to a different channel in the headset, go to the [store page](https://www.oculus.com/experiences/quest/3381040775329400/) and select the channel there from the version dropdown.
 
 While on Alpha or Beta, the following additional options are available:
 
-* `Chapters`: To test chapters more easily if they are locked, they can be unlocked right in the app. To do so, hold down `Left Trigger` and `Left Grab` while selecting the locked chapter.
+* `Chapters`: To test chapters more easily if they are locked, they can be unlocked right in the app. To do so, hold down `Shift` or `Left Trigger` and `Left Grab` while selecting the locked chapter.
+* `Purchases`: To simulate purchase of an item, hold down `Shift` or `Left Trigger` and `Left Grab` while selecting the item to be purchased. This will result in a temporary license without incurring costs.
 * `Switch Zones`: Press the `A` button to go to the next zone, the `B` button to get to the previous one.
 
 ## Play-Space
@@ -121,10 +122,10 @@ Please contact Robert via Discord to discuss the procedure to release a new worl
 
 # Monetization
 
-It is possible to sell worlds. This is in early Alpha and can be tested upon request. The following models are available:
+It is possible to sell worlds or individual chapters. This is in early preview and can be tested upon request. The following models are available:
 
 * Sell full world
 * Sell individual chapters
 * Provide one or more free sample chapters and sell remainder, either full or individually
 
-Sales will happen as in-app-purchases credited to the traVRsal platform. Payouts are then done for world creators following certain rules. The concrete legal documents will be published once finalized.
+Sales will happen as in-app-purchases credited to the traVRsal platform. Payouts are then done regularly to world creators. The concrete legal documents will be published once finalized.
