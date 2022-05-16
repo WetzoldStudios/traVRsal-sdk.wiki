@@ -14,13 +14,13 @@ There are many sections that can be used. Non are mandatory though.
 
 ## Basic Information
 
-* `name` (string): if missing, world key will be used
+* `name` (string): short concise name for the world, should not be longer than 20 characters, if missing, world key will be used
 * `version` (string): automatically created field (starting with 0.0.1), third digit will be increased automatically with each packaging. Version can be set manually to create new baseline for automatic increase.
 * `category` (string): default "Experience"
-* `shortDescription` (string)
-* `longDescription` (string): if missing, `shortDescription` will be used
+* `shortDescription` (string): description shown on top of the cover image under the name, should not be longer than 45 characters.
+* `longDescription` (string): longer description that is shown in the world details view (defaults to `shortDescription` if not supplied)
 * `prePurchaseLongDescription` (string): shown if world is not purchased yet, fallback like above
-* `coverImage` (string): if missing, default cover image will be used
+* `coverImage` (string): name of an image file inside the `Images` folder (e.g. Cover.png), 600 by 920 pixels or compatible aspect ratio, no text as that would cause unreadable overlays. If missing, default cover image will be used.
 * `trailer` (string): URL of a trailer to open in the system browser
 * `hasDemo` (bool): flag if world can be tested before purchasing, will stop at transition marked as `DemoEnd`
 
@@ -53,7 +53,7 @@ There are many sections that can be used. Non are mandatory though.
   * `author` (string): optional author
   * `date` (string): optional date in any format
   * `source` (string): optional source, e.g. Discord
-* `credits` (array): one or more blocks of credits for people who contributed to a world
+* `credits` (array): one or more blocks of credits for people who contributed to a world or require attribution
 * `availableTime` (int): seconds a player has to complete the world (default 300), timer can be used in data binding
 * `minAppVersion` (string): minimum version of the app that the world needs to run (e.g. "1.0.121", "1.1")
 * `minCompatibilityVersionCode` (int): minimum version code to consider online runs and challenges as compatible to this world
