@@ -8,36 +8,54 @@ An alternative is data binding, where the flow is reversed. The UI only states, 
 
 Not everything concerns pure data but also structure. In order for traVRsal to know where to load world cards into or which element the settings dialog is, these elements can be annotated. The `Named Identifier` component contains a number of elements that can be specified:
 
+* Pivot
+* InventoryItem
+* HeightAffector
 * GameOverDialog
 * SettingsDialog
 * PlayerDialog
+* MultiplayerDialog
+* MultiplayerInfoDialog
+* AvatarDialog
+* InterstitialDialog
+* IntroductionDialog
+* SupportDialog
+* CreateWorldsDialog
+* FailedEntitlementCheckDialog
+* TopDownPath
 * InfoDialog
 * InfoDialogText
 * InfoDialogMainAction
-* InfoDialogAlternativeAction
+* InfoDialogAlternativeAction,
 * WorldDetailsDialog
 * WorldDetailsDialogPosition
 * WorldsListRoot
-* FeaturedWorldsRoot
-* FeaturedWorldsListRoot
 * WorldPlacement
 * WorldBrowserDialog
 * WorldBrowserDialogPosition
+* WorldStartButton
+* WorldTestimonials
+* ChaptersDialog
+* ChaptersListRoot
+* ChapterCover
+* ChapterPrice
+* FeaturedWorldsRoot
+* FeaturedWorldsListRoot
 * ChallengesDialog
 * ChallengesListRoot
+* GlobalLeaderBoardRoot
 * GlobalLeaderListRoot
 * WorldOverallLeaderListRoot
 * WorldSpeedLeaderListRoot
 * WorldAccuracyLeaderListRoot
+* WorldSettingsRoot
 * NoWorldSettingsHint
 * NoChallengesHint
-* WorldSettingsRoot
-* InterstitialDialog
-* IntroductionDialog
-* CreateWorldsDialog
-* FailedEntitlementCheckDialog
 * MainMenuRoot
-* Pivot
+* MainMenuModalCanvasRoot
+* AvatarName
+* TheaterRoot
+* AutoParent
 * Object
 
 # Global Binding
@@ -91,9 +109,14 @@ Example: `You have {WorldTimer} seconds left to escape {WorldName}.`
 * DoStartWorldDownload
 * DoStartRandomChallenge
 * DoReplayWorld
+* DoPlayWorldTrailer
 * DoSetDebugMode
 * DoSetMetricSystem
 * DoSetHaptics
+* DoSetHQShaders
+* DoSetChallengeGhosts
+* DoSendReport
+* DoSendDelayedReport
 * DoLogout
 * DoClearCache
 * DoResetSettings
@@ -106,6 +129,12 @@ Example: `You have {WorldTimer} seconds left to escape {WorldName}.`
 * DoChallengeFilterBest
 * DoOpenSDKWebsite
 * DoLeaveParty
+* DoSwitchToControllers
+* DoSwitchToWalking
+* DoIncStickModeX
+* DoDecStickModeX
+* DoIncStickModeY
+* DoDecStickModeY
 
 ## Prompting a Keyboard
 
@@ -113,6 +142,8 @@ Example: `You have {WorldTimer} seconds left to escape {WorldName}.`
 * EnterNickname
 * EnterNicknameWithTerms
 * EnterPassword
+* EnterRPMCode
+* EnterRoomCode
 
 ## Values
 
@@ -125,18 +156,25 @@ Example: `You have {WorldTimer} seconds left to escape {WorldName}.`
 * WorldShortDescription
 * WorldLongDescription
 * WorldName
+* WorldPrice
 * WorldTime
 * WorldUpdate
 * WorldUpdateRelative
 * WorldSize
 * WorldOwner
 * WorldCreators
+* WorldLives
+* ZoneTime
+* ZoneTimer
 * PlayerDistance
 * PlayerDistanceNoUnit
 * PlayerName
 * PlayerNameWithAnonHint
 * PlayerLogin
+* PlayerAvatarUrl
 * PlayerImage
+* PlayerLives
+* SupportPackageCount
 * MPPlayerCount
 * MPPlayerNames
 * MPPlayerNamesWithDetails
@@ -145,15 +183,23 @@ Example: `You have {WorldTimer} seconds left to escape {WorldName}.`
 * MPWorldName
 * MPMaxPlayArea 
 * AmmunitionRemaining
+* Item
 * Points
 * AllTargets
 * RemainingTargets
 * FirstRemainingTarget
+* Health
+* ObjectHealth
 * TimeElapsed
 * SlowMotionCooldownRemaining
+* DistanceWalked
 * SettingPadding
 * SettingTileCount
 * SettingTileSizeHint
+* SettingRenderScale
+* SettingLocomotionMethod
+* SettingStickModeX
+* SettingStickModeY
 * StatAccuracy
 * StatDeaths
 * StatDistanceWalked
@@ -210,11 +256,20 @@ Example: `You have {WorldTimer} seconds left to escape {WorldName}.`
 * ShowPlayerLoggedIn
 * ShowCustomPlayerImage
 * ShowIfPlatformPlayer
+* ShowIfCommunityWorld
+* ShowIfRecordingAvailable
+* ShowIfHaptics
+* ShowIfControllerMovement
+* ShowIfInMainMenu
 * ShowWorldDownload
 * ShowWorldStart
+* ShowWorldPurchase
+* ShowWorldPurchaseChapterAlternative
 * ShowWorldChallenges
 * ShowWorldStatistics
 * ShowWorldLeaderboards
+* ShowWorldTrailer
+* ShowWorldTestimonials
 
 # Source Bindings
 
