@@ -312,6 +312,7 @@ There are many sections that can be used. Non are mandatory though.
   * `objectKey` (string)
   * `materials` (string)
   * `validZones` (string array): optional list of names or indices of zones where replacement rule should apply
+  * `invalidZones` (string array): optional list of names or indices of zones where replacement rule should not apply
 
 ```json
 "replacements": [
