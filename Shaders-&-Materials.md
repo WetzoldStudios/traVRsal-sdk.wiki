@@ -4,6 +4,10 @@ All materials must be URP compatible. If they appear pink in the editor, run the
 
 All shaders of non-moving objects will at runtime be switched to `URP/Simple Lit`. Moving objects will use the `MRTK/Standard Shader`. It is recommendable to use these already during object creation in your world if you see discrepancies while testing.
 
+# Skyboxes
+
+There is a big collection of ready-to-use skyboxes available in the [Skyboxes world](https://wetzoldstudios.github.io/traVRsal-worlds/Skybox/). It is also possible to use a custom skybox. This is a normal material in the `Materials` folder of the world with a skybox shader. Supported skybox shaders are: `Skybox/6 Sided` and `Mobile/Skybox`.
+
 # Lighting
 
 Due to performance there is only one main directional light and ambient lighting. The main light uses pixel lighting. There are no shadows. Additional point lights can be used, but they will use vertex lighting. If light is distributed too broadly, geometry can be subdivided to get better lighting behavior.
