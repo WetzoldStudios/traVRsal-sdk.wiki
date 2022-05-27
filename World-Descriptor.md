@@ -96,8 +96,8 @@ There are many sections that can be used. Non are mandatory though.
 * `customHuds` (array): what information to show on both or individual hands as well as on-screen. If targeting default huds only the title will be changed.
 * `customShaders` (array): list of shader names that should not be replaced with stencil shaders
 * `outroMusic` (string): name of music file inside `Audio/Music`, if set to empty string "" no music will be played
-* `defaultRandomSkybox` (string array): material to be assigned as the `DefaultSkybox`, which can in turn be again a comma-separated list of skyboxes to define a specific theme
-* `defaultSkybox` (string): material to applied as skybox if none is specified, can be a list of items where one will be picked at random for each zone
+* `defaultRandomSkybox` (string array): HTML color code or material to be assigned as the `DefaultSkybox`, which can in turn be again a comma-separated list of skyboxes to define a specific theme
+* `defaultSkybox` (string): HTML color code or material to applied as skybox if none is specified, can be a list of items where one will be picked at random for each zone
 * `firstSkyboxInIntro` (bool): indicator if intro should use menu skybox or already first game skybox (default false)
 * `lastSkyboxInOutro` (bool): indicator if outro should use menu skybox or skybox of the last zone (default false)
 * `autoCheckpoints` (bool): will place checkpoints at the beginning of each zone, resulting in a zone reset upon death (default false)
