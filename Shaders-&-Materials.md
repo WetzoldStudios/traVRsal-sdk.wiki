@@ -6,7 +6,7 @@ All shaders of non-moving objects will at runtime be switched to `URP/Simple Lit
 
 # Skyboxes
 
-There is a big collection of ready-to-use skyboxes available in the [Skyboxes world](https://wetzoldstudios.github.io/traVRsal-worlds/Skybox/). It is also possible to use a custom skybox. This is a normal material in the `Materials` folder of the world with a skybox shader. Supported skybox shaders are: `Skybox/6 Sided` and `Mobile/Skybox`.
+There is a big collection of ready-to-use skyboxes available in the [Skyboxes world](https://wetzoldstudios.github.io/traVRsal-worlds/Skybox/). It is also possible to use a custom skybox. This is a normal material in the `Materials` folder of the world with a skybox shader. Supported skybox shaders are: `Skybox/6 Sided` and `Mobile/Skybox`. Alternatively a single color skybox can be used by specifying an HTML color value (e.g. #FFFF00).
 
 # Lighting
 
