@@ -4,9 +4,11 @@ All materials must be URP compatible. If they appear pink in the editor, run the
 
 All shaders of non-moving objects will at runtime be switched to `URP/Simple Lit`. Moving objects will use the `MRTK/Standard Shader`. It is recommendable to use these already during object creation in your world if you see discrepancies while testing.
 
+Whenever colors are specified in properties, [HEX/HTML format](https://www.w3schools.com/colors/colors_picker.asp) (e.g. #FFFFFF) is used.
+
 # Skyboxes
 
-There is a big collection of ready-to-use skyboxes available in the [Skyboxes world](https://wetzoldstudios.github.io/traVRsal-worlds/Skybox/). It is also possible to use a custom skybox. This is a normal material in the `Materials` folder of the world with a skybox shader. Supported skybox shaders are: `Skybox/6 Sided` and `Mobile/Skybox`. Alternatively a single color skybox can be used by specifying an HTML color value (e.g. #FFFF00).
+There is a big collection of ready-to-use skyboxes available in the [Skyboxes world](https://wetzoldstudios.github.io/traVRsal-worlds/Skybox/). It is also possible to use a custom skybox. This is a normal material in the `Materials` folder of the world with a skybox shader. Supported skybox shaders are: `Skybox/6 Sided` and `Mobile/Skybox`. Alternatively a single color skybox can be used by specifying an HTML color value.
 
 # Lighting
 
@@ -15,7 +17,6 @@ Due to performance there is only one main directional light and ambient lighting
 * To set the main light, the properties `LightColor` and `LightIntensity` on zone level can be used.
 * The ambient light is governed through `AmbientColor` and defines the "base" light that is always on even if the main light is turned off. It mixes with the main light.
 * The `BackgroundColor` defines the back plate for the scene if no skybox is used
-* Colors are defined in [HEX format](https://www.w3schools.com/colors/colors_picker.asp) (e.g. #FFFFFF)
 
 # Transparency
 
