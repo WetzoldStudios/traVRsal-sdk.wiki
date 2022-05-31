@@ -111,7 +111,8 @@ To see the current FPS and other statistics the [Oculus Metrics Tool](https://de
 
 Please contact Robert via Discord to discuss the procedure to release a new world. We will go through the new world together, check any potential issues and then decide how to proceed. In general keep the following aspects in mind (and imagine you would be a player yourself, what would you expect): 
 
-* Meta data (name, description, cover...)
+* Meta data (name, description...)
+* Cover image (600 x 920px)
 * World version (does not start with a 0 anymore)
 * World & Asset keys (should be named nicely for easier reuse)
 * Supported play-spaces and tile counts
