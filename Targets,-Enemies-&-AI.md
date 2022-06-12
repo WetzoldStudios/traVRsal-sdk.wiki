@@ -70,3 +70,7 @@ Simple and complex spawning behavior at runtime can be done with the `Wave` comp
 A single wave consists of a spawn pattern and associated spawn rules that define which, where and how objects should be created. Through events waves can be chained.
 
 When spawning into `Sockets`, a never ending supply of a required object can be guaranteed since as soon as the object in the socket is removed, another one will be spawned.
+
+# Health Bars
+
+The data binding `Object Health` contains the health points of the object linked as the `Source Component`. It can be bound to a text field or a slider (e.g. positioned on a world canvas on top of the object). The latter would result in a health bar which depletes the less health the object has.
