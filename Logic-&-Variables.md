@@ -18,7 +18,7 @@ A variety of high-level logic components are already included. Many of these exp
 * `Destroy`: Destructs a game object after a given period of time.
 * `EnemyBehavior`: Defines complex state based (scan, investigate, engage) behavior for enemies. Will use different attached `BulletHellManager` components per state and supports dealing proximity damage. Can track a player (e.g. a turret). Also used to define the movement behavior of mobile enemies.
 * `EnvironmentRetriction`: Checks for the current runtime, memory and performance capabilities and allows to react to the result, e.g. to remove expensive objects.
-* `GlobalFeatures`: Contains many methods that can be called from events to perfrom more high level actions (loading a new world, changing the lighting, changing the music, unlocking achievements...)
+* `GlobalFeatures`: Contains many methods that can be called from events to perfrom more high level actions, see list below
 * `HideOnProximity`: Sets the visibility of a managed game object depending on the proximity with another one.
 * `ImageAssignment`: Loads an image at runtime from the world or a URL.
 * `ItemTooltip`: Shows a tooltip explaining an item upon first grab.
@@ -46,6 +46,19 @@ A variety of high-level logic components are already included. Many of these exp
 * `Wave`: Allows to spawn objects regularly and in patterns to create enemy waves or any other pattern based behavior like rythm games. Allows to use the full power of spawn rules at runtime.
 * `WorldStateReactor`: Enable specified components after the world has been loaded (useful for navigation agents or other components sensitive to incomplete world state)
 * `ZoneRestriction`: Enable specified game objects and/or components only if the player is in the same (or specified) zone. Useful for triggering stories or because of Text Mesh Pro due to transparency issues or other objects with custom shaders.
+
+# Generic API
+
+Using the `GlobalFeatures` component it is possible to call a growing number of methods to trigger generic functionality. Available calls are:
+
+* ResetZoneTimer
+* SetLightIntensity: value between 0-1
+* SetLightColor: color value
+* SetAmbientLightColor: color value
+* PlayMusic: key of music to play or "[off]" to deactivate
+* ShowTheater: key of 360° video file
+* LoadWorld: key of world to load
+* Destruct: game object to destroy (which will perform correct unregistering inside the traVRsal engine, contrary to blind Destroy of Unity)
 
 # Variables
 
