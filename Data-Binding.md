@@ -54,6 +54,7 @@ Not everything concerns pure data but also structure. In order for traVRsal to k
 * MainMenuRoot
 * MainMenuModalCanvasRoot
 * AvatarName
+* AudioType
 * TheaterRoot
 * AutoParent
 * Object
