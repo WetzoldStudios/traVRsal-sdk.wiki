@@ -2,15 +2,28 @@
 
 Audio is classified into three categories: music, effects and voice. There are corresponding folders in the `Audio` folder. 
 
-# Music
+# Audio Groups
+
+All audio is routed through a central mixer. This allows the player to easily adjust the volume for specific categories. This works for all audio played through the engine or the Unity `Audio Source` component. The following groups are available:
+
+* Music
+* Ambience
+* Speech
+* FX
+
+All unassigned audio will be assigned to the FX group automatically. Using the `Named Identifier` component with type `Audio Group` you can specify which group should be used in the `Optional Data` field.
+
+Whenever audio in the speech group is playing, music volume will be lowered automatically for the duration of the speech (ducking).
+
+## Music
 
 It is possible to play two types of music: normal background music and ambient, which is played in addition to the music (e.g. voices in the background of the gallery while music plays for the overall mood). Use the corresponding `Music`, `RandomMusic` and `RandomAmbience` properties.
 
-# Effects
+## Effects
 
 One-off effects, gun sounds etc are triggered through the `Audio` property.
 
-# Voice
+## Voice
 
 There is powerful support for text-to-speech (TTS) backends from Google, Microsoft and Replica. In order to create dialogs and chain audio together, the `SpeechPlayer` component can be used. This way the length of the audio file will be considered automatically. For more elaborate dialogs the `story` concept exists, which makes it really easy to write dialogs like a director would, without the need to create all the necessary Unity components manually.
 
