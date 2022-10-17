@@ -51,14 +51,15 @@ A variety of high-level logic components are already included. Many of these exp
 
 Using the `GlobalFeatures` component it is possible to call a growing number of methods to trigger generic functionality. Available calls are:
 
-* `ResetZoneTimer`
-* `SetLightIntensity`: value between 0-1
-* `SetLightColor`: color value
-* `SetAmbientLightColor`: color value
-* `PlayMusic`: key of music to play or "[off]" to deactivate
-* `ShowTheater`: key of 360° video file
-* `LoadWorld`: key of world to load
 * `Destruct`: game object to destroy (which will perform correct unregistering inside the traVRsal engine, contrary to blind Destroy of Unity)
+* `GotoZone`: key of zone to jump to
+* `LoadWorld`: key of world to load
+* `PlayMusic`: key of music to play or "[off]" to deactivate
+* `ResetZoneTimer`
+* `SetAmbientLightColor`: color value
+* `SetLightColor`: color value
+* `SetLightIntensity`: value between 0-1
+* `ShowTheater`: key of 360° video file
 
 # Variables
 
