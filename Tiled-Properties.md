@@ -77,6 +77,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `DontCountAsTarget` (bool): override to not count towards targets hit for an object with assigned `Damageable`
 * `DontPropagate-Virtual` (bool): indicator that `Virtual` attribute should not be set again on filler objects during auto-scaling (e.g. when placing a virtual ground tile to act as a hole)
 * `FillHoles` (bool): indicator if also diagonal gaps during auto-scaling should be filled, e.g. for ground and ceiling
+* `GotoZone` (string): indicator if upon interaction (button) the player should be transported to a different zone
 * `Health` (float): override to health an object with assigned `Damageable` should have
 * `Image` (string): name (inside World/Images folder) or URL of image to assign
 * `ImageOrder-?` (int): order in which images should be assigned, requires named object identifier (for ?), sockets will inherit this property to spawned objects (e.g. ImageOrder-Front=1, all images with order=0 will be loaded first)
