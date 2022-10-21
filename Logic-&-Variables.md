@@ -130,7 +130,7 @@ Setup:
 * A new variable `cycle-mydoor` is automatically created and can be used on a button
 * Whenever the button is pushed one of the doors will open and the other close
 
-Order and TargetCount properties are supported.
+Order and TargetCount properties are supported. Setting an individual cycle variable manually will also work and unset all other variables inside the same cycle.
 
 ## Initial Values 
 
