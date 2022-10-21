@@ -118,6 +118,20 @@ The inverter variable will setup such a puzzle fully automated and different eac
 
 Tbd
 
+### Cycles
+
+Cycle variables allow to, cycle, between a list of variables with only one of them being true at any time. This is similar to a radio button. Setting a value to the cycle variable will not actually persist that value but will switch the next variable in the sequence to true and all others to false. Once the end of the chain is reached it will start with the first variable again.
+
+Example: A button and two doors.
+
+Setup: 
+* Assign `cycle-mydoor-left` to one door
+* Assign `cycle-mydoor-right` to one door
+* A new variable `cycle-mydoor` is automatically created and can be used on a button
+* Whenever the button is pushed one of the doors will open and the other close
+
+Order and TargetCount properties are supported.
+
 ## Initial Values 
 
 Variables will be initialized with the following default values:
