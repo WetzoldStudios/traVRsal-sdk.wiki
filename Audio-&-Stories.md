@@ -29,7 +29,9 @@ There is powerful support for text-to-speech (TTS) backends from Google, Microso
 
 ## Custom Loading Text
 
-By default the description of the world will be spoken using the default voice-over. It is possible to replace that with a custom audio. To do so, replace the `Audio/Voice/LoadingWorld.wav` (created after first packaging) with a file of your own. Then create an empty file `LoadingWorld.wav.json` right next to it. This will tell the packaging script not to touch that file.
+By default the description of the world will be spoken using the default voice-over. It is possible to replace that with a custom audio. To do so, replace the `Audio/Voice/LoadingWorld.wav` (created after first packaging) with a file of your own.
+
+If a custom text should be spoken per chapter, place an audio file into the `Audio/Voice` folder following the naming convention `Audio/Voice/CHAPTERKEY-LoadingChapter.wav`.
 
 ## Stories
 
