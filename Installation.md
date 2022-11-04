@@ -8,7 +8,7 @@ It's typically best to start with downloading Tiled, Unity and the traVRsal stud
   * It's typically best to restart the PC once to have all paths register correctly
 * Unity
   * If you have not installed Unity Hub already do so from the [download page](https://unity3d.com/get-unity/download)
-  * Inside Unity Hub install the latest `Unity 2021.1` version
+  * Inside Unity Hub install `Unity 2021.1.28` (it needs to be this exact version)
   * Add the Android and the IL2CPP Windows modules
   * Create a new empty project from template `3D (URP)` to contain your worlds and save it
 * Tilemap Editor
