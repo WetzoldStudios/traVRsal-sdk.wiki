@@ -25,6 +25,7 @@ Property types are stated behind each property. Enums are string properties.
 * `MusicVolume` (float): adjustment to background music volume (relative to user settings), base value being 1
 * `NavigationToScenery` (bool): flag if the navmesh should connect the zone and the scenery (default false)
 * `NoAgents` (bool): flag if agents are prohibited from entering the zone
+* `NoNavigation` (bool): flag if navmesh generation should be skipped in that zone to increase performance (e.g. if no moving agents or spawn rules affect that zone)
 * `NoSpawning` (bool): prohibit executing any spawn rules in this zone
 * `NoSpawning-[key]` (bool): prohibit executing spawn rule [key] in this zone
 * `Offset` (string): shift of the whole zone into the specified direction (e.g. "10;3;0" to move it 10 tiles right and 3 up) for redirected walking scenarios. Accepts optional units (`zx`, `zy`, `zz`) to shift the zone in multiples of the zone dimensions (e.g. "2zx;3;-1zz" to move it to the right with 1 zone space inbetween, 3 tiles up and exactly 1 zone to the front).
