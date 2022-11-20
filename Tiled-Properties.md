@@ -78,12 +78,10 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `DontCountAsTarget` (bool): override to not count towards targets hit for an object with assigned `Damageable`
 * `DontPropagate-Virtual` (bool): indicator that `Virtual` attribute should not be set again on filler objects during auto-scaling (e.g. when placing a virtual ground tile to act as a hole)
 * `FillHoles` (bool): indicator if also diagonal gaps during auto-scaling should be filled, e.g. for ground and ceiling
-* `GotoZone` (string): indicator if upon interaction (button) the player should be transported to a different zone
 * `Health` (float): override to health an object with assigned `Damageable` should have
 * `Image` (string): name (inside World/Images folder) or URL of image to assign
 * `ImageOrder-?` (int): order in which images should be assigned, requires named object identifier (for ?), sockets will inherit this property to spawned objects (e.g. ImageOrder-Front=1, all images with order=0 will be loaded first)
 * `ImagePool` (string): either name of image to assign or `[variable]` indicating to use the assigned variable (most used for combos)
-* `LoadWorld` (string): load the specified world and switch to it
 * `MatchPosition` (string): causes placement at the exact same coordinates as another named object in a specific zone has been placed, e.g. MyZone1-Door
 * `Materials` (string): Materials to be assigned to objects
 * `MaxScale` (float): Limit scaling of an object with the tile size (e.g. 100cm tile size compared to the internal default size of 50cm would be an applied scale of 2)
@@ -96,7 +94,6 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `Regenerate` (float): override to how much regeneration per second an object with assigned `Damageable` should have
 * `RandomType` (string): explicit type override for a tile to use instead of original defined one. In case the list contains multiple entries, a random one is picked.
 * `RemoveDamageable` (bool): indicator if `Damageable` component of object should be removed
-* `ResetZoneTimer` (bool): indicator if upon interaction (button) the current zone timer should be reset
 * `Rotate` (string): Rotation (x;y;z) in degrees (be sure to test visibility through transitions as this might not perfectly align to the internal grid anymore and could cause pop-ins)
 * `RotateRandomly` (string): Rotate object randomly in the range (x;y;z) in degrees (e.g. (0;5;0) to add a random rotation of -2.5 to 2.5 around y)
 * `Scale` (string): Adjustment to scale (x;y;z) of the object, base value being 1 (be sure to test visibility through transitions as this might not perfectly align to the internal grid anymore and could cause pop-ins)
@@ -106,7 +103,6 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `Socket` (bool): indicator if object should be placed into a socket (e.g. restricted with `ValidSockets` attribute)
 * `StretchToCeiling` (bool): indicator if object should be scaled all the way up
 * `Text` (string): override for the text of a TextMeshPro component inside the object
-* `TriggerTheater` (bool): indicator if upon interaction (button) a switch to 360° movie theater mode should be done
 * `TriggerVariable` (string): name of variable to trigger on a damageable
 * `Type` (string): explicit type override for a tile to use instead of original defined one
 * `ValidationCondition` (string): name of variable that needs to be true in order for validation to pass (e.g. in TriggerReactor)
@@ -127,6 +123,15 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `MazeType` (string): Maze - generates a labyrinth with walls, Path - generates a single path out of tiles specified as object keys
 * `ObjectKeys` (string): keys of object to be used for path mazes as ground tile. In case the list contains multiple objects, a random one is picked for each path segment.
 * `ObjectKeysFirst` (string): like `ObjectKeys` but applied to the very first tile along the path. Useful to have a stable first tile for respawn.
+
+# Buttons
+
+* `AudioEffect` (string): audio file to play from `Effects` folder
+* `GotoZone` (string): indicator if upon interaction the player should be transported to a different zone
+* `LoadWorld` (string): load the specified world and switch to it
+* `ResetWorldTimer` (bool): indicator if upon interaction the world timer should be reset
+* `ResetZoneTimer` (bool): indicator if upon interaction the current zone timer should be reset
+* `TriggerTheater` (bool): indicator if upon interaction a switch to 360° movie theater mode should be done
 
 # Enemies/Agents
 
