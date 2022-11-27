@@ -103,6 +103,8 @@ There are many sections that can be used. Non are mandatory though.
 * `autoCheckpoints` (bool): will place checkpoints at the beginning of each zone, resulting in a zone reset upon death (default false)
 * `loadingMusicVolume` (float): volume of music while world is being loaded (default 1)
 * `createIntro` (bool): will cause the player to start in a menu-like zone to position him correctly before entering the world (default true)
+* `waitForIntroVoice` (bool): flag if to remain on the loading screen until the intro voice finished
+* `playIntroInstructions` (bool): flag if to play instructions to step onto the feet indicator (default true)
 * `deathSound` (string): sound to play at death
 * `qualityRules` (array): one or more blocks of rules to override specific quality settings device-specific
   * `restrictions` (string array): LowMemory, LowQuality; prefixing restrictions with `!` will negate the meaning
