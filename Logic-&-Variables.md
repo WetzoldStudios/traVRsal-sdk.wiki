@@ -30,6 +30,7 @@ A variety of high-level logic components are already included. Many of these exp
 * `PeriodicAnimator`: Calls an animator in a given interval.
 * `PlayerDetector`: Provides information on player visibility.
 * `ProjectileShooter`: Responsible for shooting projectiles at runtime, e.g. with a gun.
+* `Randomizer`: Adjusts the gameobjects below at runtime. Randomize the position or amount of objects or used components.
 * `ReturnToPosition`: Deprecated
 * `Rotator`: Rotates an object, either automatically or upon variable changes.
 * `Scaler`: Scales an object, either automatically or upon variable changes.
