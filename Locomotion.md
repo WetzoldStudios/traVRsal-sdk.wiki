@@ -45,3 +45,9 @@ Moving platforms are defined by a start and end point. The prefab representing t
 It is also possible to use one's hands to grab latches and move that way. Technically this means that the player is moving the world around him, as he will stand still at the same location physically, just like on a moving platform. To initiate climbing the only thing that needs to be done is to place prefabs onto walls that a player should hold on and add a `Climbable` component to each of them.
 
 Climbing inside the same zone requires that the start and end position of the climb should be the same horizontally. Examples are a ladder or a zig-zag course upwards or a full-circle around the zone.
+
+## Teleport
+
+Although this is actually a very unnatural method of walking and typically used in non-free-roaming VR games, there are scenarios where teleport can make sense, e.g. in a space world or as a magic spell.
+
+To teleport, call `GotoZone` either via the `GlobalFeatures` component or as a button property. The parameter is the name of the zone and the switch will be instantaneous.
