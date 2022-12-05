@@ -38,7 +38,8 @@ There are many sections that can be used. Non are mandatory though.
 
 ## Chapters
 
-* `loadAllChapters` (boolean): indicator if all zones should still be loaded even if starting in a later chapter, e.g. to be able to navigate backwards (default false)
+* `loadPreviousChapters` (boolean): indicator if all previous zones should still be loaded even if starting in a later chapter, e.g. to be able to navigate backwards (default false)
+* `loadFollowingChapters` (boolean): indicator if all chapters after the current one should be loaded, e.g. to be able to navigate directly to the next chapter instead of going to the menu screen first (default false)
 * `defaultChapter` (string): chapter to be set for all zones that don't explicitly define a chapter
 * `chapters` (array): one or more chapters that the world is separated into
   * `key` (string): chapter identifier
