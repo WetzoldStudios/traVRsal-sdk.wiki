@@ -170,4 +170,5 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `MazeType` (string): Maze - generates a labyrinth with walls, Path - generates a single path out of tiles specified as object keys
 * `ObjectKeys` (string): keys of object to be used for path mazes as ground tile. In case the list contains multiple objects, a random one is picked for each path segment.
 * `ObjectKeysFirst` (string): like `ObjectKeys` but applied to the very first tile along the path. Useful to have a stable first tile for respawn.
+* `Skybox` (string): HTML color code or material to be used, there are many reusable skyboxes available, see the [list here](https://wetzoldstudios.github.io/traVRsal-worlds/Skybox/)
 * `Tag` (string): Optional tag applied to all maze zones if any, to be used later, e.g. in spawn rules as a filter
