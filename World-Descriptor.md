@@ -25,6 +25,7 @@ There are many sections that can be used. Non are mandatory though.
 * `coverImage` (string): name of an image file inside the `Images` folder (e.g. Cover.png), 600 by 920 pixels or compatible aspect ratio, no text as that would cause unreadable overlays. If missing, default cover image will be used.
 * `trailer` (string): URL of a trailer to open in the system browser
 * `hasDemo` (bool): flag if world can be tested before purchasing, will stop at transition marked as `DemoEnd`
+* `sku` (string): sku of purchase required to play this world
 
 ## Unlocking
 
@@ -48,6 +49,9 @@ There are many sections that can be used. Non are mandatory though.
   * `coverImage` (string): if missing, default cover image will be used
   * `unlockRule` (enum): None, EnterZone (default), Variable, Future
   * `condition` (string): depending on `unlockRule`: right now only variable key
+  * `sku` (string): sku of purchase needed to play this chapter
+  * `unlockAchievement` (string): name of achievement granted when unlocking
+  * `channelFilter` (string): channel this chapter should be visible on (All, Alpha, Beta, Live)
 
 ## Misc
 
