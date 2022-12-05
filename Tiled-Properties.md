@@ -115,15 +115,6 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `Y` (int): vertical tile index (lowest is 0) where object should be placed 
 * `Y` (string): list of vertical tile indices to explicitly place objects multiple times vertically but intentionally leave some spots out, or `*` to spread over all tiles
 
-# Maze
-
-* `HoleProbability` (float): value between 0-100 how likely inner maze walls for worlds of tile count 5 and greater should be removed again to create bigger sub-zones
-* `GenerateMaze` (bool): indicator that a maze should be generated, needs to be accompanied by other maze properties
-* `InnerMaxY` (int): restricts height of inner maze walls for worlds of tile count 5 and greater
-* `MazeType` (string): Maze - generates a labyrinth with walls, Path - generates a single path out of tiles specified as object keys
-* `ObjectKeys` (string): keys of object to be used for path mazes as ground tile. In case the list contains multiple objects, a random one is picked for each path segment.
-* `ObjectKeysFirst` (string): like `ObjectKeys` but applied to the very first tile along the path. Useful to have a stable first tile for respawn.
-
 # Buttons
 
 * `AudioEffect` (string): audio file to play from `Effects` folder
@@ -160,16 +151,23 @@ Objects will inherit layer properties if they don't override them. This allows t
 
 * `Animation` (string): name of animation to be played (default none), right now there is only one animation so any string can be entered to trigger it
 * `AudioEffect` (string): audio file to play upon entering transition from `Effects` folder
-* `HoleProbability` (float): value between 0-100 how likely inner maze walls for worlds of tile count 5 and greater should be removed again to create bigger sub-zones
-* `InnerMaxY` (int): restricts height of inner maze walls for worlds of tile count 5 and greater
-* `MazeZones` (string): name(s) of zone(s) to use as maze template(s), typically a zone marked `Virtual`, multiple exist already in `/Base`
-* `MazeTargetPosition` (string): manual override for coordinates where transition out of maze should occur (e.g. "0,3")
-* `MazeTransitions` (int): number of labyrinth zones to create
 * `Music` (string): music file to play when entering the transition, `[off]` to stop the current music
 * `OneWay` (bool): boolean indicating if a transition can only be crossed once and then closes automatically
 * `RandomMusic` (string): a comma-separated list of music files where one will be picked to play when entering the transition
 * `Reactivatable` (bool): indicator of transition can be reactivated by entering a specific zone that has `ReactivateTransitions` set
 * `Speak` (string): text to be spoken by TTS
-* `Tag` (string): Optional tag applied to all maze zones if any, to be used later, e.g. in spawn rules as a filter
 * `TargetZone` (string): name of a zone to enter when crossing a transition, `[exit]` is a special zone name marking the exit of the world
 * `Variable` (string): name of variable that determines if portal should be accessible or not
+
+# Maze (defined on transitions)
+
+* `GenerateMaze` (bool): indicator that a maze should be generated, needs to be accompanied by other maze properties
+* `HoleProbability` (float): value between 0-100 how likely inner maze walls for worlds of tile count 5 and greater should be removed again to create bigger sub-zones
+* `InnerMaxY` (int): restricts height of inner maze walls for worlds of tile count 5 and greater
+* `MazeZones` (string): name(s) of zone(s) to use as maze template(s), typically a zone marked `Virtual`, multiple exist already in `/Base`
+* `MazeTargetPosition` (string): manual override for coordinates where transition out of maze should occur (e.g. "0,3")
+* `MazeTransitions` (int): number of labyrinth zones to create
+* `MazeType` (string): Maze - generates a labyrinth with walls, Path - generates a single path out of tiles specified as object keys
+* `ObjectKeys` (string): keys of object to be used for path mazes as ground tile. In case the list contains multiple objects, a random one is picked for each path segment.
+* `ObjectKeysFirst` (string): like `ObjectKeys` but applied to the very first tile along the path. Useful to have a stable first tile for respawn.
+* `Tag` (string): Optional tag applied to all maze zones if any, to be used later, e.g. in spawn rules as a filter
