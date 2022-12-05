@@ -71,8 +71,8 @@ Each app and editor will be built for a specific channel and the appropriate app
 
 While on Alpha or Beta, the following additional options are available:
 
-* `Chapters`: To test chapters more easily if they are locked, they can be unlocked right in the app. To do so, hold down `Shift` or `Left Trigger` and `Left Grab` while selecting the locked chapter.
-* `Purchases`: To simulate purchase of an item, hold down `Shift` or `Left Trigger` and `Left Grab` while selecting the item to be purchased. This will result in a temporary license without incurring costs.
+* `Chapters`: To test chapters more easily if they are locked, they can be unlocked right in the app. To do so, hold down `Shift` or `Right Grab` while selecting the locked chapter.
+* `Purchases`: To simulate purchase of an item, hold down `Shift` or `Right Grab` while selecting the item to be purchased. This will result in a temporary license without incurring costs.
 * `Switch Zones`: Press the `A` button to go to the next zone, the `B` button to get to the previous one.
 
 ## Play-Space
