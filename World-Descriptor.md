@@ -224,6 +224,7 @@ There are many sections that can be used. Non are mandatory though.
   * `progressionStart` (float): optional percentage when spawning should start depending on progress of player through the different zones (e.g. 0.2 to start only after 20% of the zones are walked through)
   * `progressionEnd` (float): optional percentage when spawning should end depending on progress of player through the different zones
   * `validZones` (string array): optional list of names or indices of zones where spawn rule should apply
+  * `validTags` (string array): optional list of zone tags where spawn rule should apply
   * `validSockets` (string array)
   * `validObjects` (string array): used distribution type `Object`
   * `flipOrientation` (bool)
@@ -320,6 +321,7 @@ There are many sections that can be used. Non are mandatory though.
   * `materials` (string)
   * `validZones` (string array): optional list of names or indices of zones where replacement rule should apply
   * `invalidZones` (string array): optional list of names or indices of zones where replacement rule should not apply
+  * `validTags` (string array): optional list of zone tags where replacement rule should apply
 
 ```json
 "replacements": [
