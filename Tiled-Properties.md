@@ -13,6 +13,7 @@ Property types are stated behind each property. Enums are string properties.
 * `BackgroundColor` (string): HTML color code of the scene background in case no skybox is set
 * `Chapter` (string): chapter to which the zone belongs
 * `CreateCheckpoint` (bool): create a manual checkpoint for that zone
+* `FloorVisibility` (float): optimization to hide floors which are far away (default 0 = off), specified in meters from current player position to floor center (e.g. 7.5)
 * `FogDensity` (float): value between 0 and 1 for global fog, typically uses rather low values (e.g. 0.015)
 * `InvisibleGround` (bool): indicator if player should be safe from falling
 * `IsExit` (bool): indicator if this is an outro zone
