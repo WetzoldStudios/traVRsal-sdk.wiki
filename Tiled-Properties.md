@@ -43,6 +43,7 @@ Property types are stated behind each property. Enums are string properties.
 * `TimeResetMode` (enum): behaviour when the remaining time for zones with `AvailableTime` should be reset: OnZoneEntryAndDeath (default), OnZoneEntry
 * `Variable` (string): name of variable(s) to trigger when entering the zone
 * `Virtual` (bool): indicator if this is just a template zone facilitating world construction that will not appear as a playable zone (e.g. labyrinth blueprints)
+* `VisibleZones` (string): list of zones that will also be visible in addition (and should typically contain offset properties) without the need to be reachable. Zones connected via moving platforms or climbing are automatically visible.
 * `VisibilityRange` (int): child depth stating which offset zones should be visible in case of multiple zones are drawn at once. Default is -1 meaning all. Showing only the current zone would be 0. Showing only the previous and the next would be 1. Other values are not supported at this point in time.
 
 # Floor (Group Layer)
