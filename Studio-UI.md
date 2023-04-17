@@ -23,7 +23,8 @@ Variables can be toggled on or off. Combos will show their target order.
 * `W` or `Up`: Next Floor
 * `S` or `Down`: Previous Floor
 * `F-Keys`: As shown in toolbar
-* `Alt-Left` : Hide UI
+* `Left-Alt` : Hide UI
+* `Left-Shift + F11` : Toggle Fullscreen
 * `Escape` : Close any open pop-ups
 
 # Gizmos
