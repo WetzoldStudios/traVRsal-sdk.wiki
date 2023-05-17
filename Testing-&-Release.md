@@ -41,6 +41,9 @@ If you do not put on a headset, keyboard & mouse controls are active. You cannot
 * `Left Alt`: Move hands up
 * `Left Ctrl`: Move hands down
 * `Hold right mouse button`: Rotate with mouse
+* `Left Shift + F11`: Toggle fullscreen
+* `Left Shift + N`: Toggle player names in multiplayer
+* `Left Shift + G`: Toggle gravity
 
 ### Emulated VR
 
