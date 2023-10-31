@@ -31,6 +31,7 @@ Property types are stated behind each property. Enums are string properties.
 * `NoSpawning-[key]` (bool): prohibit executing spawn rule [key] in this zone
 * `Offset` (string): shift of the whole zone into the specified direction (e.g. "10;3;0" to move it 10 tiles right and 3 up) for redirected walking scenarios. Accepts optional units (`zx`, `zy`, `zz`) to shift the zone in multiples of the zone dimensions (e.g. "2zx;3;-1zz" to move it to the right with 1 zone space inbetween, 3 tiles up and exactly 1 zone to the front).
 * `OffsetRaw` (string): like `Offset` but in meters instead of tiles
+* `Passthrough` (bool): mark zone to not show skybox but instead real environment in case passthrough is activated
 * `RandomAmbience` (string): a comma-separated list of ambience tracks where one will be picked to play when entering the zone
 * `RandomMusic` (string): a comma-separated list of music files where one will be picked to play when entering the zone
 * `ReactivateTransitions` (bool): set all previously deactivated one-way transitions that are flagged as `reactivatable` to active again
