@@ -115,6 +115,7 @@ Example: `You have {WorldTimer} seconds left to escape {WorldName}.`
 * DoSetMetricSystem
 * DoSetHaptics
 * DoSetHQShaders
+* DoSetPassthrough
 * DoSetChallengeGhosts
 * DoSendReport
 * DoSendDelayedReport
@@ -253,6 +254,7 @@ Example: `You have {WorldTimer} seconds left to escape {WorldName}.`
 * ShowIfMPPossible
 * ShowIfMPHost
 * ShowIfInMPSession
+* ShowIfNotPassthrough
 * ShowPlayerLogin
 * ShowPlayerLoggedIn
 * ShowCustomPlayerImage
