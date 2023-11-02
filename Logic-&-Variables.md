@@ -60,6 +60,7 @@ Using the `GlobalFeatures` component it is possible to call a growing number of 
 * `SetAmbientLightColor`: color value
 * `SetLightColor`: color value
 * `SetLightIntensity`: value between 0-1
+* `SetPassthrough`: temporarily activate or deactivate passthrough
 * `ShowTheater`: key of 360° video file
 
 # Variables
