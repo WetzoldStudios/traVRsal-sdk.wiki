@@ -24,6 +24,7 @@ Variables can be toggled on or off. Combos will show their target order.
 * `S` or `Down`: Previous Floor
 * `F-Keys`: As shown in toolbar
 * `Left-Alt` : Hide UI
+* `Left-Shift + F9` : Toggle Main Light
 * `Left-Shift + F11` : Toggle Fullscreen
 * `Escape` : Close any open pop-ups
 
