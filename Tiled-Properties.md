@@ -158,6 +158,7 @@ Objects will inherit layer properties if they don't override them. This allows t
 * `OneWay` (bool): boolean indicating if a transition can only be crossed once and then closes automatically
 * `RandomMusic` (string): a comma-separated list of music files where one will be picked to play when entering the transition
 * `Reactivatable` (bool): indicator of transition can be reactivated by entering a specific zone that has `ReactivateTransitions` set
+* `SkipChecks` (bool): allows using *scale* and *move* properties on maze transitions
 * `Speak` (string): text to be spoken by TTS
 * `TargetZone` (string): name of a zone to enter when crossing a transition, `[exit]` is a special zone name marking the exit of the world
 * `Variable` (string): name of variable that determines if portal should be accessible or not
