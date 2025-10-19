@@ -1,6 +1,6 @@
 # Introduction
 
-Audio is classified into three categories: music, effects and voice. There are corresponding folders in the `Audio` folder. 
+Audio is classified into three categories: music, effects and voice. There are corresponding folders in the `Audio` folder. Audio must be referenced by the full file name (without the folder), e.g. dialog1.mp3.
 
 # Audio Groups
 
